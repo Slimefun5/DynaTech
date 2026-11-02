@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Gelişmiş Makine Hurdası'
+  name: 'Gelişmiş Makine Hurdası'
   type:
   - '&7&oKaynak'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Üretimini hızlandırmak için bir Malzeme Kovanına yerleştirilir.'
-  name: '&6Gelişmiş Robotik Arı'
+  name: 'Gelişmiş Robotik Arı'
   type:
   - '&7&oKaynak'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fAlüminyum Mineralli Arılık'
+  name: 'Alüminyum Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fAlüminyum Pirinç Mineralli Arılık'
+  name: 'Alüminyum Pirinç Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fAlüminyum Bronz Mineralli Arılık'
+  name: 'Alüminyum Bronz Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakine'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fKadim Makine Çekirdeği'
+  name: 'Kadim Makine Çekirdeği'
   type:
   - '&7&oBileşen'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fKalıcı Yaratıcı Mod Uçuşu.'
   - '&fBazı hız ayarı seçenekleri vardır.'
   - '&f&oTıpkı bir kuş gibi uç~'
-  name: '&6Uçuş Mücevheri'
+  name: 'Uçuş Mücevheri'
   type:
   - '&7&oCihaz'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f 45 bloklu bir alan içinde Yaratıcı Mod Uçuşu'
-  name: '&6Yerçekimsiz Baloncuk'
+  name: 'Yerçekimsiz Baloncuk'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Bir makinenin yüzüne sağ tıkla ki eşyaları otomatik olarak'
   - '&7bitişik bir envanterden içine çeksin. Kullanınca tükenir.'
-  name: '&6Otomatik Giriş Yükseltmesi'
+  name: 'Otomatik Giriş Yükseltmesi'
   type:
   - '&7&oCihaz'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fMutfak tariflerini otomatik olarak yapar'
   - '&f&oKurabiye kokuyor'
-  name: '&6Otomatik Mutfak'
+  name: 'Otomatik Mutfak'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Bir makinenin yüzüne sağ tıkla ki çıkış eşyalarını otomatik'
   - '&7olarak bitişik bir envantere göndersin. Kullanınca tükenir.'
-  name: '&6Otomatik Çıkış Yükseltmesi'
+  name: 'Otomatik Çıkış Yükseltmesi'
   type:
   - '&7&oCihaz'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fEşya Bantlarını yönetir'
-  name: '&6Eşya Bandı Yöneticisi'
+  name: 'Eşya Bandı Yöneticisi'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fBir yarıçap içindeki yaratıkları iter.'
-  name: '&6Dikenli Tel'
+  name: 'Dikenli Tel'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Üretimini hızlandırmak için bir Malzeme Kovanına yerleştirilir.'
-  name: '&6Arı'
+  name: 'Arı'
   type:
   - '&7&oKaynak'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fBillon Mineralli Arılık'
+  name: 'Billon Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fPirinç Mineralli Arılık'
+  name: 'Pirinç Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKarbonado Mineralli Arılık'
+  name: 'Karbonado Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKömür Mineralli Arılık'
+  name: 'Kömür Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakine'
 DYNATECH_COAL_COKE:
-  name: '&fKömür Koku'
+  name: 'Kömür Koku'
   type:
   - '&7&oKaynak'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Bir 3x3x3 tuğla çok bloklu kok fırınını kontrol eder.'
   - '&7Giriş fıçısına konan eşyaları zamanla fırında'
   - '&7pişmiş çıkışlara dönüştürür.'
-  name: '&fKok Fırını Kontrolcüsü'
+  name: 'Kok Fırını Kontrolcüsü'
   type:
   - '&7&oYapı'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKobalt Mineralli Arılık'
+  name: 'Kobalt Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fBakır Mineralli Arılık'
+  name: 'Bakır Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKorint Bronzu Mineralli Arılık'
+  name: 'Korint Bronzu Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fŞam Çeliği Mineralli Arılık'
+  name: 'Şam Çeliği Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakine'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cYıpranmış Ejderha Yumurtası Değirmeni'
+  name: 'Yıpranmış Ejderha Yumurtası Değirmeni'
   type:
   - '&7&oBileşen'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cYıpranmış Ejderha Yumurtası Türbini'
+  name: 'Yıpranmış Ejderha Yumurtası Türbini'
   type:
   - '&7&oBileşen'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cYıpranmış Su Değirmeni'
+  name: 'Yıpranmış Su Değirmeni'
   type:
   - '&7&oBileşen'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cYıpranmış Su Türbini'
+  name: 'Yıpranmış Su Türbini'
   type:
   - '&7&oBileşen'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cYıpranmış Yel Değirmeni'
+  name: 'Yıpranmış Yel Değirmeni'
   type:
   - '&7&oBileşen'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cYıpranmış Rüzgar Türbini'
+  name: 'Yıpranmış Rüzgar Türbini'
   type:
   - '&7&oBileşen'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fElmas Mineralli Arılık'
+  name: 'Elmas Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakine'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fElmas Makine Çekirdeği'
+  name: 'Elmas Makine Çekirdeği'
   type:
   - '&7&oBileşen'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fSeni ayrı bir boyutsal eve'
   - '&fve geri ışınlar'
   - '&f&oEv, güzel ev'
-  name: '&6Boyutsal Ev'
+  name: 'Boyutsal Ev'
   type:
   - '&7&oCihaz'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Dayanıklılığı güce çevirir.'
-  name: '&bAşındırma Jeneratörü'
+  name: 'Aşındırma Jeneratörü'
   stats:
   - '&8⇨ &e⚡ &7256 J Tampon'
   - '&8⇨ &e⚡ &78 J dayanıklılık puanı başına'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fDuralümin Mineralli Arılık'
+  name: 'Duralümin Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Zamanla yıpranır.'
-  name: '&bEjderha Yumurtası Değirmeni'
+  name: 'Ejderha Yumurtası Değirmeni'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Tampon'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Zamanla yıpranır.'
-  name: '&bEjderha Yumurtası Türbini'
+  name: 'Ejderha Yumurtası Türbini'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Tampon'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fEnerji karşılığında seni otomatik olarak besler'
   - '&f&oDuyularını uyar.'
-  name: '&6Elektriksel Uyarıcı'
+  name: 'Elektriksel Uyarıcı'
   type:
   - '&7&oCihaz'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fZümrüt Mineralli Arılık'
+  name: 'Zümrüt Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakine'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bBüyülenmiş Makine Çekirdeği'
+  name: 'Büyülenmiş Makine Çekirdeği'
   type:
   - '&7&oBileşen'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fOtomatik olarak &dchorus çiçeklerini büyütür.'
-  name: '&dEnd Büyüme Odası'
+  name: 'End Büyüme Odası'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fOtomatik olarak &dchorus çiçeklerini büyütür.'
   - '&c3x üretim.'
-  name: '&dEnd Büyüme Odası MK2'
+  name: 'End Büyüme Odası MK2'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMakine'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cEnerji Giriş Bileşeni'
+  name: 'Enerji Giriş Bileşeni'
   type:
   - '&7&oBileşen'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cEnerji Çıkış Bileşeni'
+  name: 'Enerji Çıkış Bileşeni'
   type:
   - '&7&oBileşen'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cEnerji Depolama Bileşeni'
+  name: 'Enerji Depolama Bileşeni'
   type:
   - '&7&oBileşen'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fFırınları, Eritme Ocaklarını ve Tütsüleyicileri'
   - '&fdışarıdan ısıtır.'
-  name: '&6Harici Isıtıcı'
+  name: 'Harici Isıtıcı'
   stats:
   - '&8⇨ &e⚡ &72048 J Tampon'
   - '&8⇨ &e⚡ &7128 J ısıtılan blok başına'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fFerrosilisyum Mineralli Arılık'
+  name: 'Ferrosilisyum Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Yakındaki vanilla kovaları doldurup boşaltırken sıvı'
   - '&7biriktiren özel bir kova; en fazla 16,000 mB depolar.'
-  name: '&fSıvı Tankı'
+  name: 'Sıvı Tankı'
   stats:
   - '&7Kapasite: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Açlığı güce çevirir'
-  name: '&bMutfak Jeneratörü'
+  name: 'Mutfak Jeneratörü'
   stats:
   - '&8⇨ &e⚡ &7256 J Tampon'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oJeneratör'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Hayaletsi Öz'
+  name: 'Hayaletsi Öz'
   type:
   - '&7&oKaynak'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fYaldızlı Demir Mineralli Arılık'
+  name: 'Yaldızlı Demir Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fAltın Mineralli Arılık'
+  name: 'Altın Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fOtomatik olarak &ebitkileri&f büyütür.'
   - '&f&oKüçük bir sera gibi!'
-  name: '&6Büyüme Odası'
+  name: 'Büyüme Odası'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fOtomatik olarak &ebitkileri&f büyütür.'
   - '&f&oKüçük bir sera gibi!'
   - '&c3x üretim.'
-  name: '&6Büyüme Odası MK2'
+  name: 'Büyüme Odası MK2'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fSertleştirilmiş Metal Mineralli Arılık'
+  name: 'Sertleştirilmiş Metal Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fZırha veya aletlere uygulandığında'
   - '&fsana 2 seviye Acele verir'
   - '&f&oGüçlen!'
-  name: '&6Aceleci Eşya Bandı'
+  name: 'Aceleci Eşya Bandı'
   type:
   - '&7&oTılsım'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fZırha veya aletlere uygulandığında'
   - '&fsana 2 seviye Can Takviyesi verir'
   - '&f&oGüçlen!'
-  name: '&6Sağlıklı Eşya Bandı'
+  name: 'Sağlıklı Eşya Bandı'
   type:
   - '&7&oTılsım'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Tariflerde ve makinelerde kullanılan bir kova Bal sıvısı.'
-  name: '&fBal Kovası'
+  name: 'Bal Kovası'
   stats:
   - '&7Kapasite: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fYerdeki eşyalardan kendi envanterinde olanları filtreler'
-  name: '&6Envanter Filtresi'
+  name: 'Envanter Filtresi'
   type:
   - '&7&oCihaz'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fDemir Mineralli Arılık'
+  name: 'Demir Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakine'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fDemir Makine Çekirdeği'
+  name: 'Demir Makine Çekirdeği'
   type:
   - '&7&oBileşen'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fMutfak tariflerini otomatik olarak yapar'
   - '&f&oKurabiye kokuyor'
-  name: '&6Mutfak Otomatik Üreticisi'
+  name: 'Mutfak Otomatik Üreticisi'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fLapis Lazuli Mineralli Arılık'
+  name: 'Lapis Lazuli Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Tariflerde ve makinelerde Lav kaynağı olarak kullanılan şişelenmiş sıvı.'
-  name: '&fLav Şişesi'
+  name: 'Lav Şişesi'
   stats:
   - '&7Kapasite: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKurşun Mineralli Arılık'
+  name: 'Kurşun Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fBasit Sıvı Kapıcı.'
-  name: '&6Taşınabilir Sıvı Tankı'
+  name: 'Taşınabilir Sıvı Tankı'
   stats:
   - '&7Kapasite: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Sıvı kapmak için sağ tıkla
   - Sıvı yerleştirmek için Shift tıkla
 DYNATECH_LIVINGROCK:
-  name: '&6Canlı Taş'
+  name: 'Canlı Taş'
   type:
   - '&7&oKaynak'
 DYNATECH_LIVINGWOOD:
-  name: '&6Canlı Ahşap'
+  name: 'Canlı Ahşap'
   type:
   - '&7&oKaynak'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Makine Hurdası'
+  name: 'Makine Hurdası'
   type:
   - '&7&oKaynak'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fMagnezyum Mineralli Arılık'
+  name: 'Magnezyum Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fGüç ve arılar kullanarak yavaşça malzeme üretir.'
-  name: '&6Malzeme Kovanı'
+  name: 'Malzeme Kovanı'
   stats:
   - '&a☢&7 Radyasyon seviyesi: &6YÜKSEK'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Tariflerde ve makinelerde Süt kaynağı olarak kullanılan şişelenmiş sıvı.'
-  name: '&fSüt Şişesi'
+  name: 'Süt Şişesi'
   stats:
   - '&7Kapasite: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fNetherit Mineralli Arılık'
+  name: 'Netherit Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fOtomatik olarak &cnether &fbitkilerini büyütür.'
-  name: '&cNether Büyüme Odası'
+  name: 'Nether Büyüme Odası'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fOtomatik olarak &cnether &fbitkilerini büyütür.'
   - '&c3x üretim.'
-  name: '&cNether Büyüme Odası MK2'
+  name: 'Nether Büyüme Odası MK2'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fNikel Mineralli Arılık'
+  name: 'Nikel Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fOtomatik olarak &9su &fbitkilerini büyütür.'
   - Ölü mercanları canlandırabilir!
-  name: '&bOkyanus Büyüme Odası'
+  name: 'Okyanus Büyüme Odası'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fOtomatik olarak &9su &fbitkilerini büyütür.'
   - Ölü mercanları canlandırabilir!
   - '&c3x üretim.'
-  name: '&bOkyanus Büyüme Odası MK2'
+  name: 'Okyanus Büyüme Odası MK2'
   stats:
   - '&8⇨ &b⚡ &7Hız: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fTaş ya da Netherrack ve güç kullanarak ilgili cevherleri üretir.'
-  name: '&6Orechid'
+  name: 'Orechid'
   stats:
   - '&8⇨ &e⚡ &71024 J dönüştürülen blok başına.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fGüçlü çiçekler yapmak için doğa kıvılcımları ekle'
-  name: '&dTaçyaprağı Eczanesi'
+  name: 'Taçyaprağı Eczanesi'
   type:
   - '&7&oMakine'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fYiyecek depolamanı sağlar'
   - '&fAcıktığında onları otomatik olarak tüketir'
   - '&fEnvanterinde olmalı'
-  name: '&6Piknik Sepeti'
+  name: 'Piknik Sepeti'
   stats:
   - '&fBoyut: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Tariflerde ve makinelerde kullanılan bir kova İksir sıvısı.'
-  name: '&fİksir Kovası'
+  name: 'İksir Kovası'
   stats:
   - '&7Kapasite: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fMenzilli, birden çok kişiye iksir etkisi uygulayıcı.'
-  name: '&6İksir Fıskiyesi'
+  name: 'İksir Fıskiyesi'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKuvars Mineralli Arılık'
+  name: 'Kuvars Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7DynaTech tarafından eklenen her tarifin aranabilir kitabını gösterir.'
-  name: '&6Tarif Kitabı'
+  name: 'Tarif Kitabı'
   type:
   - '&7&oCihaz'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKızıltaş Mineralli Arılık'
+  name: 'Kızıltaş Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKızıltaş Alaşımı Mineralli Arılık'
+  name: 'Kızıltaş Alaşımı Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fTakviyeli Alaşım Mineralli Arılık'
+  name: 'Takviyeli Alaşım Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Üretimini hızlandırmak için bir Malzeme Kovanına yerleştirilir.'
-  name: '&6Robotik Arı'
+  name: 'Robotik Arı'
   type:
   - '&7&oKaynak'
 DYNATECH_SCOOP:
   description:
   - '&fArıları yakalamak için kullanılır.'
   - '&f&oSokulmamaya dikkat et'
-  name: '&6Kepçe'
+  name: 'Kepçe'
   type:
   - '&7&oAlet'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fBitki tabanlı eşyalardan tohum çıkarır.'
-  name: '&6Tohum Ayıklayıcı'
+  name: 'Tohum Ayıklayıcı'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fGümüş Mineralli Arılık'
+  name: 'Gümüş Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fLehim Mineralli Arılık'
+  name: 'Lehim Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fAcıktığında onları otomatik olarak tüketir'
   - '&fEnvanterinde olmalı'
   - '&dRuh Bağlı'
-  name: '&6Ruh Bağlı Piknik Sepeti'
+  name: 'Ruh Bağlı Piknik Sepeti'
   stats:
   - '&fBoyut: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eSağ Tık &7ile aç.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fPaslanmaz Çelik Külçe'
+  name: 'Paslanmaz Çelik Külçe'
   type:
   - '&7&oKaynak'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fPaslanmaz Çelik Rotor'
+  name: 'Paslanmaz Çelik Rotor'
   type:
   - '&7&oKaynak'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Yıldız Tozunu büyük miktarda güce çevirir.'
-  name: '&bYıldız Tozu Reaktörü'
+  name: 'Yıldız Tozu Reaktörü'
   stats:
   - '&8⇨ &e⚡ &732768 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oJeneratör'
 DYNATECH_STAR_DUST:
-  name: '&6Yıldız Tozu'
+  name: 'Yıldız Tozu'
   type:
   - '&7&oKaynak'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fÇelik Mineralli Arılık'
+  name: 'Çelik Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakine'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fTaş Makine Çekirdeği'
+  name: 'Taş Makine Çekirdeği'
   type:
   - '&7&oBileşen'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fSentetik Elmas Mineralli Arılık'
+  name: 'Sentetik Elmas Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fSentetik Zümrüt Mineralli Arılık'
+  name: 'Sentetik Zümrüt Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fSentetik Safir Mineralli Arılık'
+  name: 'Sentetik Safir Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fEşyaları ve Enerjiyi Kablosuz Aktarır'
   - '&fBunlar üstelik 2-yönlü!'
-  name: '&6Tesseract'
+  name: 'Tesseract'
   stats:
   - '&8⇨ &e⚡ &765535 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oEllerinde parıldıyor ve şekil değiştiriyor'
-  name: '&6Tesseract Nesnesi'
+  name: 'Tesseract Nesnesi'
   type:
   - '&7&oKaynak'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f 2 Tesseract''ı birbirine bağlamak için kullanılır.'
-  name: '&6Tesseract Bağlayıcı'
+  name: 'Tesseract Bağlayıcı'
   type:
   - '&7&oAlet'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fKalay Mineralli Arılık'
+  name: 'Kalay Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakine'
 DYNATECH_VEX_GEM:
-  name: '&6Vex Mücevheri'
+  name: 'Vex Mücevheri'
   type:
   - '&7&oKaynak'
 DYNATECH_WATER_MILL:
   description:
   - '&7Zamanla yıpranır.'
-  name: '&bSu Değirmeni'
+  name: 'Su Değirmeni'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Tampon'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Zamanla yıpranır.'
-  name: '&bSu Türbini'
+  name: 'Su Türbini'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Tampon'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fAnahtar bir eşya verildiğinde havayı kontrol eder.'
-  name: '&6Hava Durumu Kontrolcüsü'
+  name: 'Hava Durumu Kontrolcüsü'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Zamanla yıpranır.'
-  name: '&bYel Değirmeni'
+  name: 'Yel Değirmeni'
   stats:
   - '&fAsgari Enerji Üretim Hızı: &b16j/tik'
   - '&fAzami Enerji Üretim Hızı: &b64j/tik'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Zamanla yıpranır.'
-  name: '&bRüzgar Türbini'
+  name: 'Rüzgar Türbini'
   stats:
   - '&fAsgari Enerji Üretim Hızı: &b64j/tik'
   - '&fAzami Enerji Üretim Hızı: &b256j/tik'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fEnvanterindeki eşyaları kablosuz şarj eder'
-  name: '&6Kablosuz Şarj Cihazı'
+  name: 'Kablosuz Şarj Cihazı'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fBir Kablosuz Enerji Noktasının'
   - '&fkullanması için güç depolar.'
-  name: '&6Kablosuz Enerji Bankası'
+  name: 'Kablosuz Enerji Bankası'
   stats:
   - '&8⇨ &e⚡ &710240 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fEnerjiyi Kablosuz Aktarır'
   - '&fbir Kablosuz Enerji Bankasından'
-  name: '&6Kablosuz Enerji Noktası'
+  name: 'Kablosuz Enerji Noktası'
   stats:
   - '&8⇨ &e⚡ &75120 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fEşyaları Kablosuz Aktarır'
   - '&f Kablosuz Eşya Çıkışına'
-  name: '&6Kablosuz Eşya Girişi'
+  name: 'Kablosuz Eşya Girişi'
   stats:
   - '&8⇨ &e⚡ &71024 J Tampon'
   - '&8⇨ &e⚡ &78 J eşya yığını başına'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fEşyaları Kablosuz Aktar'
   - '&fKablosuz Eşya Girişinden'
-  name: '&6Kablosuz Eşya Çıkışı'
+  name: 'Kablosuz Eşya Çıkışı'
   stats:
   - '&8⇨ &e⚡ &71024 J Tampon'
   - '&8⇨ &e⚡ &78 J eşya yığını başına'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Bir Wither İskeleti doğurur
-  name: '&6Wither Golemi Çok Bloklu'
+  name: 'Wither Golemi Çok Bloklu'
   type:
   - '&7&oYapı'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fAhşap Makine Çekirdeği'
+  name: 'Ahşap Makine Çekirdeği'
   type:
   - '&7&oBileşen'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fBir malzeme üretir'
   - '&farıların yardımıyla'
-  name: '&fÇinko Mineralli Arılık'
+  name: 'Çinko Mineralli Arılık'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Etkinleştirmek için bir yaratık simülasyon odasına yerleştir'
-  name: '&bPhantom Veri Kartı'
+  name: 'Phantom Veri Kartı'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fDağ veya Çorak Arazi Biyomlarından çıkarılır'
-  name: '&6Yıldız Tozu Göktaşı'
+  name: 'Yıldız Tozu Göktaşı'
   type:
   - '&7&oKaynak'
 VEX_DATA_CARD:
   description:
   - '&7Etkinleştirmek için bir yaratık simülasyon odasına yerleştir'
-  name: '&bVex Veri Kartı'
+  name: 'Vex Veri Kartı'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

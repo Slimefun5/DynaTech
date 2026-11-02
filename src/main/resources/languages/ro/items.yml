@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Deșeuri de Mașină Avansată'
+  name: 'Deșeuri de Mașină Avansată'
   type:
   - '&7&oResursă'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Plasată într-un Stup de Material pentru a-i grăbi producția.'
-  name: '&6Albină Robotică Avansată'
+  name: 'Albină Robotică Avansată'
   type:
   - '&7&oResursă'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Aluminiu'
+  name: 'Stupină Mineralizată de Aluminiu'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Alamă cu Aluminiu'
+  name: 'Stupină Mineralizată de Alamă cu Aluminiu'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Bronz cu Aluminiu'
+  name: 'Stupină Mineralizată de Bronz cu Aluminiu'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMașină'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fNucleu de Mașină Antic'
+  name: 'Nucleu de Mașină Antic'
   type:
   - '&7&oComponentă'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fZbor Creativ permanent.'
   - '&fAre câteva setări de reglare a vitezei.'
   - '&f&oZboară ca o pasăre~'
-  name: '&6Gemă de Zbor'
+  name: 'Gemă de Zbor'
   type:
   - '&7&oGadget'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Zbor Creativ într-o zonă de 45 blocuri'
-  name: '&6Bulă Antigravitațională'
+  name: 'Bulă Antigravitațională'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Clic-dreapta pe fața unei mașini pentru a trage automat obiecte în'
   - '&7ea dintr-un inventar adiacent. Se consumă la utilizare.'
-  name: '&6Îmbunătățire de Intrare Automată'
+  name: 'Îmbunătățire de Intrare Automată'
   type:
   - '&7&oGadget'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fPrepară automat rețete de Bucătărie'
   - '&f&oMiroase a fursecuri'
-  name: '&6Bucătărie Automată'
+  name: 'Bucătărie Automată'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Clic-dreapta pe fața unei mașini pentru a împinge automat obiectele'
   - '&7de ieșire într-un inventar adiacent. Se consumă la utilizare.'
-  name: '&6Îmbunătățire de Ieșire Automată'
+  name: 'Îmbunătățire de Ieșire Automată'
   type:
   - '&7&oGadget'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fAdministrează Benzile de Obiect'
-  name: '&6Administrator de Benzi de Obiect'
+  name: 'Administrator de Benzi de Obiect'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fÎmpinge mobii la distanță într-o rază.'
-  name: '&6Sârmă Ghimpată'
+  name: 'Sârmă Ghimpată'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Plasată într-un Stup de Material pentru a-i grăbi producția.'
-  name: '&6Albină'
+  name: 'Albină'
   type:
   - '&7&oResursă'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Billon'
+  name: 'Stupină Mineralizată de Billon'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Alamă'
+  name: 'Stupină Mineralizată de Alamă'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Carbonado'
+  name: 'Stupină Mineralizată de Carbonado'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Cărbune'
+  name: 'Stupină Mineralizată de Cărbune'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMașină'
 DYNATECH_COAL_COKE:
-  name: '&fCocs de Cărbune'
+  name: 'Cocs de Cărbune'
   type:
   - '&7&oResursă'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Controlează un cuptor de cocs multibloc din cărămidă 3x3x3.'
   - '&7Convertește obiectele puse în butoiul de intrare în'
   - '&7produse coapte la cuptor, cu timpul.'
-  name: '&fControler de Cuptor de Cocs'
+  name: 'Controler de Cuptor de Cocs'
   type:
   - '&7&oMultibloc'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Cobalt'
+  name: 'Stupină Mineralizată de Cobalt'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Cupru'
+  name: 'Stupină Mineralizată de Cupru'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Bronz Corintic'
+  name: 'Stupină Mineralizată de Bronz Corintic'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Oțel Damasc'
+  name: 'Stupină Mineralizată de Oțel Damasc'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMașină'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cMoară cu Ou de Dragon Degradată'
+  name: 'Moară cu Ou de Dragon Degradată'
   type:
   - '&7&oComponentă'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cTurbină cu Ou de Dragon Degradată'
+  name: 'Turbină cu Ou de Dragon Degradată'
   type:
   - '&7&oComponentă'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cMoară de Apă Degradată'
+  name: 'Moară de Apă Degradată'
   type:
   - '&7&oComponentă'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cTurbină Hidro Degradată'
+  name: 'Turbină Hidro Degradată'
   type:
   - '&7&oComponentă'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cMoară de Vânt Degradată'
+  name: 'Moară de Vânt Degradată'
   type:
   - '&7&oComponentă'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cTurbină de Vânt Degradată'
+  name: 'Turbină de Vânt Degradată'
   type:
   - '&7&oComponentă'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Diamant'
+  name: 'Stupină Mineralizată de Diamant'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMașină'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fNucleu de Mașină din Diamant'
+  name: 'Nucleu de Mașină din Diamant'
   type:
   - '&7&oComponentă'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fTe teleportează într-o'
   - '&fcasă dimensională separată și înapoi'
   - '&f&oCasă Dulce Casă'
-  name: '&6Casă Dimensională'
+  name: 'Casă Dimensională'
   type:
   - '&7&oGadget'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Schimbă durabilitatea pe energie.'
-  name: '&bGenerator de Uzură'
+  name: 'Generator de Uzură'
   stats:
   - '&8⇨ &e⚡ &7256 J Tampon'
   - '&8⇨ &e⚡ &78 J pe punct de durabilitate'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Duraluminiu'
+  name: 'Stupină Mineralizată de Duraluminiu'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Se degradează cu timpul.'
-  name: '&bMoară cu Ou de Dragon'
+  name: 'Moară cu Ou de Dragon'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Tampon'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Se degradează cu timpul.'
-  name: '&bTurbină cu Ou de Dragon'
+  name: 'Turbină cu Ou de Dragon'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Tampon'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fTe hrănește automat consumând energie'
   - '&f&oÎți stimulează simțurile.'
-  name: '&6Stimulator Electric'
+  name: 'Stimulator Electric'
   type:
   - '&7&oGadget'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Smarald'
+  name: 'Stupină Mineralizată de Smarald'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMașină'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bNucleu de Mașină Vrăjit'
+  name: 'Nucleu de Mașină Vrăjit'
   type:
   - '&7&oComponentă'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fCrește automat &dflori de chorus.'
-  name: '&dCameră de Creștere End'
+  name: 'Cameră de Creștere End'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fCrește automat &dflori de chorus.'
   - '&c3x producție.'
-  name: '&dCameră de Creștere End MK2'
+  name: 'Cameră de Creștere End MK2'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMașină'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cComponentă de Intrare a Energiei'
+  name: 'Componentă de Intrare a Energiei'
   type:
   - '&7&oComponentă'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cComponentă de Ieșire a Energiei'
+  name: 'Componentă de Ieșire a Energiei'
   type:
   - '&7&oComponentă'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cComponentă de Stocare a Energiei'
+  name: 'Componentă de Stocare a Energiei'
   type:
   - '&7&oComponentă'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fÎncălzește din exterior Furnale, Furnale de Topire,'
   - '&fși Afumători.'
-  name: '&6Încălzitor Extern'
+  name: 'Încălzitor Extern'
   stats:
   - '&8⇨ &e⚡ &72048 J Tampon'
   - '&8⇨ &e⚡ &7128 J pe bloc încălzit'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Ferosiliciu'
+  name: 'Stupină Mineralizată de Ferosiliciu'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7O găleată specială ce acumulează fluid când umpli sau golești'
   - '&7găleți vanilla din apropiere, stocând până la 16,000 mB.'
-  name: '&fRezervor de Fluid'
+  name: 'Rezervor de Fluid'
   stats:
   - '&7Capacitate: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Schimbă foamea pe energie'
-  name: '&bGenerator Culinar'
+  name: 'Generator Culinar'
   stats:
   - '&8⇨ &e⚡ &7256 J Tampon'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Esență Fantomatică'
+  name: 'Esență Fantomatică'
   type:
   - '&7&oResursă'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Fier Aurit'
+  name: 'Stupină Mineralizată de Fier Aurit'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Aur'
+  name: 'Stupină Mineralizată de Aur'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fCrește automat &eplante&f.'
   - '&f&oE ca o seră mică!'
-  name: '&6Cameră de Creștere'
+  name: 'Cameră de Creștere'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fCrește automat &eplante&f.'
   - '&f&oE ca o seră mică!'
   - '&c3x producție.'
-  name: '&6Cameră de Creștere MK2'
+  name: 'Cameră de Creștere MK2'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Metal Călit'
+  name: 'Stupină Mineralizată de Metal Călit'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fCând este aplicată pe armură sau unelte'
   - '&fîți dă 2 niveluri de Grabă'
   - '&f&oÎntărire!'
-  name: '&6Bandă de Obiect Grăbită'
+  name: 'Bandă de Obiect Grăbită'
   type:
   - '&7&oTalisman'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fCând este aplicată pe armură sau unelte'
   - '&fîți dă 2 niveluri de Spor de Viață'
   - '&f&oÎntărire!'
-  name: '&6Bandă de Obiect Sănătoasă'
+  name: 'Bandă de Obiect Sănătoasă'
   type:
   - '&7&oTalisman'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7O găleată cu fluid de Miere folosit în rețete și mașini.'
-  name: '&fGăleată cu Miere'
+  name: 'Găleată cu Miere'
   stats:
   - '&7Capacitate: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fFiltrează obiectele de pe sol care se află în inventarul său'
-  name: '&6Filtru de Inventar'
+  name: 'Filtru de Inventar'
   type:
   - '&7&oGadget'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Fier'
+  name: 'Stupină Mineralizată de Fier'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMașină'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fNucleu de Mașină din Fier'
+  name: 'Nucleu de Mașină din Fier'
   type:
   - '&7&oComponentă'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fPrepară automat rețete de Bucătărie'
   - '&f&oMiroase a fursecuri'
-  name: '&6Fabricator Automat de Bucătărie'
+  name: 'Fabricator Automat de Bucătărie'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Lapis Lazuli'
+  name: 'Stupină Mineralizată de Lapis Lazuli'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Un fluid în sticlă folosit ca sursă de Lavă în rețete și mașini.'
-  name: '&fSticlă cu Lavă'
+  name: 'Sticlă cu Lavă'
   stats:
   - '&7Capacitate: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Plumb'
+  name: 'Stupină Mineralizată de Plumb'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fColector simplu de lichide.'
-  name: '&6Rezervor de Lichid Portabil'
+  name: 'Rezervor de Lichid Portabil'
   stats:
   - '&7Capacitate: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Clic dreapta pentru a prinde un fluid
   - Shift clic pentru a plasa un fluid
 DYNATECH_LIVINGROCK:
-  name: '&6Piatră Vie'
+  name: 'Piatră Vie'
   type:
   - '&7&oResursă'
 DYNATECH_LIVINGWOOD:
-  name: '&6Lemn Viu'
+  name: 'Lemn Viu'
   type:
   - '&7&oResursă'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Deșeuri de Mașină'
+  name: 'Deșeuri de Mașină'
   type:
   - '&7&oResursă'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Magneziu'
+  name: 'Stupină Mineralizată de Magneziu'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fFolosind energie și albine, generează lent materiale.'
-  name: '&6Stup de Material'
+  name: 'Stup de Material'
   stats:
   - '&a☢&7 Nivel de radiație: &6RIDICAT'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Un fluid în sticlă folosit ca sursă de Lapte în rețete și mașini.'
-  name: '&fSticlă cu Lapte'
+  name: 'Sticlă cu Lapte'
   stats:
   - '&7Capacitate: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Netherite'
+  name: 'Stupină Mineralizată de Netherite'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fCrește automat plante din &cnether&f.'
-  name: '&cCameră de Creștere Nether'
+  name: 'Cameră de Creștere Nether'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fCrește automat plante din &cnether&f.'
   - '&c3x producție.'
-  name: '&cCameră de Creștere Nether MK2'
+  name: 'Cameră de Creștere Nether MK2'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Nichel'
+  name: 'Stupină Mineralizată de Nichel'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fCrește automat plante de &9apă&f.'
   - Poate reînvia coralul mort!
-  name: '&bCameră de Creștere Oceanică'
+  name: 'Cameră de Creștere Oceanică'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fCrește automat plante de &9apă&f.'
   - Poate reînvia coralul mort!
   - '&c3x producție.'
-  name: '&bCameră de Creștere Oceanică MK2'
+  name: 'Cameră de Creștere Oceanică MK2'
   stats:
   - '&8⇨ &b⚡ &7Viteză: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fFolosind Piatră sau Netherack și energie, face minereurile corespunzătoare.'
-  name: '&6Orechid'
+  name: 'Orechid'
   stats:
   - '&8⇨ &e⚡ &71024 J pe bloc convertit.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fAdaugă scântei ale naturii pentru a crea flori puternice'
-  name: '&dSpițerie de Petale'
+  name: 'Spițerie de Petale'
   type:
   - '&7&oMașină'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fÎți permite să stochezi mâncare'
   - '&fO consumă automat când ți-e foame'
   - '&fTrebuie să fie în inventarul tău'
-  name: '&6Coș de Picnic'
+  name: 'Coș de Picnic'
   stats:
   - '&fMărime: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7O găleată cu fluid de Poțiune folosit în rețete și mașini.'
-  name: '&fGăleată cu Poțiune'
+  name: 'Găleată cu Poțiune'
   stats:
   - '&7Capacitate: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fAplicator la distanță de efecte de poțiune pentru mai multe persoane.'
-  name: '&6Pulverizator de Poțiuni'
+  name: 'Pulverizator de Poțiuni'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Cuarț'
+  name: 'Stupină Mineralizată de Cuarț'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Afișează o carte căutabilă cu fiecare rețetă adăugată de DynaTech.'
-  name: '&6Carte de Rețete'
+  name: 'Carte de Rețete'
   type:
   - '&7&oGadget'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Redstone'
+  name: 'Stupină Mineralizată de Redstone'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Aliaj de Redstone'
+  name: 'Stupină Mineralizată de Aliaj de Redstone'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Aliaj Întărit'
+  name: 'Stupină Mineralizată de Aliaj Întărit'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Plasată într-un Stup de Material pentru a-i grăbi producția.'
-  name: '&6Albină Robotică'
+  name: 'Albină Robotică'
   type:
   - '&7&oResursă'
 DYNATECH_SCOOP:
   description:
   - '&fFolosită pentru a captura albine.'
   - '&f&oAi grijă să nu fii înțepat'
-  name: '&6Cupă'
+  name: 'Cupă'
   type:
   - '&7&oUnealtă'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fScoate semințe din obiecte pe bază de plante.'
-  name: '&6Extractor de Semințe'
+  name: 'Extractor de Semințe'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Argint'
+  name: 'Stupină Mineralizată de Argint'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Aliaj de Lipit'
+  name: 'Stupină Mineralizată de Aliaj de Lipit'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fO consumă automat când ți-e foame'
   - '&fTrebuie să fie în inventarul tău'
   - '&dLegat de suflet'
-  name: '&6Coș de Picnic Legat de Suflet'
+  name: 'Coș de Picnic Legat de Suflet'
   stats:
   - '&fMărime: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eClic dreapta &7pentru a deschide.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fLingou de Oțel Inoxidabil'
+  name: 'Lingou de Oțel Inoxidabil'
   type:
   - '&7&oResursă'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRotor de Oțel Inoxidabil'
+  name: 'Rotor de Oțel Inoxidabil'
   type:
   - '&7&oResursă'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Schimbă Praful de Stele pe o cantitate mare de energie.'
-  name: '&bReactor cu Praf de Stele'
+  name: 'Reactor cu Praf de Stele'
   stats:
   - '&8⇨ &e⚡ &732768 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_STAR_DUST:
-  name: '&6Praf de Stele'
+  name: 'Praf de Stele'
   type:
   - '&7&oResursă'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Oțel'
+  name: 'Stupină Mineralizată de Oțel'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMașină'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fNucleu de Mașină din Piatră'
+  name: 'Nucleu de Mașină din Piatră'
   type:
   - '&7&oComponentă'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Diamant Sintetic'
+  name: 'Stupină Mineralizată de Diamant Sintetic'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Smarald Sintetic'
+  name: 'Stupină Mineralizată de Smarald Sintetic'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Safir Sintetic'
+  name: 'Stupină Mineralizată de Safir Sintetic'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fTransferă obiecte și energie fără fir'
   - '&fAcestea sunt chiar 2-direcționale!'
-  name: '&6Teseract'
+  name: 'Teseract'
   stats:
   - '&8⇨ &e⚡ &765535 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oLicărește și se schimbă în mâinile tale'
-  name: '&6Obiect Teseractant'
+  name: 'Obiect Teseractant'
   type:
   - '&7&oResursă'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Folosit pentru a lega 2 Teseracte între ele.'
-  name: '&6Legător de Teseract'
+  name: 'Legător de Teseract'
   type:
   - '&7&oUnealtă'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Staniu'
+  name: 'Stupină Mineralizată de Staniu'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMașină'
 DYNATECH_VEX_GEM:
-  name: '&6Gemă de Vex'
+  name: 'Gemă de Vex'
   type:
   - '&7&oResursă'
 DYNATECH_WATER_MILL:
   description:
   - '&7Se degradează cu timpul.'
-  name: '&bMoară de Apă'
+  name: 'Moară de Apă'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Tampon'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Se degradează cu timpul.'
-  name: '&bTurbină Hidro'
+  name: 'Turbină Hidro'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Tampon'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fControlează vremea când i se dă un obiect-cheie.'
-  name: '&6Controler de Vreme'
+  name: 'Controler de Vreme'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Se degradează cu timpul.'
-  name: '&bMoară de Vânt'
+  name: 'Moară de Vânt'
   stats:
   - '&fRată minimă de generare a energiei: &b16j/tick'
   - '&fRată maximă de generare a energiei: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Se degradează cu timpul.'
-  name: '&bTurbină de Vânt'
+  name: 'Turbină de Vânt'
   stats:
   - '&fRată minimă de generare a energiei: &b64j/tick'
   - '&fRată maximă de generare a energiei: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fÎncarcă fără fir obiectele din inventarul tău'
-  name: '&6Încărcător Fără Fir'
+  name: 'Încărcător Fără Fir'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fStochează energie pentru un'
   - '&fPunct de Energie Fără Fir.'
-  name: '&6Bancă de Energie Fără Fir'
+  name: 'Bancă de Energie Fără Fir'
   stats:
   - '&8⇨ &e⚡ &710240 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fTransferă energia fără fir'
   - '&fde la o Bancă de Energie Fără Fir'
-  name: '&6Punct de Energie Fără Fir'
+  name: 'Punct de Energie Fără Fir'
   stats:
   - '&8⇨ &e⚡ &75120 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fTransferă obiecte fără fir'
   - '&f către Ieșirea de Obiecte Fără Fir'
-  name: '&6Intrare de Obiecte Fără Fir'
+  name: 'Intrare de Obiecte Fără Fir'
   stats:
   - '&8⇨ &e⚡ &71024 J Tampon'
   - '&8⇨ &e⚡ &78 J pe stivă de obiecte'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fTransferă obiectele fără fir'
   - '&fde la Intrarea de Obiecte Fără Fir'
-  name: '&6Ieșire de Obiecte Fără Fir'
+  name: 'Ieșire de Obiecte Fără Fir'
   stats:
   - '&8⇨ &e⚡ &71024 J Tampon'
   - '&8⇨ &e⚡ &78 J pe stivă de obiecte'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Generează un Schelet Wither
-  name: '&6Multibloc Golem Wither'
+  name: 'Multibloc Golem Wither'
   type:
   - '&7&oMultibloc'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fNucleu de Mașină din Lemn'
+  name: 'Nucleu de Mașină din Lemn'
   type:
   - '&7&oComponentă'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fProduce un material'
   - '&fcu ajutorul albinelor'
-  name: '&fStupină Mineralizată de Zinc'
+  name: 'Stupină Mineralizată de Zinc'
   stats:
   - '&8⇨ &e⚡ &716384 J Tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Plasează într-o cameră de simulare de mob pentru a activa'
-  name: '&bCard de Date Phantom'
+  name: 'Card de Date Phantom'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fGeoextras din biomuri de Munte sau Badlands'
-  name: '&6Meteor de Praf de Stele'
+  name: 'Meteor de Praf de Stele'
   type:
   - '&7&oResursă'
 VEX_DATA_CARD:
   description:
   - '&7Plasează într-o cameră de simulare de mob pentru a activa'
-  name: '&bCard de Date Vex'
+  name: 'Card de Date Vex'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Ferraille de machine avancée'
+  name: 'Ferraille de machine avancée'
   type:
   - '&7&oRessource'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Placé à l''intérieur d''une Ruche à matériaux pour accélérer sa production.'
-  name: '&6Abeille robotique avancée'
+  name: 'Abeille robotique avancée'
   type:
   - '&7&oRessource'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en aluminium'
+  name: 'Rucher minéralisé en aluminium'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en laiton d''aluminium'
+  name: 'Rucher minéralisé en laiton d''aluminium'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en bronze d''aluminium'
+  name: 'Rucher minéralisé en bronze d''aluminium'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fNoyau de machine ancien'
+  name: 'Noyau de machine ancien'
   type:
   - '&7&oComposant'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fVol créatif permanent.'
   - '&fPossède quelques réglages de vitesse.'
   - '&f&oVolez comme un oiseau~'
-  name: '&6Gemme de vol'
+  name: 'Gemme de vol'
   type:
   - '&7&oGadget'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Vol créatif dans une zone de 45 blocs'
-  name: '&6Bulle antigravité'
+  name: 'Bulle antigravité'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Clic droit sur la face d''une machine pour y aspirer automatiquement les objets'
   - '&7depuis un inventaire adjacent. Consommé à l''usage.'
-  name: '&6Amélioration d''entrée automatique'
+  name: 'Amélioration d''entrée automatique'
   type:
   - '&7&oGadget'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fRéalise automatiquement les recettes de Cuisine'
   - '&f&oÇa sent le biscuit'
-  name: '&6Cuisine automatique'
+  name: 'Cuisine automatique'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Clic droit sur la face d''une machine pour pousser automatiquement ses objets'
   - '&7de sortie dans un inventaire adjacent. Consommé à l''usage.'
-  name: '&6Amélioration de sortie automatique'
+  name: 'Amélioration de sortie automatique'
   type:
   - '&7&oGadget'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fGère les Bandes d''objet'
-  name: '&6Gestionnaire de bandeaux d''objet'
+  name: 'Gestionnaire de bandeaux d''objet'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fRepousse les créatures dans un rayon.'
-  name: '&6Fil barbelé'
+  name: 'Fil barbelé'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Placé à l''intérieur d''une Ruche à matériaux pour accélérer sa production.'
-  name: '&6Abeille'
+  name: 'Abeille'
   type:
   - '&7&oRessource'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en billon'
+  name: 'Rucher minéralisé en billon'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en laiton'
+  name: 'Rucher minéralisé en laiton'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en carbonado'
+  name: 'Rucher minéralisé en carbonado'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en charbon'
+  name: 'Rucher minéralisé en charbon'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_COAL_COKE:
-  name: '&fCoke de charbon'
+  name: 'Coke de charbon'
   type:
   - '&7&oRessource'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Contrôle un four à coke multibloc 3x3x3 en briques.'
   - '&7Convertit les objets placés dans le tonneau d''entrée en'
   - '&7produits cuits au four, avec le temps.'
-  name: '&fContrôleur de four à coke'
+  name: 'Contrôleur de four à coke'
   type:
   - '&7&oMultibloc'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en cobalt'
+  name: 'Rucher minéralisé en cobalt'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en cuivre'
+  name: 'Rucher minéralisé en cuivre'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en bronze corinthien'
+  name: 'Rucher minéralisé en bronze corinthien'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en acier de Damas'
+  name: 'Rucher minéralisé en acier de Damas'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cMoulin à œuf de dragon dégradé'
+  name: 'Moulin à œuf de dragon dégradé'
   type:
   - '&7&oComposant'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cTurbine à œuf de dragon dégradée'
+  name: 'Turbine à œuf de dragon dégradée'
   type:
   - '&7&oComposant'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cMoulin à eau dégradé'
+  name: 'Moulin à eau dégradé'
   type:
   - '&7&oComposant'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cTurbine hydraulique dégradée'
+  name: 'Turbine hydraulique dégradée'
   type:
   - '&7&oComposant'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cMoulin à vent dégradé'
+  name: 'Moulin à vent dégradé'
   type:
   - '&7&oComposant'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cÉolienne dégradée'
+  name: 'Éolienne dégradée'
   type:
   - '&7&oComposant'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en diamant'
+  name: 'Rucher minéralisé en diamant'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fNoyau de machine en diamant'
+  name: 'Noyau de machine en diamant'
   type:
   - '&7&oComposant'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fVous téléporte vers une'
   - '&fdemeure dimensionnelle séparée, puis vous ramène'
   - '&f&oDouce demeure'
-  name: '&6Maison dimensionnelle'
+  name: 'Maison dimensionnelle'
   type:
   - '&7&oGadget'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Échange la durabilité contre de l''énergie.'
-  name: '&bGénérateur d''usure'
+  name: 'Générateur d''usure'
   stats:
   - '&8⇨ &e⚡ &7256 J de tampon'
   - '&8⇨ &e⚡ &78 J par point de durabilité'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en duralumin'
+  name: 'Rucher minéralisé en duralumin'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Se dégrade avec le temps.'
-  name: '&bMoulin à œuf de dragon'
+  name: 'Moulin à œuf de dragon'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J de tampon'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Se dégrade avec le temps.'
-  name: '&bTurbine à œuf de dragon'
+  name: 'Turbine à œuf de dragon'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J de tampon'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fVous nourrit automatiquement grâce à l''énergie'
   - '&f&oStimulez vos sens.'
-  name: '&6Stimulateur électrique'
+  name: 'Stimulateur électrique'
   type:
   - '&7&oGadget'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en émeraude'
+  name: 'Rucher minéralisé en émeraude'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bNoyau de machine enchanté'
+  name: 'Noyau de machine enchanté'
   type:
   - '&7&oComposant'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fFait pousser automatiquement les &dfleurs de chorus.'
-  name: '&dChambre de croissance de l''End'
+  name: 'Chambre de croissance de l''End'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fFait pousser automatiquement les &dfleurs de chorus.'
   - '&cProduction 3x.'
-  name: '&dChambre de croissance de l''End MK2'
+  name: 'Chambre de croissance de l''End MK2'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMachine'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cComposant d''entrée d''énergie'
+  name: 'Composant d''entrée d''énergie'
   type:
   - '&7&oComposant'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cComposant de sortie d''énergie'
+  name: 'Composant de sortie d''énergie'
   type:
   - '&7&oComposant'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cComposant de stockage d''énergie'
+  name: 'Composant de stockage d''énergie'
   type:
   - '&7&oComposant'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fChauffe de l''extérieur les fours, les hauts fourneaux'
   - '&fet les fumoirs.'
-  name: '&6Chauffage externe'
+  name: 'Chauffage externe'
   stats:
   - '&8⇨ &e⚡ &72048 J de tampon'
   - '&8⇨ &e⚡ &7128 J par bloc chauffé'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en ferrosilicium'
+  name: 'Rucher minéralisé en ferrosilicium'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Un seau spécial qui accumule le fluide quand vous remplissez ou videz'
   - '&7des seaux vanilla à proximité, stockant jusqu''à 16,000 mB.'
-  name: '&fRéservoir de fluide'
+  name: 'Réservoir de fluide'
   stats:
   - '&7Capacité : &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Échange la faim contre de l''énergie'
-  name: '&bGénérateur culinaire'
+  name: 'Générateur culinaire'
   stats:
   - '&8⇨ &e⚡ &7256 J Tampon'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGénérateur'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Essence spectrale'
+  name: 'Essence spectrale'
   type:
   - '&7&oRessource'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en fer doré'
+  name: 'Rucher minéralisé en fer doré'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en or'
+  name: 'Rucher minéralisé en or'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fFait pousser automatiquement les &eplantes&f.'
   - '&f&oC''est comme une petite serre !'
-  name: '&6Chambre de croissance'
+  name: 'Chambre de croissance'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fFait pousser automatiquement les &eplantes&f.'
   - '&f&oC''est comme une petite serre !'
   - '&cProduction 3x.'
-  name: '&6Chambre de croissance MK2'
+  name: 'Chambre de croissance MK2'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en métal durci'
+  name: 'Rucher minéralisé en métal durci'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fAppliqué à une armure ou à des outils'
   - '&fvous donne 2 niveaux de Célérité'
   - '&f&oAmélioration !'
-  name: '&6Bandeau d''objet de hâte'
+  name: 'Bandeau d''objet de hâte'
   type:
   - '&7&oTalisman'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fAppliqué à une armure ou à des outils'
   - '&fvous donne 2 niveaux de Gain de vie'
   - '&f&oAmélioration !'
-  name: '&6Bandeau d''objet de santé'
+  name: 'Bandeau d''objet de santé'
   type:
   - '&7&oTalisman'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Un seau de Miel liquide utilisé dans les recettes et les machines.'
-  name: '&fSeau de miel'
+  name: 'Seau de miel'
   stats:
   - '&7Capacité : &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fFiltre les objets au sol qui se trouvent dans son inventaire'
-  name: '&6Filtre d''inventaire'
+  name: 'Filtre d''inventaire'
   type:
   - '&7&oGadget'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en fer'
+  name: 'Rucher minéralisé en fer'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fNoyau de machine en fer'
+  name: 'Noyau de machine en fer'
   type:
   - '&7&oComposant'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fRéalise automatiquement les recettes de Cuisine'
   - '&f&oÇa sent le biscuit'
-  name: '&6Fabricateur automatique de cuisine'
+  name: 'Fabricateur automatique de cuisine'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en lapis-lazuli'
+  name: 'Rucher minéralisé en lapis-lazuli'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Un fluide en bouteille utilisé comme source de Lave dans les recettes et les machines.'
-  name: '&fBouteille de lave'
+  name: 'Bouteille de lave'
   stats:
   - '&7Capacité : &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en plomb'
+  name: 'Rucher minéralisé en plomb'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fSimple attrapeur de liquide.'
-  name: '&6Réservoir de liquide portable'
+  name: 'Réservoir de liquide portable'
   stats:
   - '&7Capacité : &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Clic droit pour attraper un fluide
   - Shift + clic pour placer un fluide
 DYNATECH_LIVINGROCK:
-  name: '&6Roche vivante'
+  name: 'Roche vivante'
   type:
   - '&7&oRessource'
 DYNATECH_LIVINGWOOD:
-  name: '&6Bois vivant'
+  name: 'Bois vivant'
   type:
   - '&7&oRessource'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Ferraille de machine'
+  name: 'Ferraille de machine'
   type:
   - '&7&oRessource'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en magnésium'
+  name: 'Rucher minéralisé en magnésium'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fEn utilisant l''énergie et les abeilles, génère lentement des matériaux.'
-  name: '&6Ruche de matériaux'
+  name: 'Ruche de matériaux'
   stats:
   - '&a☢&7 Niveau de radiation : &6ÉLEVÉ'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Un fluide en bouteille utilisé comme source de Lait dans les recettes et les machines.'
-  name: '&fBouteille de lait'
+  name: 'Bouteille de lait'
   stats:
   - '&7Capacité : &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en netherite'
+  name: 'Rucher minéralisé en netherite'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fFait pousser automatiquement les plantes du &cNether&f.'
-  name: '&cChambre de croissance du Nether'
+  name: 'Chambre de croissance du Nether'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fFait pousser automatiquement les plantes du &cNether&f.'
   - '&cProduction 3x.'
-  name: '&cChambre de croissance du Nether MK2'
+  name: 'Chambre de croissance du Nether MK2'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en nickel'
+  name: 'Rucher minéralisé en nickel'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fFait pousser automatiquement les plantes &9aquatiques&f.'
   - Peut faire revivre le corail mort !
-  name: '&bChambre de croissance océanique'
+  name: 'Chambre de croissance océanique'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fFait pousser automatiquement les plantes &9aquatiques&f.'
   - Peut faire revivre le corail mort !
   - '&cProduction 3x.'
-  name: '&bChambre de croissance océanique MK2'
+  name: 'Chambre de croissance océanique MK2'
   stats:
   - '&8⇨ &b⚡ &7Vitesse : &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fEn utilisant de la Pierre ou du Netherrack et de l''énergie, il crée leurs minerais respectifs.'
-  name: '&6Orchidée à minerai'
+  name: 'Orchidée à minerai'
   stats:
   - '&8⇨ &e⚡ &71024 J par bloc converti.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fAjoutez des étincelles de nature pour créer des fleurs puissantes'
-  name: '&dApothicaire à pétales'
+  name: 'Apothicaire à pétales'
   type:
   - '&7&oMachine'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fVous permet de stocker de la nourriture'
   - '&fLes consomme automatiquement quand vous avez faim'
   - '&fDoit être dans votre inventaire'
-  name: '&6Panier de pique-nique'
+  name: 'Panier de pique-nique'
   stats:
   - '&fTaille : &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Un seau de Potion liquide utilisé dans les recettes et les machines.'
-  name: '&fSeau de potion'
+  name: 'Seau de potion'
   stats:
   - '&7Capacité : &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fApplicateur d''effet de potion à distance sur plusieurs personnes.'
-  name: '&6Arroseur de potion'
+  name: 'Arroseur de potion'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en quartz'
+  name: 'Rucher minéralisé en quartz'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Affiche un livre consultable de chaque recette ajoutée par DynaTech.'
-  name: '&6Livre de recettes'
+  name: 'Livre de recettes'
   type:
   - '&7&oGadget'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en redstone'
+  name: 'Rucher minéralisé en redstone'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en alliage de redstone'
+  name: 'Rucher minéralisé en alliage de redstone'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en alliage renforcé'
+  name: 'Rucher minéralisé en alliage renforcé'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Placé à l''intérieur d''une Ruche à matériaux pour accélérer sa production.'
-  name: '&6Abeille robotique'
+  name: 'Abeille robotique'
   type:
   - '&7&oRessource'
 DYNATECH_SCOOP:
   description:
   - '&fUtilisé pour capturer les abeilles.'
   - '&f&oFaites attention à ne pas vous faire piquer'
-  name: '&6Pelle'
+  name: 'Pelle'
   type:
   - '&7&oOutil'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fExtrait les graines des objets à base de plantes.'
-  name: '&6Cueilleur de graines'
+  name: 'Cueilleur de graines'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en argent'
+  name: 'Rucher minéralisé en argent'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en soudure'
+  name: 'Rucher minéralisé en soudure'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fLes consomme automatiquement quand vous avez faim'
   - '&fDoit être dans votre inventaire'
   - '&dLié à l''âme'
-  name: '&6Panier de pique-nique lié à l''âme'
+  name: 'Panier de pique-nique lié à l''âme'
   stats:
   - '&fTaille : &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eClic droit &7pour ouvrir.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fLingot d''acier inoxydable'
+  name: 'Lingot d''acier inoxydable'
   type:
   - '&7&oRessource'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRotor en acier inoxydable'
+  name: 'Rotor en acier inoxydable'
   type:
   - '&7&oRessource'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Échange la Poudre d''étoile contre une grande quantité d''énergie.'
-  name: '&bRéacteur à poussière d''étoile'
+  name: 'Réacteur à poussière d''étoile'
   stats:
   - '&8⇨ &e⚡ &732768 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGénérateur'
 DYNATECH_STAR_DUST:
-  name: '&6Poussière d''étoile'
+  name: 'Poussière d''étoile'
   type:
   - '&7&oRessource'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en acier'
+  name: 'Rucher minéralisé en acier'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fNoyau de machine en pierre'
+  name: 'Noyau de machine en pierre'
   type:
   - '&7&oComposant'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en diamant synthétique'
+  name: 'Rucher minéralisé en diamant synthétique'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en émeraude synthétique'
+  name: 'Rucher minéralisé en émeraude synthétique'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en saphir synthétique'
+  name: 'Rucher minéralisé en saphir synthétique'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fTransfère les objets et l''énergie sans fil'
   - '&fIls sont même 2-directionnels !'
-  name: '&6Tesseract'
+  name: 'Tesseract'
   stats:
   - '&8⇨ &e⚡ &765535 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oIl scintille et change de forme dans vos mains'
-  name: '&6Objet tesseractant'
+  name: 'Objet tesseractant'
   type:
   - '&7&oRessource'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Utilisé pour lier 2 Tesseracts ensemble.'
-  name: '&6Lieur de tesseract'
+  name: 'Lieur de tesseract'
   type:
   - '&7&oOutil'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en étain'
+  name: 'Rucher minéralisé en étain'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_VEX_GEM:
-  name: '&6Gemme de vex'
+  name: 'Gemme de vex'
   type:
   - '&7&oRessource'
 DYNATECH_WATER_MILL:
   description:
   - '&7Se dégrade avec le temps.'
-  name: '&bMoulin à eau'
+  name: 'Moulin à eau'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J de tampon'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Se dégrade avec le temps.'
-  name: '&bTurbine hydraulique'
+  name: 'Turbine hydraulique'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J de tampon'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fContrôle la météo lorsqu''on lui donne un objet clé.'
-  name: '&6Contrôleur météo'
+  name: 'Contrôleur météo'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Se dégrade avec le temps.'
-  name: '&bMoulin à vent'
+  name: 'Moulin à vent'
   stats:
   - '&fTaux de génération d''énergie minimum : &b16j/tick'
   - '&fTaux de génération d''énergie maximum : &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Se dégrade avec le temps.'
-  name: '&bÉolienne'
+  name: 'Éolienne'
   stats:
   - '&fTaux de génération d''énergie minimum : &b64j/tick'
   - '&fTaux de génération d''énergie maximum : &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fCharge sans fil les objets de votre inventaire'
-  name: '&6Chargeur sans fil'
+  name: 'Chargeur sans fil'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fStocke l''énergie pour un'
   - '&fPoint d''énergie sans fil à utiliser.'
-  name: '&6Banque d''énergie sans fil'
+  name: 'Banque d''énergie sans fil'
   stats:
   - '&8⇨ &e⚡ &710240 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fTransfère l''énergie sans fil'
   - '&fdepuis une Banque d''énergie sans fil'
-  name: '&6Point d''énergie sans fil'
+  name: 'Point d''énergie sans fil'
   stats:
   - '&8⇨ &e⚡ &75120 J Tampon'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fTransfère les objets sans fil'
   - '&f vers la Sortie d''objets sans fil'
-  name: '&6Entrée d''objet sans fil'
+  name: 'Entrée d''objet sans fil'
   stats:
   - '&8⇨ &e⚡ &71024 J de tampon'
   - '&8⇨ &e⚡ &78 J par pile d''objets'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fTransfère les objets sans fil'
   - '&fdepuis l''Entrée d''objets sans fil'
-  name: '&6Sortie d''objet sans fil'
+  name: 'Sortie d''objet sans fil'
   stats:
   - '&8⇨ &e⚡ &71024 J de tampon'
   - '&8⇨ &e⚡ &78 J par pile d''objets'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Fait apparaître un Squelette Wither
-  name: '&6MultiBloc de golem wither'
+  name: 'MultiBloc de golem wither'
   type:
   - '&7&oMultibloc'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fNoyau de machine en bois'
+  name: 'Noyau de machine en bois'
   type:
   - '&7&oComposant'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fProduit un matériau'
   - '&favec l''aide des abeilles'
-  name: '&fRucher minéralisé en zinc'
+  name: 'Rucher minéralisé en zinc'
   stats:
   - '&8⇨ &e⚡ &716384 J de tampon'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Placer dans une chambre de simulation de créature pour activer'
-  name: '&bCarte de données de Phantom'
+  name: 'Carte de données de Phantom'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fGéo-extrait des biomes de Montagne ou de Badlands'
-  name: '&6Météore de poussière d''étoile'
+  name: 'Météore de poussière d''étoile'
   type:
   - '&7&oRessource'
 VEX_DATA_CARD:
   description:
   - '&7Placer dans une chambre de simulation de créature pour activer'
-  name: '&bCarte de données de Vex'
+  name: 'Carte de données de Vex'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

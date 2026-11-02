@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Kehittynyt koneromu'
+  name: 'Kehittynyt koneromu'
   type:
   - '&7&oResurssi'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Asetetaan materiaalipesään nopeuttamaan sen tuotantoa.'
-  name: '&6Kehittynyt robottimehiläinen'
+  name: 'Kehittynyt robottimehiläinen'
   type:
   - '&7&oResurssi'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fAlumiinimineralisoitu mehiläistarha'
+  name: 'Alumiinimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fAlumiinimessinkimineralisoitu mehiläistarha'
+  name: 'Alumiinimessinkimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fAlumiinipronssimineralisoitu mehiläistarha'
+  name: 'Alumiinipronssimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oKone'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fMuinainen koneen ydin'
+  name: 'Muinainen koneen ydin'
   type:
   - '&7&oKomponentti'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fPysyvä luomistilan lento.'
   - '&fSisältää nopeuden säätöasetuksia.'
   - '&f&oLennä kuin lintu~'
-  name: '&6Lentojalokivi'
+  name: 'Lentojalokivi'
   type:
   - '&7&oGadgetti'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Luomistilan lento 45 palikan alueella'
-  name: '&6Antipainovoimakupla'
+  name: 'Antipainovoimakupla'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Napsauta oikealla koneen pintaa, niin se vetää esineitä automaattisesti'
   - '&7siihen viereisestä inventaariosta. Kuluu käytössä.'
-  name: '&6Automaattisen syötön päivitys'
+  name: 'Automaattisen syötön päivitys'
   type:
   - '&7&oGadgetti'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fValmistaa keittiöreseptejä automaattisesti'
   - '&f&oTuoksuu kekseiltä'
-  name: '&6Automaattikeittiö'
+  name: 'Automaattikeittiö'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Napsauta oikealla koneen pintaa, niin se työntää automaattisesti ulostulonsa'
   - '&7esineet viereiseen inventaarioon. Kuluu käytössä.'
-  name: '&6Automaattisen ulostulon päivitys'
+  name: 'Automaattisen ulostulon päivitys'
   type:
   - '&7&oGadgetti'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fHallinnoi esinenauhoja'
-  name: '&6Esinenauhojen hallinta'
+  name: 'Esinenauhojen hallinta'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fTyöntää mobeja pois säteen sisällä.'
-  name: '&6Piikkilanka'
+  name: 'Piikkilanka'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Asetetaan materiaalipesään nopeuttamaan sen tuotantoa.'
-  name: '&6Mehiläinen'
+  name: 'Mehiläinen'
   type:
   - '&7&oResurssi'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fBillonmineralisoitu mehiläistarha'
+  name: 'Billonmineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fMessinkimineralisoitu mehiläistarha'
+  name: 'Messinkimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKarbonadomineralisoitu mehiläistarha'
+  name: 'Karbonadomineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKivihiilimineralisoitu mehiläistarha'
+  name: 'Kivihiilimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oKone'
 DYNATECH_COAL_COKE:
-  name: '&fKivihiilikoksi'
+  name: 'Kivihiilikoksi'
   type:
   - '&7&oResurssi'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Ohjaa 3x3x3 tiilistä monipalikkakoksiuunia.'
   - '&7Muuntaa syöttötynnyriin asetetut esineet'
   - '&7uunissa kypsennetyiksi tuotteiksi ajan myötä.'
-  name: '&fKoksiuunin ohjain'
+  name: 'Koksiuunin ohjain'
   type:
   - '&7&oMultiblokki'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKobolttimineralisoitu mehiläistarha'
+  name: 'Kobolttimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKuparimineralisoitu mehiläistarha'
+  name: 'Kuparimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKorinttilaispronssimineralisoitu mehiläistarha'
+  name: 'Korinttilaispronssimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fDamaskosteräsmineralisoitu mehiläistarha'
+  name: 'Damaskosteräsmineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oKone'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cKulunut lohikäärmeenmunamylly'
+  name: 'Kulunut lohikäärmeenmunamylly'
   type:
   - '&7&oKomponentti'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cKulunut lohikäärmeenmunaturbiini'
+  name: 'Kulunut lohikäärmeenmunaturbiini'
   type:
   - '&7&oKomponentti'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cKulunut vesimylly'
+  name: 'Kulunut vesimylly'
   type:
   - '&7&oKomponentti'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cKulunut vesiturbiini'
+  name: 'Kulunut vesiturbiini'
   type:
   - '&7&oKomponentti'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cKulunut tuulimylly'
+  name: 'Kulunut tuulimylly'
   type:
   - '&7&oKomponentti'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cKulunut tuuliturbiini'
+  name: 'Kulunut tuuliturbiini'
   type:
   - '&7&oKomponentti'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fTimanttimineralisoitu mehiläistarha'
+  name: 'Timanttimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oKone'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fTimanttinen koneen ydin'
+  name: 'Timanttinen koneen ydin'
   type:
   - '&7&oKomponentti'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fTeleporttaa sinut'
   - '&ferilliseen ulottuvuuskotiin ja takaisin'
   - '&f&oKoti, suloinen koti'
-  name: '&6Ulottuvuuskoti'
+  name: 'Ulottuvuuskoti'
   type:
   - '&7&oGadgetti'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Vaihtaa kestävyyttä virraksi.'
-  name: '&bKulutusgeneraattori'
+  name: 'Kulutusgeneraattori'
   stats:
   - '&8⇨ &e⚡ &7256 J puskuri'
   - '&8⇨ &e⚡ &78 J kestävyyspistettä kohden'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fDuralumiinimineralisoitu mehiläistarha'
+  name: 'Duralumiinimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Kuluu ajan myötä.'
-  name: '&bLohikäärmeenmunamylly'
+  name: 'Lohikäärmeenmunamylly'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J puskuri'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Kuluu ajan myötä.'
-  name: '&bLohikäärmeenmunaturbiini'
+  name: 'Lohikäärmeenmunaturbiini'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J puskuri'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fSyöttää sinua automaattisesti energiaa vastaan'
   - '&f&oStimuloi aistejasi.'
-  name: '&6Sähköinen stimulaattori'
+  name: 'Sähköinen stimulaattori'
   type:
   - '&7&oGadgetti'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fSmaragdimineralisoitu mehiläistarha'
+  name: 'Smaragdimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oKone'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bLumottu koneen ydin'
+  name: 'Lumottu koneen ydin'
   type:
   - '&7&oKomponentti'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fKasvattaa automaattisesti &dkoorikukkia.'
-  name: '&dEndin kasvukammio'
+  name: 'Endin kasvukammio'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fKasvattaa automaattisesti &dkoorikukkia.'
   - '&c3x tuotanto.'
-  name: '&dEndin kasvukammio MK2'
+  name: 'Endin kasvukammio MK2'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oKone'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cEnergiasyöttökomponentti'
+  name: 'Energiasyöttökomponentti'
   type:
   - '&7&oKomponentti'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cEnergiaulostulokomponentti'
+  name: 'Energiaulostulokomponentti'
   type:
   - '&7&oKomponentti'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cEnergiavarastokomponentti'
+  name: 'Energiavarastokomponentti'
   type:
   - '&7&oKomponentti'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fLämmittää ulkoisesti sulatusuuneja, masuuneja'
   - '&fja savustimia.'
-  name: '&6Ulkoinen lämmitin'
+  name: 'Ulkoinen lämmitin'
   stats:
   - '&8⇨ &e⚡ &72048 J puskuri'
   - '&8⇨ &e⚡ &7128 J lämmitettyä palikkaa kohden'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fFerrosilisiummineralisoitu mehiläistarha'
+  name: 'Ferrosilisiummineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Erikoissanko, joka kerää nestettä kun täytät tai tyhjennät'
   - '&7vanilla-sankoja lähellä, varastoiden jopa 16,000 mB.'
-  name: '&fNestesäiliö'
+  name: 'Nestesäiliö'
   stats:
   - '&7Kapasiteetti: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Vaihtaa nälkää virraksi'
-  name: '&bKulinaarinen generaattori'
+  name: 'Kulinaarinen generaattori'
   stats:
   - '&8⇨ &e⚡ &7256 J puskuri'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGeneraattori'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Aavemainen essenssi'
+  name: 'Aavemainen essenssi'
   type:
   - '&7&oResurssi'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKullattu rauta -mineralisoitu mehiläistarha'
+  name: 'Kullattu rauta -mineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKultamineralisoitu mehiläistarha'
+  name: 'Kultamineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fKasvattaa automaattisesti &ekasveja&f.'
   - '&f&oSe on kuin pieni kasvihuone!'
-  name: '&6Kasvukammio'
+  name: 'Kasvukammio'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fKasvattaa automaattisesti &ekasveja&f.'
   - '&f&oSe on kuin pieni kasvihuone!'
   - '&c3x tuotanto.'
-  name: '&6Kasvukammio MK2'
+  name: 'Kasvukammio MK2'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKarkaistu metalli -mineralisoitu mehiläistarha'
+  name: 'Karkaistu metalli -mineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fKun sitä käytetään haarniskaan tai työkaluihin'
   - '&fse antaa sinulle 2 tasoa Kiirettä'
   - '&f&oTehostus!'
-  name: '&6Kiirehtivä esinenauha'
+  name: 'Kiirehtivä esinenauha'
   type:
   - '&7&oTalismaani'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fKun sitä käytetään haarniskaan tai työkaluihin'
   - '&fse antaa sinulle 2 tasoa Terveystehostusta'
   - '&f&oTehostus!'
-  name: '&6Terveellinen esinenauha'
+  name: 'Terveellinen esinenauha'
   type:
   - '&7&oTalismaani'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Sanko hunajanestettä, jota käytetään resepteissä ja koneissa.'
-  name: '&fHunajasanko'
+  name: 'Hunajasanko'
   stats:
   - '&7Kapasiteetti: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fSuodattaa maassa olevat esineet, jotka ovat sen inventaariossa'
-  name: '&6Inventaariosuodatin'
+  name: 'Inventaariosuodatin'
   type:
   - '&7&oGadgetti'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fRautamineralisoitu mehiläistarha'
+  name: 'Rautamineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oKone'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fRautainen koneen ydin'
+  name: 'Rautainen koneen ydin'
   type:
   - '&7&oKomponentti'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fValmistaa keittiöreseptejä automaattisesti'
   - '&f&oTuoksuu kekseiltä'
-  name: '&6Keittiön automaattivalmistin'
+  name: 'Keittiön automaattivalmistin'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fLapis lazuli -mineralisoitu mehiläistarha'
+  name: 'Lapis lazuli -mineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Pulloon suljettu neste, jota käytetään laavan lähteenä resepteissä ja koneissa.'
-  name: '&fLaavapullo'
+  name: 'Laavapullo'
   stats:
   - '&7Kapasiteetti: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fLyijymineralisoitu mehiläistarha'
+  name: 'Lyijymineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fYksinkertainen nesteen nappaaja.'
-  name: '&6Kannettava nestesäiliö'
+  name: 'Kannettava nestesäiliö'
   stats:
   - '&7Kapasiteetti: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Napsauta oikealla napataksesi nesteen
   - Shift-napsauta asettaaksesi nesteen
 DYNATECH_LIVINGROCK:
-  name: '&6Eläväkivi'
+  name: 'Eläväkivi'
   type:
   - '&7&oResurssi'
 DYNATECH_LIVINGWOOD:
-  name: '&6Eläväpuu'
+  name: 'Eläväpuu'
   type:
   - '&7&oResurssi'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Koneromu'
+  name: 'Koneromu'
   type:
   - '&7&oResurssi'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fMagnesiummineralisoitu mehiläistarha'
+  name: 'Magnesiummineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fTuottaa hitaasti materiaaleja virran ja mehiläisten avulla.'
-  name: '&6Materiaalipesä'
+  name: 'Materiaalipesä'
   stats:
   - '&a☢&7 Säteilytaso: &6KORKEA'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Pulloon suljettu neste, jota käytetään maidon lähteenä resepteissä ja koneissa.'
-  name: '&fMaitopullo'
+  name: 'Maitopullo'
   stats:
   - '&7Kapasiteetti: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fNetheriittimineralisoitu mehiläistarha'
+  name: 'Netheriittimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fKasvattaa automaattisesti &cnether&fkasveja.'
-  name: '&cNetherin kasvukammio'
+  name: 'Netherin kasvukammio'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fKasvattaa automaattisesti &cnether&fkasveja.'
   - '&c3x tuotanto.'
-  name: '&cNetherin kasvukammio MK2'
+  name: 'Netherin kasvukammio MK2'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fNikkelimineralisoitu mehiläistarha'
+  name: 'Nikkelimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fKasvattaa automaattisesti &9vesi&fkasveja.'
   - Voi elvyttää kuolleen korallin!
-  name: '&bMerikasvukammio'
+  name: 'Merikasvukammio'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fKasvattaa automaattisesti &9vesi&fkasveja.'
   - Voi elvyttää kuolleen korallin!
   - '&c3x tuotanto.'
-  name: '&bMerikasvukammio MK2'
+  name: 'Merikasvukammio MK2'
   stats:
   - '&8⇨ &b⚡ &7Nopeus: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fKiven tai Netherrackin ja virran avulla se tekee niiden vastaavat malmit.'
-  name: '&6Malmiorkidea'
+  name: 'Malmiorkidea'
   stats:
   - '&8⇨ &e⚡ &71024 J muunnettua palikkaa kohden.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fLisää luonnon kipinöitä tehdäksesi voimakkaita kukkia'
-  name: '&dTerälehtiapteekki'
+  name: 'Terälehtiapteekki'
   type:
   - '&7&oKone'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fMahdollistaa ruoan varastoinnin'
   - '&fKuluttaa sen automaattisesti, kun olet nälkäinen'
   - '&fTäytyy olla inventaariossasi'
-  name: '&6Piknikkori'
+  name: 'Piknikkori'
   stats:
   - '&fKoko: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Sanko taikajuomanestettä, jota käytetään resepteissä ja koneissa.'
-  name: '&fTaikajuomasanko'
+  name: 'Taikajuomasanko'
   stats:
   - '&7Kapasiteetti: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fEtäisyydelle vaikuttava usean henkilön taikajuomavaikutuksen levittäjä.'
-  name: '&6Taikajuomasuihkutin'
+  name: 'Taikajuomasuihkutin'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fKvartsimineralisoitu mehiläistarha'
+  name: 'Kvartsimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Näyttää haettavan kirjan jokaisesta DynaTechin lisäämästä reseptistä.'
-  name: '&6Reseptikirja'
+  name: 'Reseptikirja'
   type:
   - '&7&oGadgetti'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fPunakivimineralisoitu mehiläistarha'
+  name: 'Punakivimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fPunakivimetalliseos -mineralisoitu mehiläistarha'
+  name: 'Punakivimetalliseos -mineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fVahvistettu metalliseos -mineralisoitu mehiläistarha'
+  name: 'Vahvistettu metalliseos -mineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Asetetaan materiaalipesään nopeuttamaan sen tuotantoa.'
-  name: '&6Robottimehiläinen'
+  name: 'Robottimehiläinen'
   type:
   - '&7&oResurssi'
 DYNATECH_SCOOP:
   description:
   - '&fKäytetään mehiläisten pyydystämiseen.'
   - '&f&oVaro, ettet tule pistetyksi'
-  name: '&6Kauha'
+  name: 'Kauha'
   type:
   - '&7&oTyökalu'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fVedä siemeniä kasvipohjaisista esineistä.'
-  name: '&6Siemennyppijä'
+  name: 'Siemennyppijä'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fHopeamineralisoitu mehiläistarha'
+  name: 'Hopeamineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fJuotemineralisoitu mehiläistarha'
+  name: 'Juotemineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fKuluttaa sen automaattisesti, kun olet nälkäinen'
   - '&fTäytyy olla inventaariossasi'
   - '&dSielusidottu'
-  name: '&6Sielusidottu piknikkori'
+  name: 'Sielusidottu piknikkori'
   stats:
   - '&fKoko: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eNapsauta oikealla &7avataksesi.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fRuostumaton teräsharkko'
+  name: 'Ruostumaton teräsharkko'
   type:
   - '&7&oResurssi'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRuostumaton teräsroottori'
+  name: 'Ruostumaton teräsroottori'
   type:
   - '&7&oResurssi'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Vaihtaa tähtipölyä suureen määrään virtaa.'
-  name: '&bTähtipölyreaktori'
+  name: 'Tähtipölyreaktori'
   stats:
   - '&8⇨ &e⚡ &732768 J puskuri'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGeneraattori'
 DYNATECH_STAR_DUST:
-  name: '&6Tähtipöly'
+  name: 'Tähtipöly'
   type:
   - '&7&oResurssi'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fTeräsmineralisoitu mehiläistarha'
+  name: 'Teräsmineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oKone'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fKivinen koneen ydin'
+  name: 'Kivinen koneen ydin'
   type:
   - '&7&oKomponentti'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fSynteettinen timantti -mineralisoitu mehiläistarha'
+  name: 'Synteettinen timantti -mineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fSynteettinen smaragdi -mineralisoitu mehiläistarha'
+  name: 'Synteettinen smaragdi -mineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fSynteettinen safiiri -mineralisoitu mehiläistarha'
+  name: 'Synteettinen safiiri -mineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fSiirtää esineitä ja energiaa langattomasti'
   - '&fNämä ovat jopa 2-suuntaisia!'
-  name: '&6Tesserakti'
+  name: 'Tesserakti'
   stats:
   - '&8⇨ &e⚡ &765535 J puskuri'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oSe kimaltaa ja muuttaa muotoaan käsissäsi'
-  name: '&6Tesseroiva esine'
+  name: 'Tesseroiva esine'
   type:
   - '&7&oResurssi'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Käytetään 2 Tesseraktin sitomiseen yhteen.'
-  name: '&6Tesserakin sitoja'
+  name: 'Tesserakin sitoja'
   type:
   - '&7&oTyökalu'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fTinamineralisoitu mehiläistarha'
+  name: 'Tinamineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oKone'
 DYNATECH_VEX_GEM:
-  name: '&6Vexin jalokivi'
+  name: 'Vexin jalokivi'
   type:
   - '&7&oResurssi'
 DYNATECH_WATER_MILL:
   description:
   - '&7Kuluu ajan myötä.'
-  name: '&bVesimylly'
+  name: 'Vesimylly'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J puskuri'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Kuluu ajan myötä.'
-  name: '&bVesiturbiini'
+  name: 'Vesiturbiini'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J puskuri'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fOhjaa säätä, kun sille annetaan avainesine.'
-  name: '&6Sääohjain'
+  name: 'Sääohjain'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Kuluu ajan myötä.'
-  name: '&bTuulimylly'
+  name: 'Tuulimylly'
   stats:
   - '&fEnergiantuotannon vähimmäisnopeus: &b16j/tikki'
   - '&fEnergiantuotannon enimmäisnopeus: &b64j/tikki'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Kuluu ajan myötä.'
-  name: '&bTuuliturbiini'
+  name: 'Tuuliturbiini'
   stats:
   - '&fEnergiantuotannon vähimmäisnopeus: &b64j/tikki'
   - '&fEnergiantuotannon enimmäisnopeus: &b256j/tikki'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fLataa esineitä langattomasti inventaariossasi'
-  name: '&6Langaton laturi'
+  name: 'Langaton laturi'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fVarastoi virtaa'
   - '&flangattoman energiapisteen käyttöön.'
-  name: '&6Langaton energiapankki'
+  name: 'Langaton energiapankki'
   stats:
   - '&8⇨ &e⚡ &710240 J puskuri'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fSiirtää energiaa langattomasti'
   - '&flangattomasta energiapankista'
-  name: '&6Langaton energiapiste'
+  name: 'Langaton energiapiste'
   stats:
   - '&8⇨ &e⚡ &75120 J puskuri'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fSiirtää esineitä langattomasti'
   - '&f langattomaan esineulostuloon'
-  name: '&6Langaton esinesyöttö'
+  name: 'Langaton esinesyöttö'
   stats:
   - '&8⇨ &e⚡ &71024 J puskuri'
   - '&8⇨ &e⚡ &78 J esinepinoa kohden'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fSiirrä esineitä langattomasti'
   - '&flangattomasta esinesyötöstä'
-  name: '&6Langaton esineulostulo'
+  name: 'Langaton esineulostulo'
   stats:
   - '&8⇨ &e⚡ &71024 J puskuri'
   - '&8⇨ &e⚡ &78 J esinepinoa kohden'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Kutsuu Wither-luurangon
-  name: '&6Wither-golemin monipalikka'
+  name: 'Wither-golemin monipalikka'
   type:
   - '&7&oMultiblokki'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fPuinen koneen ydin'
+  name: 'Puinen koneen ydin'
   type:
   - '&7&oKomponentti'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fTuottaa materiaalia'
   - '&fmehiläisten avulla'
-  name: '&fSinkkimineralisoitu mehiläistarha'
+  name: 'Sinkkimineralisoitu mehiläistarha'
   stats:
   - '&8⇨ &e⚡ &716384 J puskuri'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Aseta mobisimulaatiokammioon aktivoidaksesi'
-  name: '&bPhantomin datakortti'
+  name: 'Phantomin datakortti'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fGeolouhittu vuoristo- tai joutomaabiomeista'
-  name: '&6Tähtipölymeteori'
+  name: 'Tähtipölymeteori'
   type:
   - '&7&oResurssi'
 VEX_DATA_CARD:
   description:
   - '&7Aseta mobisimulaatiokammioon aktivoidaksesi'
-  name: '&bVexin datakortti'
+  name: 'Vexin datakortti'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

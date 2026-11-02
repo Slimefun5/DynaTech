@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Skrap Mesin Lanjutan'
+  name: 'Skrap Mesin Lanjutan'
   type:
   - '&7&oSumber'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Diletakkan di dalam Sarang Bahan untuk mempercepat pengeluarannya.'
-  name: '&6Lebah Robotik Lanjutan'
+  name: 'Lebah Robotik Lanjutan'
   type:
   - '&7&oSumber'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Aluminium'
+  name: 'Apiari Bermineral Aluminium'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Loyang Aluminium'
+  name: 'Apiari Bermineral Loyang Aluminium'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Gangsa Aluminium'
+  name: 'Apiari Bermineral Gangsa Aluminium'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMesin'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fTeras Mesin Purba'
+  name: 'Teras Mesin Purba'
   type:
   - '&7&oKomponen'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fPenerbangan Kreatif Kekal.'
   - '&fMempunyai beberapa tetapan pelarasan kelajuan.'
   - '&f&oTerbang seperti burung~'
-  name: '&6Permata Terbang'
+  name: 'Permata Terbang'
   type:
   - '&7&oGajet'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Penerbangan Kreatif dalam kawasan 45 blok'
-  name: '&6Buih Antigraviti'
+  name: 'Buih Antigraviti'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Klik kanan pada muka mesin untuk menarik item secara automatik'
   - '&7ke dalamnya dari inventori bersebelahan. Habis digunakan.'
-  name: '&6Naik Taraf Masukan Auto'
+  name: 'Naik Taraf Masukan Auto'
   type:
   - '&7&oGajet'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fMembuat resipi Dapur secara automatik'
   - '&f&oBerbau seperti biskut'
-  name: '&6Dapur Auto'
+  name: 'Dapur Auto'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Klik kanan pada muka mesin untuk menolak item keluarannya'
   - '&7secara automatik ke inventori bersebelahan. Habis digunakan.'
-  name: '&6Naik Taraf Keluaran Auto'
+  name: 'Naik Taraf Keluaran Auto'
   type:
   - '&7&oGajet'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fMengurus Gelang Item'
-  name: '&6Pengurus Gelang Item'
+  name: 'Pengurus Gelang Item'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fMenolak mob menjauh dalam jejari tertentu.'
-  name: '&6Dawai Berduri'
+  name: 'Dawai Berduri'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Diletakkan di dalam Sarang Bahan untuk mempercepat pengeluarannya.'
-  name: '&6Lebah'
+  name: 'Lebah'
   type:
   - '&7&oSumber'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Billon'
+  name: 'Apiari Bermineral Billon'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Loyang'
+  name: 'Apiari Bermineral Loyang'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Karbonado'
+  name: 'Apiari Bermineral Karbonado'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Arang Batu'
+  name: 'Apiari Bermineral Arang Batu'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMesin'
 DYNATECH_COAL_COKE:
-  name: '&fKok Arang Batu'
+  name: 'Kok Arang Batu'
   type:
   - '&7&oSumber'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Mengawal relau kok multiblok bata 3x3x3.'
   - '&7Menukar item yang diletakkan dalam tong masukan kepada'
   - '&7keluaran masakan relau mengikut masa.'
-  name: '&fPengawal Relau Kok'
+  name: 'Pengawal Relau Kok'
   type:
   - '&7&oMultiblok'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Kobalt'
+  name: 'Apiari Bermineral Kobalt'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Tembaga'
+  name: 'Apiari Bermineral Tembaga'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Gangsa Corinth'
+  name: 'Apiari Bermineral Gangsa Corinth'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Keluli Damsyik'
+  name: 'Apiari Bermineral Keluli Damsyik'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMesin'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cKincir Telur Naga Merosot'
+  name: 'Kincir Telur Naga Merosot'
   type:
   - '&7&oKomponen'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cTurbin Telur Naga Merosot'
+  name: 'Turbin Telur Naga Merosot'
   type:
   - '&7&oKomponen'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cKincir Air Merosot'
+  name: 'Kincir Air Merosot'
   type:
   - '&7&oKomponen'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cTurbin Hidro Merosot'
+  name: 'Turbin Hidro Merosot'
   type:
   - '&7&oKomponen'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cKincir Angin Merosot'
+  name: 'Kincir Angin Merosot'
   type:
   - '&7&oKomponen'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cTurbin Angin Merosot'
+  name: 'Turbin Angin Merosot'
   type:
   - '&7&oKomponen'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Berlian'
+  name: 'Apiari Bermineral Berlian'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMesin'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fTeras Mesin Berlian'
+  name: 'Teras Mesin Berlian'
   type:
   - '&7&oKomponen'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fMemindahkan anda ke'
   - '&frumah dimensi berasingan dan kembali semula'
   - '&f&oRumahku Syurgaku'
-  name: '&6Rumah Dimensi'
+  name: 'Rumah Dimensi'
   type:
   - '&7&oGajet'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Menukar ketahanan kepada kuasa.'
-  name: '&bPenjana Serpihan'
+  name: 'Penjana Serpihan'
   stats:
   - '&8⇨ &e⚡ &7256 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap mata ketahanan'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Duralumin'
+  name: 'Apiari Bermineral Duralumin'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Merosot mengikut masa.'
-  name: '&bKincir Telur Naga'
+  name: 'Kincir Telur Naga'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Penimbal'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Merosot mengikut masa.'
-  name: '&bTurbin Telur Naga'
+  name: 'Turbin Telur Naga'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Penimbal'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fMemberi anda makan secara automatik dengan tenaga'
   - '&f&oRangsang deria anda.'
-  name: '&6Perangsang Elektrik'
+  name: 'Perangsang Elektrik'
   type:
   - '&7&oGajet'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Zamrud'
+  name: 'Apiari Bermineral Zamrud'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMesin'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bTeras Mesin Berpesona'
+  name: 'Teras Mesin Berpesona'
   type:
   - '&7&oKomponen'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fMenumbuhkan secara automatik &dbunga chorus.'
-  name: '&dRuang Pertumbuhan End'
+  name: 'Ruang Pertumbuhan End'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fMenumbuhkan secara automatik &dbunga chorus.'
   - '&cPengeluaran 3x.'
-  name: '&dRuang Pertumbuhan End MK2'
+  name: 'Ruang Pertumbuhan End MK2'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMesin'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cKomponen Masukan Tenaga'
+  name: 'Komponen Masukan Tenaga'
   type:
   - '&7&oKomponen'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cKomponen Keluaran Tenaga'
+  name: 'Komponen Keluaran Tenaga'
   type:
   - '&7&oKomponen'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cKomponen Penyimpanan Tenaga'
+  name: 'Komponen Penyimpanan Tenaga'
   type:
   - '&7&oKomponen'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fMemanaskan Relau, Relau Bagas,'
   - '&fdan Penyalai dari luar.'
-  name: '&6Pemanas Luaran'
+  name: 'Pemanas Luaran'
   stats:
   - '&8⇨ &e⚡ &72048 J Penimbal'
   - '&8⇨ &e⚡ &7128 J setiap blok dipanaskan'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Ferosilikon'
+  name: 'Apiari Bermineral Ferosilikon'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Baldi khas yang mengumpul bendalir semasa anda mengisi atau'
   - '&7mengosongkan baldi asli berdekatan, menyimpan sehingga 16,000 mB.'
-  name: '&fTangki Bendalir'
+  name: 'Tangki Bendalir'
   stats:
   - '&7Kapasiti: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Menukar kelaparan kepada kuasa'
-  name: '&bPenjana Kulinari'
+  name: 'Penjana Kulinari'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 256 J'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oPenjana'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Pati Hantu'
+  name: 'Pati Hantu'
   type:
   - '&7&oSumber'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Besi Bersalut Emas'
+  name: 'Apiari Bermineral Besi Bersalut Emas'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Emas'
+  name: 'Apiari Bermineral Emas'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fMenumbuhkan &etumbuhan&f secara automatik.'
   - '&f&oIa seperti rumah hijau kecil!'
-  name: '&6Ruang Pertumbuhan'
+  name: 'Ruang Pertumbuhan'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fMenumbuhkan &etumbuhan&f secara automatik.'
   - '&f&oIa seperti rumah hijau kecil!'
   - '&cPengeluaran 3x.'
-  name: '&6Ruang Pertumbuhan MK2'
+  name: 'Ruang Pertumbuhan MK2'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Logam Terkeras'
+  name: 'Apiari Bermineral Logam Terkeras'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fApabila dikenakan pada zirah atau alat'
   - '&fmemberi anda 2 tahap Kepantasan'
   - '&f&oTambah kuasa!'
-  name: '&6Gelang Item Pantas'
+  name: 'Gelang Item Pantas'
   type:
   - '&7&oAzimat'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fApabila dikenakan pada zirah atau alat'
   - '&fmemberi anda 2 tahap Rangsangan Kesihatan'
   - '&f&oTambah kuasa!'
-  name: '&6Gelang Item Sihat'
+  name: 'Gelang Item Sihat'
   type:
   - '&7&oAzimat'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Baldi bendalir Madu yang digunakan dalam resipi dan mesin.'
-  name: '&fBaldi Madu'
+  name: 'Baldi Madu'
   stats:
   - '&7Kapasiti: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fMenapis item di atas lantai yang ada dalam inventorinya'
-  name: '&6Penapis Inventori'
+  name: 'Penapis Inventori'
   type:
   - '&7&oGajet'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Besi'
+  name: 'Apiari Bermineral Besi'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMesin'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fTeras Mesin Besi'
+  name: 'Teras Mesin Besi'
   type:
   - '&7&oKomponen'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fMembuat resipi Dapur secara automatik'
   - '&f&oBerbau seperti biskut'
-  name: '&6Pembuat Auto Dapur'
+  name: 'Pembuat Auto Dapur'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Lazuardi'
+  name: 'Apiari Bermineral Lazuardi'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Bendalir berbotol yang digunakan sebagai sumber Lava dalam resipi dan mesin.'
-  name: '&fBotol Lava'
+  name: 'Botol Lava'
   stats:
   - '&7Kapasiti: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Plumbum'
+  name: 'Apiari Bermineral Plumbum'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fPenyedut Cecair Ringkas.'
-  name: '&6Tangki Cecair Mudah Alih'
+  name: 'Tangki Cecair Mudah Alih'
   stats:
   - '&7Kapasiti: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Klik kanan untuk mengambil bendalir
   - Klik Shift untuk meletakkan bendalir
 DYNATECH_LIVINGROCK:
-  name: '&6Batu Hidup'
+  name: 'Batu Hidup'
   type:
   - '&7&oSumber'
 DYNATECH_LIVINGWOOD:
-  name: '&6Kayu Hidup'
+  name: 'Kayu Hidup'
   type:
   - '&7&oSumber'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Skrap Mesin'
+  name: 'Skrap Mesin'
   type:
   - '&7&oSumber'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Magnesium'
+  name: 'Apiari Bermineral Magnesium'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fMenggunakan kuasa dan lebah, ia menjana bahan dengan perlahan.'
-  name: '&6Sarang Bahan'
+  name: 'Sarang Bahan'
   stats:
   - '&a☢&7 Tahap radiasi: &6TINGGI'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Bendalir berbotol yang digunakan sebagai sumber Susu dalam resipi dan mesin.'
-  name: '&fBotol Susu'
+  name: 'Botol Susu'
   stats:
   - '&7Kapasiti: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Netherite'
+  name: 'Apiari Bermineral Netherite'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fMenumbuhkan tumbuhan &cnether &fsecara automatik.'
-  name: '&cRuang Pertumbuhan Nether'
+  name: 'Ruang Pertumbuhan Nether'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fMenumbuhkan tumbuhan &cnether &fsecara automatik.'
   - '&cPengeluaran 3x.'
-  name: '&cRuang Pertumbuhan Nether MK2'
+  name: 'Ruang Pertumbuhan Nether MK2'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Nikel'
+  name: 'Apiari Bermineral Nikel'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fMenumbuhkan tumbuhan &9air &fsecara automatik.'
   - Boleh menghidupkan semula karang mati!
-  name: '&bRuang Pertumbuhan Lautan'
+  name: 'Ruang Pertumbuhan Lautan'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fMenumbuhkan tumbuhan &9air &fsecara automatik.'
   - Boleh menghidupkan semula karang mati!
   - '&cPengeluaran 3x.'
-  name: '&bRuang Pertumbuhan Lautan MK2'
+  name: 'Ruang Pertumbuhan Lautan MK2'
   stats:
   - '&8⇨ &b⚡ &7Kelajuan: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fMenggunakan Batu atau Netherack dan kuasa, ia menghasilkan bijih masing-masing.'
-  name: '&6Orechid'
+  name: 'Orechid'
   stats:
   - '&8⇨ &e⚡ &71024 J setiap blok ditukar.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fTambah percikan alam untuk menghasilkan bunga yang berkuasa'
-  name: '&dApotekari Kelopak'
+  name: 'Apotekari Kelopak'
   type:
   - '&7&oMesin'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fMembolehkan anda menyimpan makanan'
   - '&fMemakannya secara automatik apabila anda lapar'
   - '&fMesti berada dalam inventori anda'
-  name: '&6Bakul Perkelahan'
+  name: 'Bakul Perkelahan'
   stats:
   - '&fSaiz: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Baldi bendalir Posyen yang digunakan dalam resipi dan mesin.'
-  name: '&fBaldi Posyen'
+  name: 'Baldi Posyen'
   stats:
   - '&7Kapasiti: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fPengena kesan posyen berjulat untuk ramai orang.'
-  name: '&6Penyembur Posyen'
+  name: 'Penyembur Posyen'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Kuarza'
+  name: 'Apiari Bermineral Kuarza'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Memaparkan buku boleh cari bagi setiap resipi yang ditambah oleh DynaTech.'
-  name: '&6Buku Resipi'
+  name: 'Buku Resipi'
   type:
   - '&7&oGajet'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Batu Merah'
+  name: 'Apiari Bermineral Batu Merah'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Aloi Batu Merah'
+  name: 'Apiari Bermineral Aloi Batu Merah'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Aloi Diperkukuh'
+  name: 'Apiari Bermineral Aloi Diperkukuh'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Diletakkan di dalam Sarang Bahan untuk mempercepat pengeluarannya.'
-  name: '&6Lebah Robotik'
+  name: 'Lebah Robotik'
   type:
   - '&7&oSumber'
 DYNATECH_SCOOP:
   description:
   - '&fDigunakan untuk menangkap lebah.'
   - '&f&oPastikan anda tidak disengat'
-  name: '&6Penyauk'
+  name: 'Penyauk'
   type:
   - '&7&oAlat'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fMengeluarkan benih daripada item berasaskan tumbuhan.'
-  name: '&6Pemetik Benih'
+  name: 'Pemetik Benih'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Perak'
+  name: 'Apiari Bermineral Perak'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Pateri'
+  name: 'Apiari Bermineral Pateri'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fMemakannya secara automatik apabila anda lapar'
   - '&fMesti berada dalam inventori anda'
   - '&dTerikat Jiwa'
-  name: '&6Bakul Perkelahan Terikat Jiwa'
+  name: 'Bakul Perkelahan Terikat Jiwa'
   stats:
   - '&fSaiz: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eKlik Kanan &7untuk membuka.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fJongkong Keluli Tahan Karat'
+  name: 'Jongkong Keluli Tahan Karat'
   type:
   - '&7&oSumber'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRotor Keluli Tahan Karat'
+  name: 'Rotor Keluli Tahan Karat'
   type:
   - '&7&oSumber'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Menukar Debu Bintang kepada jumlah kuasa yang besar.'
-  name: '&bReaktor Debu Bintang'
+  name: 'Reaktor Debu Bintang'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 32768 J'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oPenjana'
 DYNATECH_STAR_DUST:
-  name: '&6Debu Bintang'
+  name: 'Debu Bintang'
   type:
   - '&7&oSumber'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Keluli'
+  name: 'Apiari Bermineral Keluli'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMesin'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fTeras Mesin Batu'
+  name: 'Teras Mesin Batu'
   type:
   - '&7&oKomponen'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Berlian Sintetik'
+  name: 'Apiari Bermineral Berlian Sintetik'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Zamrud Sintetik'
+  name: 'Apiari Bermineral Zamrud Sintetik'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Nilam Sintetik'
+  name: 'Apiari Bermineral Nilam Sintetik'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fMemindahkan Item dan Tenaga Tanpa Wayar'
   - '&fIni malah 2-hala!'
-  name: '&6Tesserak'
+  name: 'Tesserak'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 65535 J'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oIa berkilau dan beralih dalam tangan anda'
-  name: '&6Objek Tesserak'
+  name: 'Objek Tesserak'
   type:
   - '&7&oSumber'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Digunakan untuk mengikat 2 Tesserak bersama.'
-  name: '&6Pengikat Tesserak'
+  name: 'Pengikat Tesserak'
   type:
   - '&7&oAlat'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Timah'
+  name: 'Apiari Bermineral Timah'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMesin'
 DYNATECH_VEX_GEM:
-  name: '&6Permata Vex'
+  name: 'Permata Vex'
   type:
   - '&7&oSumber'
 DYNATECH_WATER_MILL:
   description:
   - '&7Merosot mengikut masa.'
-  name: '&bKincir Air'
+  name: 'Kincir Air'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Penimbal'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Merosot mengikut masa.'
-  name: '&bTurbin Hidro'
+  name: 'Turbin Hidro'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Penimbal'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fMengawal cuaca apabila diberi item kunci.'
-  name: '&6Pengawal Cuaca'
+  name: 'Pengawal Cuaca'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Merosot mengikut masa.'
-  name: '&bKincir Angin'
+  name: 'Kincir Angin'
   stats:
   - '&fKadar Penjanaan Tenaga Minimum: &b16j/tik'
   - '&fKadar Penjanaan Tenaga Maksimum: &b64j/tik'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Merosot mengikut masa.'
-  name: '&bTurbin Angin'
+  name: 'Turbin Angin'
   stats:
   - '&fKadar Penjanaan Tenaga Minimum: &b64j/tik'
   - '&fKadar Penjanaan Tenaga Maksimum: &b256j/tik'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fMengecas item dalam inventori anda tanpa wayar'
-  name: '&6Pengecas Tanpa Wayar'
+  name: 'Pengecas Tanpa Wayar'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fMenyimpan kuasa untuk'
   - '&fdigunakan oleh Titik Tenaga Tanpa Wayar.'
-  name: '&6Bank Tenaga Tanpa Wayar'
+  name: 'Bank Tenaga Tanpa Wayar'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 10240 J'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fMemindahkan Tenaga Tanpa Wayar'
   - '&fdari Bank Tenaga Tanpa Wayar'
-  name: '&6Titik Tenaga Tanpa Wayar'
+  name: 'Titik Tenaga Tanpa Wayar'
   stats:
   - '&8⇨ &e⚡ &7Penimbal 5120 J'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fMemindahkan Item Tanpa Wayar'
   - '&f ke Keluaran Item Tanpa Wayar'
-  name: '&6Masukan Item Tanpa Wayar'
+  name: 'Masukan Item Tanpa Wayar'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap tindanan item'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fPindahkan Item Tanpa Wayar'
   - '&fdari Masukan Item Tanpa Wayar'
-  name: '&6Keluaran Item Tanpa Wayar'
+  name: 'Keluaran Item Tanpa Wayar'
   stats:
   - '&8⇨ &e⚡ &71024 J Penimbal'
   - '&8⇨ &e⚡ &78 J setiap tindanan item'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Menjelmakan Rangka Wither
-  name: '&6Multiblok Golem Wither'
+  name: 'Multiblok Golem Wither'
   type:
   - '&7&oMultiblok'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fTeras Mesin Kayu'
+  name: 'Teras Mesin Kayu'
   type:
   - '&7&oKomponen'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fMenghasilkan bahan'
   - '&fdengan bantuan lebah'
-  name: '&fApiari Bermineral Zink'
+  name: 'Apiari Bermineral Zink'
   stats:
   - '&8⇨ &e⚡ &716384 J Penimbal'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Letak dalam ruang simulasi mob untuk mengaktifkannya'
-  name: '&bKad Data Phantom'
+  name: 'Kad Data Phantom'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fDigeolombong dari Biom Gunung atau Badlands'
-  name: '&6Meteor Debu Bintang'
+  name: 'Meteor Debu Bintang'
   type:
   - '&7&oSumber'
 VEX_DATA_CARD:
   description:
   - '&7Letak dalam ruang simulasi mob untuk mengaktifkannya'
-  name: '&bKad Data Vex'
+  name: 'Kad Data Vex'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

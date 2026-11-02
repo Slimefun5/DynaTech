@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Sucata de Máquina Avançada'
+  name: 'Sucata de Máquina Avançada'
   type:
   - '&7&oRecurso'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Colocado dentro de uma Colmeia de Material para acelerar sua produção.'
-  name: '&6Abelha Robótica Avançada'
+  name: 'Abelha Robótica Avançada'
   type:
   - '&7&oRecurso'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Alumínio'
+  name: 'Colmeia Mineralizada de Alumínio'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Latão de Alumínio'
+  name: 'Colmeia Mineralizada de Latão de Alumínio'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Bronze de Alumínio'
+  name: 'Colmeia Mineralizada de Bronze de Alumínio'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáquina'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fNúcleo de Máquina Antigo'
+  name: 'Núcleo de Máquina Antigo'
   type:
   - '&7&oComponente'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fVoo Criativo permanente.'
   - '&fPossui alguns ajustes de velocidade.'
   - '&f&oVoe como um pássaro~'
-  name: '&6Gema de Voo'
+  name: 'Gema de Voo'
   type:
   - '&7&oUtensílio'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Voo Criativo dentro de uma área de 45 blocos'
-  name: '&6Bolha Antigravidade'
+  name: 'Bolha Antigravidade'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Clique direito na face de uma máquina para puxar itens automaticamente'
   - '&7para dentro dela de um inventário adjacente. Consumido ao usar.'
-  name: '&6Aprimoramento de Entrada Automática'
+  name: 'Aprimoramento de Entrada Automática'
   type:
   - '&7&oUtensílio'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fFaz receitas da Cozinha automaticamente'
   - '&f&oCheira a biscoitos'
-  name: '&6Cozinha Automática'
+  name: 'Cozinha Automática'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Clique direito na face de uma máquina para empurrar sua saída de'
   - '&7itens automaticamente para um inventário adjacente. Consumido ao usar.'
-  name: '&6Aprimoramento de Saída Automática'
+  name: 'Aprimoramento de Saída Automática'
   type:
   - '&7&oUtensílio'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fGerencia as Braçadeiras de Item'
-  name: '&6Gerenciador de Faixas de Item'
+  name: 'Gerenciador de Faixas de Item'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fAfasta os mobs em um raio.'
-  name: '&6Arame Farpado'
+  name: 'Arame Farpado'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Colocado dentro de uma Colmeia de Material para acelerar sua produção.'
-  name: '&6Abelha'
+  name: 'Abelha'
   type:
   - '&7&oRecurso'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Bilhão'
+  name: 'Colmeia Mineralizada de Bilhão'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Latão'
+  name: 'Colmeia Mineralizada de Latão'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Carbonado'
+  name: 'Colmeia Mineralizada de Carbonado'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Carvão'
+  name: 'Colmeia Mineralizada de Carvão'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáquina'
 DYNATECH_COAL_COKE:
-  name: '&fCoque de Carvão'
+  name: 'Coque de Carvão'
   type:
   - '&7&oRecurso'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Controla um forno de coque multibloco de tijolos 3x3x3.'
   - '&7Converte os itens colocados no barril de entrada em'
   - '&7produtos assados no forno ao longo do tempo.'
-  name: '&fControlador do Forno de Coque'
+  name: 'Controlador do Forno de Coque'
   type:
   - '&7&oMultibloco'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Cobalto'
+  name: 'Colmeia Mineralizada de Cobalto'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Cobre'
+  name: 'Colmeia Mineralizada de Cobre'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Bronze Coríntio'
+  name: 'Colmeia Mineralizada de Bronze Coríntio'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Aço de Damasco'
+  name: 'Colmeia Mineralizada de Aço de Damasco'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáquina'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cMoinho de Ovo de Dragão Degradado'
+  name: 'Moinho de Ovo de Dragão Degradado'
   type:
   - '&7&oComponente'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cTurbina de Ovo de Dragão Degradada'
+  name: 'Turbina de Ovo de Dragão Degradada'
   type:
   - '&7&oComponente'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cMoinho de Água Degradado'
+  name: 'Moinho de Água Degradado'
   type:
   - '&7&oComponente'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cTurbina Hídrica Degradada'
+  name: 'Turbina Hídrica Degradada'
   type:
   - '&7&oComponente'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cMoinho de Vento Degradado'
+  name: 'Moinho de Vento Degradado'
   type:
   - '&7&oComponente'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cTurbina Eólica Degradada'
+  name: 'Turbina Eólica Degradada'
   type:
   - '&7&oComponente'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Diamante'
+  name: 'Colmeia Mineralizada de Diamante'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáquina'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fNúcleo de Máquina de Diamante'
+  name: 'Núcleo de Máquina de Diamante'
   type:
   - '&7&oComponente'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fTeleporta você para um'
   - '&flar dimensional separado e de volta'
   - '&f&oLar, doce lar'
-  name: '&6Lar Dimensional'
+  name: 'Lar Dimensional'
   type:
   - '&7&oUtensílio'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Troca durabilidade por energia.'
-  name: '&bGerador de Lascamento'
+  name: 'Gerador de Lascamento'
   stats:
   - '&8⇨ &e⚡ &7256 J de Reserva'
   - '&8⇨ &e⚡ &78 J por ponto de durabilidade'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Duralumínio'
+  name: 'Colmeia Mineralizada de Duralumínio'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Degrada com o tempo.'
-  name: '&bMoinho de Ovo de Dragão'
+  name: 'Moinho de Ovo de Dragão'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J de Reserva'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Degrada com o tempo.'
-  name: '&bTurbina de Ovo de Dragão'
+  name: 'Turbina de Ovo de Dragão'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J de Reserva'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fAlimenta você automaticamente usando energia'
   - '&f&oEstimule seus sentidos.'
-  name: '&6Estimulador Elétrico'
+  name: 'Estimulador Elétrico'
   type:
   - '&7&oUtensílio'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Esmeralda'
+  name: 'Colmeia Mineralizada de Esmeralda'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáquina'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bNúcleo de Máquina Encantado'
+  name: 'Núcleo de Máquina Encantado'
   type:
   - '&7&oComponente'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fCultiva automaticamente &dflores de coro.'
-  name: '&dCâmara de Crescimento do End'
+  name: 'Câmara de Crescimento do End'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fCultiva automaticamente &dflores de coro.'
   - '&c3x de produção.'
-  name: '&dCâmara de Crescimento do End MK2'
+  name: 'Câmara de Crescimento do End MK2'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMáquina'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cComponente de Entrada de Energia'
+  name: 'Componente de Entrada de Energia'
   type:
   - '&7&oComponente'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cComponente de Saída de Energia'
+  name: 'Componente de Saída de Energia'
   type:
   - '&7&oComponente'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cComponente de Armazenamento de Energia'
+  name: 'Componente de Armazenamento de Energia'
   type:
   - '&7&oComponente'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fAquece externamente Fornalhas, Altos-fornos'
   - '&fe Defumadores.'
-  name: '&6Aquecedor Externo'
+  name: 'Aquecedor Externo'
   stats:
   - '&8⇨ &e⚡ &72048 J de Reserva'
   - '&8⇨ &e⚡ &7128 J por bloco aquecido'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Ferrossilício'
+  name: 'Colmeia Mineralizada de Ferrossilício'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Um balde especial que acumula fluido conforme você enche ou esvazia'
   - '&7baldes vanilla por perto, armazenando até 16,000 mB.'
-  name: '&fTanque de Fluido'
+  name: 'Tanque de Fluido'
   stats:
   - '&7Capacidade: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Troca fome por energia'
-  name: '&bGerador Culinário'
+  name: 'Gerador Culinário'
   stats:
   - '&8⇨ &e⚡ &7Reserva de 256 J'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGerador'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Essência Fantasmagórica'
+  name: 'Essência Fantasmagórica'
   type:
   - '&7&oRecurso'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Ferro Dourado'
+  name: 'Colmeia Mineralizada de Ferro Dourado'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Ouro'
+  name: 'Colmeia Mineralizada de Ouro'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fCultiva automaticamente &eplantas&f.'
   - '&f&oÉ como uma pequena estufa!'
-  name: '&6Câmara de Crescimento'
+  name: 'Câmara de Crescimento'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fCultiva automaticamente &eplantas&f.'
   - '&f&oÉ como uma pequena estufa!'
   - '&c3x de produção.'
-  name: '&6Câmara de Crescimento MK2'
+  name: 'Câmara de Crescimento MK2'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Metal Endurecido'
+  name: 'Colmeia Mineralizada de Metal Endurecido'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fQuando aplicado em armaduras ou ferramentas'
   - '&fconcede 2 níveis de Pressa'
   - '&f&oTurbinado!'
-  name: '&6Faixa de Item de Pressa'
+  name: 'Faixa de Item de Pressa'
   type:
   - '&7&oTalismã'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fQuando aplicado em armaduras ou ferramentas'
   - '&fconcede 2 níveis de Aumento de Vida'
   - '&f&oTurbinado!'
-  name: '&6Faixa de Item de Saúde'
+  name: 'Faixa de Item de Saúde'
   type:
   - '&7&oTalismã'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Um balde de Mel usado em receitas e máquinas.'
-  name: '&fBalde de Mel'
+  name: 'Balde de Mel'
   stats:
   - '&7Capacidade: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fFiltra os itens no chão que estão em seu inventário'
-  name: '&6Filtro de Inventário'
+  name: 'Filtro de Inventário'
   type:
   - '&7&oUtensílio'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Ferro'
+  name: 'Colmeia Mineralizada de Ferro'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáquina'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fNúcleo de Máquina de Ferro'
+  name: 'Núcleo de Máquina de Ferro'
   type:
   - '&7&oComponente'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fFaz receitas da Cozinha automaticamente'
   - '&f&oCheira a biscoitos'
-  name: '&6Fabricador Automático de Cozinha'
+  name: 'Fabricador Automático de Cozinha'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Lápis-Lazúli'
+  name: 'Colmeia Mineralizada de Lápis-Lazúli'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Um fluido engarrafado usado como fonte de Lava em receitas e máquinas.'
-  name: '&fGarrafa de Lava'
+  name: 'Garrafa de Lava'
   stats:
   - '&7Capacidade: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Chumbo'
+  name: 'Colmeia Mineralizada de Chumbo'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fCapturador de líquidos simples.'
-  name: '&6Tanque de Líquido Portátil'
+  name: 'Tanque de Líquido Portátil'
   stats:
   - '&7Capacidade: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Clique direito para capturar um fluido
   - Shift + clique para colocar um fluido
 DYNATECH_LIVINGROCK:
-  name: '&6Rocha Viva'
+  name: 'Rocha Viva'
   type:
   - '&7&oRecurso'
 DYNATECH_LIVINGWOOD:
-  name: '&6Madeira Viva'
+  name: 'Madeira Viva'
   type:
   - '&7&oRecurso'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Sucata de Máquina'
+  name: 'Sucata de Máquina'
   type:
   - '&7&oRecurso'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Magnésio'
+  name: 'Colmeia Mineralizada de Magnésio'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fUsando energia e abelhas, gera materiais lentamente.'
-  name: '&6Colmeia de Materiais'
+  name: 'Colmeia de Materiais'
   stats:
   - '&a☢&7 Nível de Radiação: &6ALTO'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Um fluido engarrafado usado como fonte de Leite em receitas e máquinas.'
-  name: '&fGarrafa de Leite'
+  name: 'Garrafa de Leite'
   stats:
   - '&7Capacidade: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Netherita'
+  name: 'Colmeia Mineralizada de Netherita'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fCultiva automaticamente &cplantas &fdo nether.'
-  name: '&cCâmara de Crescimento do Nether'
+  name: 'Câmara de Crescimento do Nether'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fCultiva automaticamente &cplantas &fdo nether.'
   - '&c3x de produção.'
-  name: '&cCâmara de Crescimento do Nether MK2'
+  name: 'Câmara de Crescimento do Nether MK2'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Níquel'
+  name: 'Colmeia Mineralizada de Níquel'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fCultiva automaticamente &9plantas &faquáticas.'
   - Pode reviver corais mortos!
-  name: '&bCâmara de Crescimento Oceânica'
+  name: 'Câmara de Crescimento Oceânica'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fCultiva automaticamente &9plantas &faquáticas.'
   - Pode reviver corais mortos!
   - '&c3x de produção.'
-  name: '&bCâmara de Crescimento Oceânica MK2'
+  name: 'Câmara de Crescimento Oceânica MK2'
   stats:
   - '&8⇨ &b⚡ &7Velocidade: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fUsando Pedra ou Netherrack e energia, produz os minérios correspondentes.'
-  name: '&6Orquídea de Minério'
+  name: 'Orquídea de Minério'
   stats:
   - '&8⇨ &e⚡ &71024 J por bloco convertido.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fAdicione faíscas da natureza para criar flores poderosas'
-  name: '&dBoticário de Pétalas'
+  name: 'Boticário de Pétalas'
   type:
   - '&7&oMáquina'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fPermite que você armazene comida'
   - '&fConsome a comida automaticamente quando você está com fome'
   - '&fDeve estar no seu inventário'
-  name: '&6Cesta de Piquenique'
+  name: 'Cesta de Piquenique'
   stats:
   - '&fTamanho: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Um balde de Poção usado em receitas e máquinas.'
-  name: '&fBalde de Poção'
+  name: 'Balde de Poção'
   stats:
   - '&7Capacidade: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fAplicador de efeitos de poção à distância para várias pessoas.'
-  name: '&6Aspersor de Poções'
+  name: 'Aspersor de Poções'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Quartzo'
+  name: 'Colmeia Mineralizada de Quartzo'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Exibe um livro pesquisável com todas as receitas adicionadas pelo DynaTech.'
-  name: '&6Livro de Receitas'
+  name: 'Livro de Receitas'
   type:
   - '&7&oUtensílio'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Redstone'
+  name: 'Colmeia Mineralizada de Redstone'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Liga de Redstone'
+  name: 'Colmeia Mineralizada de Liga de Redstone'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Liga Reforçada'
+  name: 'Colmeia Mineralizada de Liga Reforçada'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Colocado dentro de uma Colmeia de Material para acelerar sua produção.'
-  name: '&6Abelha Robótica'
+  name: 'Abelha Robótica'
   type:
   - '&7&oRecurso'
 DYNATECH_SCOOP:
   description:
   - '&fUsado para capturar abelhas.'
   - '&f&oCuidado para não ser picado'
-  name: '&6Concha'
+  name: 'Concha'
   type:
   - '&7&oFerramenta'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fExtrai sementes de itens feitos de plantas.'
-  name: '&6Colhedor de Sementes'
+  name: 'Colhedor de Sementes'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Prata'
+  name: 'Colmeia Mineralizada de Prata'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Solda'
+  name: 'Colmeia Mineralizada de Solda'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fConsome a comida automaticamente quando você está com fome'
   - '&fDeve estar no seu inventário'
   - '&dVinculado à Alma'
-  name: '&6Cesta de Piquenique Vinculada à Alma'
+  name: 'Cesta de Piquenique Vinculada à Alma'
   stats:
   - '&fTamanho: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eClique Direito &7para abrir.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fLingote de Aço Inoxidável'
+  name: 'Lingote de Aço Inoxidável'
   type:
   - '&7&oRecurso'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRotor de Aço Inoxidável'
+  name: 'Rotor de Aço Inoxidável'
   type:
   - '&7&oRecurso'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Troca Pó Estelar por uma grande quantidade de energia.'
-  name: '&bReator de Poeira Estelar'
+  name: 'Reator de Poeira Estelar'
   stats:
   - '&8⇨ &e⚡ &7Reserva de 32768 J'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGerador'
 DYNATECH_STAR_DUST:
-  name: '&6Poeira Estelar'
+  name: 'Poeira Estelar'
   type:
   - '&7&oRecurso'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Aço'
+  name: 'Colmeia Mineralizada de Aço'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáquina'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fNúcleo de Máquina de Pedra'
+  name: 'Núcleo de Máquina de Pedra'
   type:
   - '&7&oComponente'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Diamante Sintético'
+  name: 'Colmeia Mineralizada de Diamante Sintético'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Esmeralda Sintética'
+  name: 'Colmeia Mineralizada de Esmeralda Sintética'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Safira Sintética'
+  name: 'Colmeia Mineralizada de Safira Sintética'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fTransfere Itens e Energia Sem Fio'
   - '&fEles são até de 2-vias!'
-  name: '&6Tesserato'
+  name: 'Tesserato'
   stats:
   - '&8⇨ &e⚡ &7Reserva de 65535 J'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oEle cintila e se transforma em suas mãos'
-  name: '&6Objeto Tesseráctico'
+  name: 'Objeto Tesseráctico'
   type:
   - '&7&oRecurso'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Usado para vincular 2 Tesseratos entre si.'
-  name: '&6Vinculador de Tesserato'
+  name: 'Vinculador de Tesserato'
   type:
   - '&7&oFerramenta'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Estanho'
+  name: 'Colmeia Mineralizada de Estanho'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáquina'
 DYNATECH_VEX_GEM:
-  name: '&6Gema de Vex'
+  name: 'Gema de Vex'
   type:
   - '&7&oRecurso'
 DYNATECH_WATER_MILL:
   description:
   - '&7Degrada com o tempo.'
-  name: '&bMoinho de Água'
+  name: 'Moinho de Água'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J de Reserva'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Degrada com o tempo.'
-  name: '&bTurbina Hídrica'
+  name: 'Turbina Hídrica'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J de Reserva'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fControla o clima quando recebe um item-chave.'
-  name: '&6Controlador do Clima'
+  name: 'Controlador do Clima'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Degrada com o tempo.'
-  name: '&bMoinho de Vento'
+  name: 'Moinho de Vento'
   stats:
   - '&fTaxa Mínima de Geração de Energia: &b16j/tick'
   - '&fTaxa Máxima de Geração de Energia: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Degrada com o tempo.'
-  name: '&bTurbina Eólica'
+  name: 'Turbina Eólica'
   stats:
   - '&fTaxa Mínima de Geração de Energia: &b64j/tick'
   - '&fTaxa Máxima de Geração de Energia: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fCarrega sem fio os itens do seu inventário'
-  name: '&6Carregador Sem Fio'
+  name: 'Carregador Sem Fio'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fArmazena energia para uso de um'
   - '&fPonto de Energia Sem Fio.'
-  name: '&6Banco de Energia Sem Fio'
+  name: 'Banco de Energia Sem Fio'
   stats:
   - '&8⇨ &e⚡ &7Reserva de 10240 J'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fTransfere Energia Sem Fio'
   - '&fde um Banco de Energia Sem Fio'
-  name: '&6Ponto de Energia Sem Fio'
+  name: 'Ponto de Energia Sem Fio'
   stats:
   - '&8⇨ &e⚡ &7Reserva de 5120 J'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fTransfere Itens Sem Fio'
   - '&f para a Saída de Itens Sem Fio'
-  name: '&6Entrada de Itens Sem Fio'
+  name: 'Entrada de Itens Sem Fio'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por pilha de itens'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fTransfere Itens Sem Fio'
   - '&fda Entrada de Itens Sem Fio'
-  name: '&6Saída de Itens Sem Fio'
+  name: 'Saída de Itens Sem Fio'
   stats:
   - '&8⇨ &e⚡ &71024 J de Reserva'
   - '&8⇨ &e⚡ &78 J por pilha de itens'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Invoca um Esqueleto Wither
-  name: '&6MultiBloco de Golem Wither'
+  name: 'MultiBloco de Golem Wither'
   type:
   - '&7&oMultibloco'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fNúcleo de Máquina de Madeira'
+  name: 'Núcleo de Máquina de Madeira'
   type:
   - '&7&oComponente'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fProduz um material'
   - '&fcom a ajuda das abelhas'
-  name: '&fColmeia Mineralizada de Zinco'
+  name: 'Colmeia Mineralizada de Zinco'
   stats:
   - '&8⇨ &e⚡ &716384 J de Reserva'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Coloque em uma câmara de simulação de mob para ativar'
-  name: '&bCartão de Dados de Phantom'
+  name: 'Cartão de Dados de Phantom'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fGeominerado em Biomas de Montanha ou Badlands'
-  name: '&6Meteoro de Poeira Estelar'
+  name: 'Meteoro de Poeira Estelar'
   type:
   - '&7&oRecurso'
 VEX_DATA_CARD:
   description:
   - '&7Coloque em uma câmara de simulação de mob para ativar'
-  name: '&bCartão de Dados de Vex'
+  name: 'Cartão de Dados de Vex'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

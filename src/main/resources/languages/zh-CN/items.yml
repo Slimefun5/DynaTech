@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6高级机器废料'
+  name: '高级机器废料'
   type:
   - '&7&o资源'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7放置在材料蜂巢内部以加快其生产。'
-  name: '&6高级机械蜜蜂'
+  name: '高级机械蜜蜂'
   type:
   - '&7&o资源'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化铝蜂箱'
+  name: '矿化铝蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化铝黄铜蜂箱'
+  name: '矿化铝黄铜蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化铝青铜蜂箱'
+  name: '矿化铝青铜蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&o机器'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&f远古机器核心'
+  name: '远古机器核心'
   type:
   - '&7&o组件'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&f永久创造模式飞行。'
   - '&f带有一些速度调节设置。'
   - '&f&o像鸟儿一样飞翔~'
-  name: '&6飞行宝石'
+  name: '飞行宝石'
   type:
   - '&7&o装置'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f 在 45 方块的区域内创造模式飞行'
-  name: '&6反重力气泡'
+  name: '反重力气泡'
   stats:
   - '&8⇨ &e⚡ &7128 J/秒'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7右键点击机器的一面，即可自动将物品拉入'
   - '&7其中，来源为相邻物品栏。使用后消耗。'
-  name: '&6自动输入升级'
+  name: '自动输入升级'
   type:
   - '&7&o装置'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&f自动制作厨房配方'
   - '&f&o闻起来像曲奇'
-  name: '&6自动厨房'
+  name: '自动厨房'
   stats:
   - '&8⇨ &b⚡ &7速度: &b1x'
   - '&8⇨ &e⚡ &716 J/秒'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7右键点击机器的一面，即可自动将其输出的'
   - '&7物品推入相邻物品栏。使用后消耗。'
-  name: '&6自动输出升级'
+  name: '自动输出升级'
   type:
   - '&7&o装置'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&f管理物品环带'
-  name: '&6物品带管理器'
+  name: '物品带管理器'
   stats:
   - '&8⇨ &e⚡ &748 J/秒'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&f在一定半径内将生物推开。'
-  name: '&6铁丝网'
+  name: '铁丝网'
   stats:
   - '&8⇨ &e⚡ &716 J/秒'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7放置在材料蜂巢内部以加快其生产。'
-  name: '&6蜜蜂'
+  name: '蜜蜂'
   type:
   - '&7&o资源'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化银铜合金蜂箱'
+  name: '矿化银铜合金蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化黄铜蜂箱'
+  name: '矿化黄铜蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化黑金刚石蜂箱'
+  name: '矿化黑金刚石蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化煤炭蜂箱'
+  name: '矿化煤炭蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&o机器'
 DYNATECH_COAL_COKE:
-  name: '&f煤焦炭'
+  name: '煤焦炭'
   type:
   - '&7&o资源'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7控制一座 3x3x3 砖石多方块结构焦炉。'
   - '&7将放入输入木桶的物品，随时间'
   - '&7转换为炉烤成品。'
-  name: '&f焦炭炉控制器'
+  name: '焦炭炉控制器'
   type:
   - '&7&o多方块'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化钴蜂箱'
+  name: '矿化钴蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化铜蜂箱'
+  name: '矿化铜蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化科林斯青铜蜂箱'
+  name: '矿化科林斯青铜蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化大马士革钢蜂箱'
+  name: '矿化大马士革钢蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&o机器'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&c老化的龙蛋磨坊'
+  name: '老化的龙蛋磨坊'
   type:
   - '&7&o组件'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&c老化的龙蛋涡轮机'
+  name: '老化的龙蛋涡轮机'
   type:
   - '&7&o组件'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&c老化的水磨坊'
+  name: '老化的水磨坊'
   type:
   - '&7&o组件'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&c老化的水力涡轮机'
+  name: '老化的水力涡轮机'
   type:
   - '&7&o组件'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&c老化的风磨坊'
+  name: '老化的风磨坊'
   type:
   - '&7&o组件'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&c老化的风力涡轮机'
+  name: '老化的风力涡轮机'
   type:
   - '&7&o组件'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化钻石蜂箱'
+  name: '矿化钻石蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&o机器'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&f钻石机器核心'
+  name: '钻石机器核心'
   type:
   - '&7&o组件'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&f将你传送到'
   - '&f独立的维度家园并返回'
   - '&f&o甜蜜的家'
-  name: '&6次元之家'
+  name: '次元之家'
   type:
   - '&7&o装置'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7用耐久度换取电力。'
-  name: '&b削片发电机'
+  name: '削片发电机'
   stats:
   - '&8⇨ &e⚡ &7256 J 缓存'
   - '&8⇨ &e⚡ &78 J 每点耐久度'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化硬铝蜂箱'
+  name: '矿化硬铝蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7随时间退化。'
-  name: '&b龙蛋磨坊'
+  name: '龙蛋磨坊'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J 缓存'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7随时间退化。'
-  name: '&b龙蛋涡轮机'
+  name: '龙蛋涡轮机'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J 缓存'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&f消耗能量自动为你进食'
   - '&f&o刺激你的感官。'
-  name: '&6电刺激器'
+  name: '电刺激器'
   type:
   - '&7&o装置'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化绿宝石蜂箱'
+  name: '矿化绿宝石蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&o机器'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&b附魔机器核心'
+  name: '附魔机器核心'
   type:
   - '&7&o组件'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&f自动种植&d紫颂花。'
-  name: '&d末地生长室'
+  name: '末地生长室'
   stats:
   - '&8⇨ &b⚡ &7速度: &b1x'
   - '&8⇨ &e⚡ &732 J/秒'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&f自动种植&d紫颂花。'
   - '&c3 倍生产。'
-  name: '&d末地生长室 MK2'
+  name: '末地生长室 MK2'
   stats:
   - '&8⇨ &b⚡ &7速度: &b3x'
   - '&8⇨ &e⚡ &7128 J/秒'
   type:
   - '&7&o机器'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&c能量输入组件'
+  name: '能量输入组件'
   type:
   - '&7&o组件'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&c能量输出组件'
+  name: '能量输出组件'
   type:
   - '&7&o组件'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&c储能组件'
+  name: '储能组件'
   type:
   - '&7&o组件'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&f从外部加热熔炉、高炉'
   - '&f和烟熏炉。'
-  name: '&6外部加热器'
+  name: '外部加热器'
   stats:
   - '&8⇨ &e⚡ &72048 J 缓存'
   - '&8⇨ &e⚡ &7128 J 每个加热的方块'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化硅铁合金蜂箱'
+  name: '矿化硅铁合金蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7一种特殊的桶，当你在附近装满或清空'
   - '&7原版桶时会积累流体，最多存储 16,000 mB。'
-  name: '&f流体储罐'
+  name: '流体储罐'
   stats:
   - '&7容量：&e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7用饥饿值换取电力'
-  name: '&b烹饪发电机'
+  name: '烹饪发电机'
   stats:
   - '&8⇨ &e⚡ &7256 J 缓冲'
   - '&8⇨ &e⚡ &78 J/秒'
   type:
   - '&7&o发电机'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6幽灵精华'
+  name: '幽灵精华'
   type:
   - '&7&o资源'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化镀金铁蜂箱'
+  name: '矿化镀金铁蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化金蜂箱'
+  name: '矿化金蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&f自动种植&e植物&f。'
   - '&f&o它就像一座小型温室！'
-  name: '&6生长室'
+  name: '生长室'
   stats:
   - '&8⇨ &b⚡ &7速度: &b1x'
   - '&8⇨ &e⚡ &732 J/秒'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&f自动种植&e植物&f。'
   - '&f&o它就像一座小型温室！'
   - '&c3 倍生产。'
-  name: '&6生长室 MK2'
+  name: '生长室 MK2'
   stats:
   - '&8⇨ &b⚡ &7速度: &b3x'
   - '&8⇨ &e⚡ &7128 J/秒'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化硬化金属蜂箱'
+  name: '矿化硬化金属蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&f当应用于盔甲或工具时'
   - '&f给予你 2 级急迫'
   - '&f&o能量提升！'
-  name: '&6急迫物品带'
+  name: '急迫物品带'
   type:
   - '&7&o护身符'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&f当应用于盔甲或工具时'
   - '&f给予你 2 级生命提升'
   - '&f&o能量提升！'
-  name: '&6生命物品带'
+  name: '生命物品带'
   type:
   - '&7&o护身符'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7一桶蜂蜜流体，用于配方和机器。'
-  name: '&f蜂蜜桶'
+  name: '蜂蜜桶'
   stats:
   - '&7容量：&e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&f过滤掉地面上存在于其物品栏内的物品'
-  name: '&6物品栏过滤器'
+  name: '物品栏过滤器'
   type:
   - '&7&o装置'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化铁蜂箱'
+  name: '矿化铁蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&o机器'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&f铁质机器核心'
+  name: '铁质机器核心'
   type:
   - '&7&o组件'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&f自动制作厨房配方'
   - '&f&o闻起来像曲奇'
-  name: '&6厨房自动合成器'
+  name: '厨房自动合成器'
   stats:
   - '&8⇨ &b⚡ &7速度: &b1x'
   - '&8⇨ &e⚡ &716 J/秒'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化青金石蜂箱'
+  name: '矿化青金石蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7瓶装流体，在配方和机器中用作岩浆源。'
-  name: '&f熔岩瓶'
+  name: '熔岩瓶'
   stats:
   - '&7容量：&e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化铅蜂箱'
+  name: '矿化铅蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&f简易液体抓取器。'
-  name: '&6便携式液体储罐'
+  name: '便携式液体储罐'
   stats:
   - '&7容量：&e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - 右键点击以抓取流体
   - 潜行点击以放置流体
 DYNATECH_LIVINGROCK:
-  name: '&6活石'
+  name: '活石'
   type:
   - '&7&o资源'
 DYNATECH_LIVINGWOOD:
-  name: '&6活木'
+  name: '活木'
   type:
   - '&7&o资源'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6机器废料'
+  name: '机器废料'
   type:
   - '&7&o资源'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化镁蜂箱'
+  name: '矿化镁蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&f使用电力和蜜蜂，缓慢产生材料。'
-  name: '&6材料蜂巢'
+  name: '材料蜂巢'
   stats:
   - '&a☢&7 辐射等级：&6高'
   - '&8⇨ &e⚡ &71024 J/秒'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7瓶装流体，在配方和机器中用作牛奶源。'
-  name: '&f牛奶瓶'
+  name: '牛奶瓶'
   stats:
   - '&7容量：&e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化下界合金蜂箱'
+  name: '矿化下界合金蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&f自动种植&c下界&f植物。'
-  name: '&c下界生长室'
+  name: '下界生长室'
   stats:
   - '&8⇨ &b⚡ &7速度: &b1x'
   - '&8⇨ &e⚡ &732 J/秒'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&f自动种植&c下界&f植物。'
   - '&c3 倍生产。'
-  name: '&c下界生长室 MK2'
+  name: '下界生长室 MK2'
   stats:
   - '&8⇨ &b⚡ &7速度: &b3x'
   - '&8⇨ &e⚡ &7128 J/秒'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化镍蜂箱'
+  name: '矿化镍蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&f自动种植&9水生&f植物。'
   - 可以复活死亡的珊瑚！
-  name: '&b海洋生长室'
+  name: '海洋生长室'
   stats:
   - '&8⇨ &b⚡ &7速度: &b1x'
   - '&8⇨ &e⚡ &732 J/秒'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&f自动种植&9水生&f植物。'
   - 可以复活死亡的珊瑚！
   - '&c3 倍生产。'
-  name: '&b海洋生长室 MK2'
+  name: '海洋生长室 MK2'
   stats:
   - '&8⇨ &b⚡ &7速度: &b3x'
   - '&8⇨ &e⚡ &7128 J/秒'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&f使用石头或下界岩加上电力，产出它们各自的矿石。'
-  name: '&6矿石兰花'
+  name: '矿石兰花'
   stats:
   - '&8⇨ &e⚡ &71024 J 每转换一个方块。'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&f加入自然的火花，造出强大的花朵'
-  name: '&d花瓣药剂台'
+  name: '花瓣药剂台'
   type:
   - '&7&o机器'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&f允许你存储食物'
   - '&f当你饥饿时自动食用它们'
   - '&f必须在你的物品栏中'
-  name: '&6野餐篮'
+  name: '野餐篮'
   stats:
   - '&f大小：&e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7一桶药水流体，用于配方和机器。'
-  name: '&f药水桶'
+  name: '药水桶'
   stats:
   - '&7容量：&e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&f远程多人药水效果施加器。'
-  name: '&6药水喷洒器'
+  name: '药水喷洒器'
   stats:
   - '&8⇨ &e⚡ &732 J/秒'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化石英蜂箱'
+  name: '矿化石英蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7显示一本可搜索的书，收录 DynaTech 添加的每个配方。'
-  name: '&6配方书'
+  name: '配方书'
   type:
   - '&7&o装置'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化红石蜂箱'
+  name: '矿化红石蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化红石合金蜂箱'
+  name: '矿化红石合金蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化强化合金蜂箱'
+  name: '矿化强化合金蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7放置在材料蜂巢内部以加快其生产。'
-  name: '&6机械蜜蜂'
+  name: '机械蜜蜂'
   type:
   - '&7&o资源'
 DYNATECH_SCOOP:
   description:
   - '&f用于捕捉蜜蜂。'
   - '&f&o小心别被蜇到'
-  name: '&6捕捉勺'
+  name: '捕捉勺'
   type:
   - '&7&o工具'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&f从植物类物品中提取种子。'
-  name: '&6种子采摘机'
+  name: '种子采摘机'
   stats:
   - '&8⇨ &e⚡ &732 J/秒'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化银蜂箱'
+  name: '矿化银蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化焊锡蜂箱'
+  name: '矿化焊锡蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&f当你饥饿时自动食用它们'
   - '&f必须在你的物品栏中'
   - '&d灵魂绑定'
-  name: '&6灵魂绑定野餐篮'
+  name: '灵魂绑定野餐篮'
   stats:
   - '&f大小：&e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&e右键点击 &7打开。'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&f不锈钢锭'
+  name: '不锈钢锭'
   type:
   - '&7&o资源'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&f不锈钢转子'
+  name: '不锈钢转子'
   type:
   - '&7&o资源'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7用星尘换取大量电力。'
-  name: '&b星尘反应堆'
+  name: '星尘反应堆'
   stats:
   - '&8⇨ &e⚡ &732768 J 缓冲'
   - '&8⇨ &e⚡ &71024 J/秒'
   type:
   - '&7&o发电机'
 DYNATECH_STAR_DUST:
-  name: '&6星尘'
+  name: '星尘'
   type:
   - '&7&o资源'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化钢蜂箱'
+  name: '矿化钢蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&o机器'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&f石质机器核心'
+  name: '石质机器核心'
   type:
   - '&7&o组件'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化合成钻石蜂箱'
+  name: '矿化合成钻石蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化合成绿宝石蜂箱'
+  name: '矿化合成绿宝石蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化合成蓝宝石蜂箱'
+  name: '矿化合成蓝宝石蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&f无线传输物品和能量'
   - '&f它们甚至支持 2 向传输！'
-  name: '&6超立方体'
+  name: '超立方体'
   stats:
   - '&8⇨ &e⚡ &765535 J 缓冲'
   - '&8⇨ &e⚡ &71024 J/秒'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&o它在你手中闪烁变幻'
-  name: '&6超立方体物体'
+  name: '超立方体物体'
   type:
   - '&7&o资源'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f 用于将 2 个超立方体绑定在一起。'
-  name: '&6超立方体绑定器'
+  name: '超立方体绑定器'
   type:
   - '&7&o工具'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化锡蜂箱'
+  name: '矿化锡蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&o机器'
 DYNATECH_VEX_GEM:
-  name: '&6恼鬼宝石'
+  name: '恼鬼宝石'
   type:
   - '&7&o资源'
 DYNATECH_WATER_MILL:
   description:
   - '&7随时间退化。'
-  name: '&b水磨坊'
+  name: '水磨坊'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J 缓存'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7随时间退化。'
-  name: '&b水力涡轮机'
+  name: '水力涡轮机'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J 缓存'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&f放入指定物品后即可控制天气。'
-  name: '&6天气控制器'
+  name: '天气控制器'
   stats:
   - '&8⇨ &e⚡ &732 J/秒'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7随时间退化。'
-  name: '&b风磨坊'
+  name: '风磨坊'
   stats:
   - '&f最低发电速率：&b16j/刻'
   - '&f最高发电速率：&b64j/刻'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7随时间退化。'
-  name: '&b风力涡轮机'
+  name: '风力涡轮机'
   stats:
   - '&f最低发电速率：&b64j/刻'
   - '&f最高发电速率：&b256j/刻'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&f无线为你物品栏中的物品充电'
-  name: '&6无线充电器'
+  name: '无线充电器'
   stats:
   - '&8⇨ &e⚡ &716 J/秒'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&f存储电力，供'
   - '&f无线能量点使用。'
-  name: '&6无线能量库'
+  name: '无线能量库'
   stats:
   - '&8⇨ &e⚡ &710240 J 缓冲'
   - '&8⇨ &e⚡ &71024 J/秒'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&f无线传输能量'
   - '&f来自无线能量库'
-  name: '&6无线能量点'
+  name: '无线能量点'
   stats:
   - '&8⇨ &e⚡ &75120 J 缓冲'
   - '&8⇨ &e⚡ &71024 J/秒'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&f无线传输物品'
   - '&f 至无线物品输出'
-  name: '&6无线物品输入'
+  name: '无线物品输入'
   stats:
   - '&8⇨ &e⚡ &71024 J 缓存'
   - '&8⇨ &e⚡ &78 J 每组物品'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&f无线传输物品'
   - '&f来自无线物品输入'
-  name: '&6无线物品输出'
+  name: '无线物品输出'
   stats:
   - '&8⇨ &e⚡ &71024 J 缓存'
   - '&8⇨ &e⚡ &78 J 每组物品'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - 生成一只凋灵骷髅
-  name: '&6凋零傀儡多方块结构'
+  name: '凋零傀儡多方块结构'
   type:
   - '&7&o多方块'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&f木质机器核心'
+  name: '木质机器核心'
   type:
   - '&7&o组件'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&f产出一种材料'
   - '&f借助蜜蜂的帮助'
-  name: '&f矿化锌蜂箱'
+  name: '矿化锌蜂箱'
   stats:
   - '&8⇨ &e⚡ &716384 J 缓存'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7放入生物模拟室中以激活'
-  name: '&b幻翼数据卡'
+  name: '幻翼数据卡'
   stats:
   - '&8⇨ &e⚡ &7300 J/秒'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&f从山地或恶地生物群系地质开采获得'
-  name: '&6星尘陨石'
+  name: '星尘陨石'
   type:
   - '&7&o资源'
 VEX_DATA_CARD:
   description:
   - '&7放入生物模拟室中以激活'
-  name: '&b恼鬼数据卡'
+  name: '恼鬼数据卡'
   stats:
   - '&8⇨ &e⚡ &7300 J/秒'
   type:

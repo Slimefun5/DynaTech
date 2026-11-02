@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Progresīvi mašīnu lūžņi'
+  name: 'Progresīvi mašīnu lūžņi'
   type:
   - '&7&oResurss'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Ievietota Materiālu stropā, lai paātrinātu tā ražošanu.'
-  name: '&6Progresīva robotbite'
+  name: 'Progresīva robotbite'
   type:
   - '&7&oResurss'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fAlumīnija mineralizētā drava'
+  name: 'Alumīnija mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fAlumīnija misiņa mineralizētā drava'
+  name: 'Alumīnija misiņa mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fAlumīnija bronzas mineralizētā drava'
+  name: 'Alumīnija bronzas mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMašīna'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fSenais mašīnas kodols'
+  name: 'Senais mašīnas kodols'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fPastāvīga radošā režīma lidošana.'
   - '&fIr daži ātruma regulēšanas iestatījumi.'
   - '&f&oLido tāpat kā putns~'
-  name: '&6Lidošanas dārgakmens'
+  name: 'Lidošanas dārgakmens'
   type:
   - '&7&oIerīce'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Radošā režīma lidošana 45 bloku apgabalā'
-  name: '&6Antigravitācijas burbulis'
+  name: 'Antigravitācijas burbulis'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Labais klikšķis uz mašīnas priekšpuses, lai tajā automātiski ievilktu'
   - '&7priekšmetus no blakus esoša inventāra. Lietojot tiek patērēts.'
-  name: '&6Automātiskās ievades uzlabojums'
+  name: 'Automātiskās ievades uzlabojums'
   type:
   - '&7&oIerīce'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fAutomātiski pagatavo Virtuves receptes'
   - '&f&oSmaržo pēc cepumiem'
-  name: '&6Automātiskā virtuve'
+  name: 'Automātiskā virtuve'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Labais klikšķis uz mašīnas priekšpuses, lai automātiski izstumtu tās'
   - '&7izvades priekšmetus blakus esošā inventārā. Lietojot tiek patērēts.'
-  name: '&6Automātiskās izvades uzlabojums'
+  name: 'Automātiskās izvades uzlabojums'
   type:
   - '&7&oIerīce'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fPārvalda priekšmetu aproces'
-  name: '&6Priekšmetu aproču pārvaldnieks'
+  name: 'Priekšmetu aproču pārvaldnieks'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fAtgrūž mobus noteiktā rādiusā.'
-  name: '&6Dzeloņstieple'
+  name: 'Dzeloņstieple'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Ievietota Materiālu stropā, lai paātrinātu tā ražošanu.'
-  name: '&6Bite'
+  name: 'Bite'
   type:
   - '&7&oResurss'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fBillona mineralizētā drava'
+  name: 'Billona mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fMisiņa mineralizētā drava'
+  name: 'Misiņa mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fKarbonado mineralizētā drava'
+  name: 'Karbonado mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fOgļu mineralizētā drava'
+  name: 'Ogļu mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMašīna'
 DYNATECH_COAL_COKE:
-  name: '&fOgļu kokss'
+  name: 'Ogļu kokss'
   type:
   - '&7&oResurss'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Kontrolē 3x3x3 ķieģeļu multibloka koksa krāsni.'
   - '&7Laika gaitā pārvērš ievades mucā ieliktos'
   - '&7priekšmetus krāsnī ceptos izvades priekšmetos.'
-  name: '&fKoksa krāsns kontrolieris'
+  name: 'Koksa krāsns kontrolieris'
   type:
   - '&7&oDaudzbloks'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fKobalta mineralizētā drava'
+  name: 'Kobalta mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fVara mineralizētā drava'
+  name: 'Vara mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fKorintas bronzas mineralizētā drava'
+  name: 'Korintas bronzas mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fDamaskas tērauda mineralizētā drava'
+  name: 'Damaskas tērauda mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMašīna'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cNolietotas pūķa olas dzirnavas'
+  name: 'Nolietotas pūķa olas dzirnavas'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cNolietota pūķa olas turbīna'
+  name: 'Nolietota pūķa olas turbīna'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cNolietotas ūdens dzirnavas'
+  name: 'Nolietotas ūdens dzirnavas'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cNolietota hidroturbīna'
+  name: 'Nolietota hidroturbīna'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cNolietotas vēja dzirnavas'
+  name: 'Nolietotas vēja dzirnavas'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cNolietota vēja turbīna'
+  name: 'Nolietota vēja turbīna'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fDimanta mineralizētā drava'
+  name: 'Dimanta mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMašīna'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fDimanta mašīnas kodols'
+  name: 'Dimanta mašīnas kodols'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fPārvieto tevi uz'
   - '&fatsevišķām dimensiju mājām un atpakaļ'
   - '&f&oMājas, saldās mājas'
-  name: '&6Dimensiju mājas'
+  name: 'Dimensiju mājas'
   type:
   - '&7&oIerīce'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Maina izturību pret enerģiju.'
-  name: '&bNodiluma ģenerators'
+  name: 'Nodiluma ģenerators'
   stats:
   - '&8⇨ &e⚡ &7256 J buferis'
   - '&8⇨ &e⚡ &78 J par izturības punktu'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fDuralumīnija mineralizētā drava'
+  name: 'Duralumīnija mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Laika gaitā nolietojas.'
-  name: '&bPūķa olas dzirnavas'
+  name: 'Pūķa olas dzirnavas'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J buferis'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Laika gaitā nolietojas.'
-  name: '&bPūķa olas turbīna'
+  name: 'Pūķa olas turbīna'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J buferis'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fAutomātiski pabaro tevi par enerģiju'
   - '&f&oStimulē savas maņas.'
-  name: '&6Elektriskais stimulators'
+  name: 'Elektriskais stimulators'
   type:
   - '&7&oIerīce'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fSmaragda mineralizētā drava'
+  name: 'Smaragda mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMašīna'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bApburts mašīnas kodols'
+  name: 'Apburts mašīnas kodols'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fAutomātiski audzē &dkora ziedus.'
-  name: '&dEnd augšanas kamera'
+  name: 'End augšanas kamera'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fAutomātiski audzē &dkora ziedus.'
   - '&c3x ražošana.'
-  name: '&dEnd augšanas kamera MK2'
+  name: 'End augšanas kamera MK2'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMašīna'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cEnerģijas ievades komponents'
+  name: 'Enerģijas ievades komponents'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cEnerģijas izvades komponents'
+  name: 'Enerģijas izvades komponents'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cEnerģijas krātuves komponents'
+  name: 'Enerģijas krātuves komponents'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fNo ārpuses sasilda krāsnis, domnas'
   - '&fun kūpinātavas.'
-  name: '&6Ārējais sildītājs'
+  name: 'Ārējais sildītājs'
   stats:
   - '&8⇨ &e⚡ &72048 J buferis'
   - '&8⇨ &e⚡ &7128 J par sasildītu bloku'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fFerosilīcija mineralizētā drava'
+  name: 'Ferosilīcija mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Īpašs spainis, kas uzkrāj šķidrumu, kad tuvumā piepildi vai iztukšo'
   - '&7parastos spaiņus, uzglabājot līdz 16,000 mB.'
-  name: '&fŠķidruma tvertne'
+  name: 'Šķidruma tvertne'
   stats:
   - '&7Ietilpība: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Maina badu pret enerģiju'
-  name: '&bKulinārijas ģenerators'
+  name: 'Kulinārijas ģenerators'
   stats:
   - '&8⇨ &e⚡ &7256 J buferis'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oĢenerators'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Spocīga esence'
+  name: 'Spocīga esence'
   type:
   - '&7&oResurss'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fZeltītas dzelzs mineralizētā drava'
+  name: 'Zeltītas dzelzs mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fZelta mineralizētā drava'
+  name: 'Zelta mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fAutomātiski audzē &eaugus&f.'
   - '&f&oTā ir kā maza siltumnīca!'
-  name: '&6Augšanas kamera'
+  name: 'Augšanas kamera'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fAutomātiski audzē &eaugus&f.'
   - '&f&oTā ir kā maza siltumnīca!'
   - '&c3x ražošana.'
-  name: '&6Augšanas kamera MK2'
+  name: 'Augšanas kamera MK2'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fRūdīta metāla mineralizētā drava'
+  name: 'Rūdīta metāla mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fKad pielietota bruņām vai rīkiem'
   - '&fdod tev 2 Steigas līmeņus'
   - '&f&oSpēka uzlādējums!'
-  name: '&6Steigas priekšmetu aproce'
+  name: 'Steigas priekšmetu aproce'
   type:
   - '&7&oTalismans'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fKad pielietota bruņām vai rīkiem'
   - '&fdod tev 2 Veselības pastiprinājuma līmeņus'
   - '&f&oSpēka uzlādējums!'
-  name: '&6Veselības priekšmetu aproce'
+  name: 'Veselības priekšmetu aproce'
   type:
   - '&7&oTalismans'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Spainis ar medus šķidrumu, ko izmanto receptēs un mašīnās.'
-  name: '&fMedus spainis'
+  name: 'Medus spainis'
   stats:
   - '&7Ietilpība: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fAtfiltrē uz zemes nomestos priekšmetus, kas ir tā inventārā'
-  name: '&6Inventāra filtrs'
+  name: 'Inventāra filtrs'
   type:
   - '&7&oIerīce'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fDzelzs mineralizētā drava'
+  name: 'Dzelzs mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMašīna'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fDzelzs mašīnas kodols'
+  name: 'Dzelzs mašīnas kodols'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fAutomātiski pagatavo Virtuves receptes'
   - '&f&oSmaržo pēc cepumiem'
-  name: '&6Virtuves automātiskais izgatavotājs'
+  name: 'Virtuves automātiskais izgatavotājs'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fLazurīta mineralizētā drava'
+  name: 'Lazurīta mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Pudelē pildīts šķidrums, ko receptēs un mašīnās izmanto kā lavas avotu.'
-  name: '&fLavas pudele'
+  name: 'Lavas pudele'
   stats:
   - '&7Ietilpība: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fSvina mineralizētā drava'
+  name: 'Svina mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fVienkāršs šķidruma ķērājs.'
-  name: '&6Pārnēsājama šķidruma tvertne'
+  name: 'Pārnēsājama šķidruma tvertne'
   stats:
   - '&7Ietilpība: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Labais klikšķis, lai paņemtu šķidrumu
   - Shift klikšķis, lai izlietu šķidrumu
 DYNATECH_LIVINGROCK:
-  name: '&6Dzīvakmens'
+  name: 'Dzīvakmens'
   type:
   - '&7&oResurss'
 DYNATECH_LIVINGWOOD:
-  name: '&6Dzīvkoks'
+  name: 'Dzīvkoks'
   type:
   - '&7&oResurss'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Mašīnu lūžņi'
+  name: 'Mašīnu lūžņi'
   type:
   - '&7&oResurss'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fMagnija mineralizētā drava'
+  name: 'Magnija mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fIzmantojot enerģiju un bites, lēni ģenerē materiālus.'
-  name: '&6Materiālu strops'
+  name: 'Materiālu strops'
   stats:
   - '&a☢&7 Radiācijas līmenis: &6AUGSTS'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Pudelē pildīts šķidrums, ko receptēs un mašīnās izmanto kā piena avotu.'
-  name: '&fPiena pudele'
+  name: 'Piena pudele'
   stats:
   - '&7Ietilpība: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fNetherīta mineralizētā drava'
+  name: 'Netherīta mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fAutomātiski audzē &cnether &faugus.'
-  name: '&cNether augšanas kamera'
+  name: 'Nether augšanas kamera'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fAutomātiski audzē &cnether &faugus.'
   - '&c3x ražošana.'
-  name: '&cNether augšanas kamera MK2'
+  name: 'Nether augšanas kamera MK2'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fNiķeļa mineralizētā drava'
+  name: 'Niķeļa mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fAutomātiski audzē &9ūdens &faugus.'
   - Var atdzīvināt mirušus koraļļus!
-  name: '&bOkeāna augšanas kamera'
+  name: 'Okeāna augšanas kamera'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fAutomātiski audzē &9ūdens &faugus.'
   - Var atdzīvināt mirušus koraļļus!
   - '&c3x ražošana.'
-  name: '&bOkeāna augšanas kamera MK2'
+  name: 'Okeāna augšanas kamera MK2'
   stats:
   - '&8⇨ &b⚡ &7Ātrums: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fIzmantojot akmeni vai Nether iezi un enerģiju, tas rada attiecīgās rūdas.'
-  name: '&6Orechid'
+  name: 'Orechid'
   stats:
   - '&8⇨ &e⚡ &71024 J par pārvērstu bloku.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fPievieno dabas dzirksteles, lai radītu varenus ziedus'
-  name: '&dZiedlapu aptieka'
+  name: 'Ziedlapu aptieka'
   type:
   - '&7&oMašīna'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fĻauj uzglabāt ēdienu'
   - '&fAutomātiski to apēd, kad esi izsalcis'
   - '&fJābūt tavā inventārā'
-  name: '&6Pikniku grozs'
+  name: 'Pikniku grozs'
   stats:
   - '&fIzmērs: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Spainis ar eliksīra šķidrumu, ko izmanto receptēs un mašīnās.'
-  name: '&fEliksīra spainis'
+  name: 'Eliksīra spainis'
   stats:
   - '&7Ietilpība: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fPiešķir eliksīru efektus vairākiem spēlētājiem no attāluma.'
-  name: '&6Eliksīru smidzinātājs'
+  name: 'Eliksīru smidzinātājs'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fKvarca mineralizētā drava'
+  name: 'Kvarca mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Rāda meklējamu grāmatu ar katru DynaTech pievienoto recepti.'
-  name: '&6Recepšu grāmata'
+  name: 'Recepšu grāmata'
   type:
   - '&7&oIerīce'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fSarkanakmens mineralizētā drava'
+  name: 'Sarkanakmens mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fSarkanakmens sakausējuma mineralizētā drava'
+  name: 'Sarkanakmens sakausējuma mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fPastiprināta sakausējuma mineralizētā drava'
+  name: 'Pastiprināta sakausējuma mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Ievietota Materiālu stropā, lai paātrinātu tā ražošanu.'
-  name: '&6Robotbite'
+  name: 'Robotbite'
   type:
   - '&7&oResurss'
 DYNATECH_SCOOP:
   description:
   - '&fIzmanto bišu noķeršanai.'
   - '&f&oRaugies, lai netiktu sadzelts'
-  name: '&6Smeļamkauss'
+  name: 'Smeļamkauss'
   type:
   - '&7&oRīks'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fIzvelk sēklas no augu izcelsmes priekšmetiem.'
-  name: '&6Sēklu atdalītājs'
+  name: 'Sēklu atdalītājs'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fSudraba mineralizētā drava'
+  name: 'Sudraba mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fLodalvas mineralizētā drava'
+  name: 'Lodalvas mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fAutomātiski to apēd, kad esi izsalcis'
   - '&fJābūt tavā inventārā'
   - '&dDvēselei piesaistīts'
-  name: '&6Dvēselei piesaistīts pikniku grozs'
+  name: 'Dvēselei piesaistīts pikniku grozs'
   stats:
   - '&fIzmērs: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eLabais klikšķis &7atver to.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fNerūsējošā tērauda lietnis'
+  name: 'Nerūsējošā tērauda lietnis'
   type:
   - '&7&oResurss'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fNerūsējošā tērauda rotors'
+  name: 'Nerūsējošā tērauda rotors'
   type:
   - '&7&oResurss'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Maina zvaigžņu putekļus pret lielu enerģijas daudzumu.'
-  name: '&bZvaigžņu putekļu reaktors'
+  name: 'Zvaigžņu putekļu reaktors'
   stats:
   - '&8⇨ &e⚡ &732768 J buferis'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oĢenerators'
 DYNATECH_STAR_DUST:
-  name: '&6Zvaigžņu putekļi'
+  name: 'Zvaigžņu putekļi'
   type:
   - '&7&oResurss'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fTērauda mineralizētā drava'
+  name: 'Tērauda mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMašīna'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fAkmens mašīnas kodols'
+  name: 'Akmens mašīnas kodols'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fSintētiska dimanta mineralizētā drava'
+  name: 'Sintētiska dimanta mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fSintētiska smaragda mineralizētā drava'
+  name: 'Sintētiska smaragda mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fSintētiska safīra mineralizētā drava'
+  name: 'Sintētiska safīra mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fPārraida priekšmetus un enerģiju bezvadu veidā'
   - '&fŠie ir pat 2-virzienu!'
-  name: '&6Teserakts'
+  name: 'Teserakts'
   stats:
   - '&8⇨ &e⚡ &765535 J buferis'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oTas mirgo un mainās tavās rokās'
-  name: '&6Teserakta objekts'
+  name: 'Teserakta objekts'
   type:
   - '&7&oResurss'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Izmanto, lai sasaistītu 2 teseraktus.'
-  name: '&6Teseraktu saistītājs'
+  name: 'Teseraktu saistītājs'
   type:
   - '&7&oRīks'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fAlvas mineralizētā drava'
+  name: 'Alvas mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMašīna'
 DYNATECH_VEX_GEM:
-  name: '&6Vex dārgakmens'
+  name: 'Vex dārgakmens'
   type:
   - '&7&oResurss'
 DYNATECH_WATER_MILL:
   description:
   - '&7Laika gaitā nolietojas.'
-  name: '&bŪdens dzirnavas'
+  name: 'Ūdens dzirnavas'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J buferis'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Laika gaitā nolietojas.'
-  name: '&bHidroturbīna'
+  name: 'Hidroturbīna'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J buferis'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fKontrolē laikapstākļus, kad tam iedod atslēgas priekšmetu.'
-  name: '&6Laikapstākļu kontrolieris'
+  name: 'Laikapstākļu kontrolieris'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Laika gaitā nolietojas.'
-  name: '&bVēja dzirnavas'
+  name: 'Vēja dzirnavas'
   stats:
   - '&fMinimālais enerģijas ģenerēšanas ātrums: &b16j/tiks'
   - '&fMaksimālais enerģijas ģenerēšanas ātrums: &b64j/tiks'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Laika gaitā nolietojas.'
-  name: '&bVēja turbīna'
+  name: 'Vēja turbīna'
   stats:
   - '&fMinimālais enerģijas ģenerēšanas ātrums: &b64j/tiks'
   - '&fMaksimālais enerģijas ģenerēšanas ātrums: &b256j/tiks'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fBezvadu veidā uzlādē priekšmetus tavā inventārā'
-  name: '&6Bezvadu lādētājs'
+  name: 'Bezvadu lādētājs'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fUzglabā enerģiju, ko izmantot'
   - '&fBezvadu enerģijas punktam.'
-  name: '&6Bezvadu enerģijas banka'
+  name: 'Bezvadu enerģijas banka'
   stats:
   - '&8⇨ &e⚡ &710240 J buferis'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fPārraida enerģiju bezvadu veidā'
   - '&fno Bezvadu enerģijas bankas'
-  name: '&6Bezvadu enerģijas punkts'
+  name: 'Bezvadu enerģijas punkts'
   stats:
   - '&8⇨ &e⚡ &75120 J buferis'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fPārraida priekšmetus bezvadu veidā'
   - '&f uz Bezvadu priekšmetu izvadi'
-  name: '&6Bezvadu priekšmetu ievade'
+  name: 'Bezvadu priekšmetu ievade'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J par priekšmetu steku'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fPārraida priekšmetus bezvadu veidā'
   - '&fno Bezvadu priekšmetu ievades'
-  name: '&6Bezvadu priekšmetu izvade'
+  name: 'Bezvadu priekšmetu izvade'
   stats:
   - '&8⇨ &e⚡ &71024 J buferis'
   - '&8⇨ &e⚡ &78 J par priekšmetu steku'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Izsauc Wither skeletu
-  name: '&6Wither golema multibloks'
+  name: 'Wither golema multibloks'
   type:
   - '&7&oDaudzbloks'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fKoka mašīnas kodols'
+  name: 'Koka mašīnas kodols'
   type:
   - '&7&oSastāvdaļa'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fRažo materiālu'
   - '&far bišu palīdzību'
-  name: '&fCinka mineralizētā drava'
+  name: 'Cinka mineralizētā drava'
   stats:
   - '&8⇨ &e⚡ &716384 J buferis'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Ievieto mobu simulācijas kamerā, lai aktivizētu'
-  name: '&bFantoma datu karte'
+  name: 'Fantoma datu karte'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fIegūts kalnu vai postažu biomos'
-  name: '&6Zvaigžņu putekļu meteorīts'
+  name: 'Zvaigžņu putekļu meteorīts'
   type:
   - '&7&oResurss'
 VEX_DATA_CARD:
   description:
   - '&7Ievieto mobu simulācijas kamerā, lai aktivizētu'
-  name: '&bVex datu karte'
+  name: 'Vex datu karte'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

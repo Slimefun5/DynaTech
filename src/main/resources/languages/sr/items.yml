@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Напредни отпад од машина'
+  name: 'Напредни отпад од машина'
   type:
   - '&7&oРесурс'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Поставља се у кошницу материјала да убрза њену производњу.'
-  name: '&6Напредна роботска пчела'
+  name: 'Напредна роботска пчела'
   type:
   - '&7&oРесурс'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fАлуминијумски минерализовани пчелињак'
+  name: 'Алуминијумски минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од алуминијумског месинга'
+  name: 'Минерализовани пчелињак од алуминијумског месинга'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од алуминијумске бронзе'
+  name: 'Минерализовани пчелињак од алуминијумске бронзе'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oМашина'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fДревно језгро машине'
+  name: 'Древно језгро машине'
   type:
   - '&7&oКомпонента'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fТрајно летење као у креативном режиму.'
   - '&fИма подешавања за брзину.'
   - '&f&oЛети баш као птица~'
-  name: '&6Драгуљ летења'
+  name: 'Драгуљ летења'
   type:
   - '&7&oСправа'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Летење као у креативном режиму у подручју од 45 блокова'
-  name: '&6Антигравитациони мехур'
+  name: 'Антигравитациони мехур'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Десни клик на страну машине да аутоматски увлачи предмете у'
   - '&7њу из суседног инвентара. Троши се при употреби.'
-  name: '&6Надоградња за ауто улаз'
+  name: 'Надоградња за ауто улаз'
   type:
   - '&7&oСправа'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fАутоматски прави рецепте кухиње'
   - '&f&oМирише на колачиће'
-  name: '&6Ауто кухиња'
+  name: 'Ауто кухиња'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Десни клик на страну машине да аутоматски гура своје излазне'
   - '&7предмете у суседни инвентар. Троши се при употреби.'
-  name: '&6Надоградња за ауто излаз'
+  name: 'Надоградња за ауто излаз'
   type:
   - '&7&oСправа'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fУправља тракама за предмете'
-  name: '&6Управљач трака за предмете'
+  name: 'Управљач трака за предмете'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fОдгурује мобове у полупречнику.'
-  name: '&6Бодљикава жица'
+  name: 'Бодљикава жица'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Поставља се у кошницу материјала да убрза њену производњу.'
-  name: '&6Пчела'
+  name: 'Пчела'
   type:
   - '&7&oРесурс'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fБилонски минерализовани пчелињак'
+  name: 'Билонски минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМесингани минерализовани пчелињак'
+  name: 'Месингани минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од карбонада'
+  name: 'Минерализовани пчелињак од карбонада'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fУгљени минерализовани пчелињак'
+  name: 'Угљени минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oМашина'
 DYNATECH_COAL_COKE:
-  name: '&fКокс од угља'
+  name: 'Кокс од угља'
   type:
   - '&7&oРесурс'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Управља мултиблок пећи за кокс од цигле 3x3x3.'
   - '&7Претвара предмете стављене у улазно буре у'
   - '&7производе печене у пећи током времена.'
-  name: '&fКонтролер пећи за кокс'
+  name: 'Контролер пећи за кокс'
   type:
   - '&7&oМултиблок'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fКобалтни минерализовани пчелињак'
+  name: 'Кобалтни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fБакарни минерализовани пчелињак'
+  name: 'Бакарни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од коринтске бронзе'
+  name: 'Минерализовани пчелињак од коринтске бронзе'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од дамаскног челика'
+  name: 'Минерализовани пчелињак од дамаскног челика'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oМашина'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cДотрајали млин на змајево јаје'
+  name: 'Дотрајали млин на змајево јаје'
   type:
   - '&7&oКомпонента'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cДотрајала турбина на змајево јаје'
+  name: 'Дотрајала турбина на змајево јаје'
   type:
   - '&7&oКомпонента'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cДотрајали водени млин'
+  name: 'Дотрајали водени млин'
   type:
   - '&7&oКомпонента'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cДотрајала хидро турбина'
+  name: 'Дотрајала хидро турбина'
   type:
   - '&7&oКомпонента'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cДотрајали ветрени млин'
+  name: 'Дотрајали ветрени млин'
   type:
   - '&7&oКомпонента'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cДотрајала ветротурбина'
+  name: 'Дотрајала ветротурбина'
   type:
   - '&7&oКомпонента'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fДијамантски минерализовани пчелињак'
+  name: 'Дијамантски минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oМашина'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fДијамантско језгро машине'
+  name: 'Дијамантско језгро машине'
   type:
   - '&7&oКомпонента'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fТелепортује те у'
   - '&fзасебан димензиони дом и назад'
   - '&f&oДоме, слатки доме'
-  name: '&6Димензиони дом'
+  name: 'Димензиони дом'
   type:
   - '&7&oСправа'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Размењује трајност за енергију.'
-  name: '&bГенератор на хабање'
+  name: 'Генератор на хабање'
   stats:
   - '&8⇨ &e⚡ &7256 J бафер'
   - '&8⇨ &e⚡ &78 J по поену трајности'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fДуралуминијумски минерализовани пчелињак'
+  name: 'Дуралуминијумски минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Пропада временом.'
-  name: '&bМлин на змајево јаје'
+  name: 'Млин на змајево јаје'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J бафер'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Пропада временом.'
-  name: '&bТурбина на змајево јаје'
+  name: 'Турбина на змајево јаје'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J бафер'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fАутоматски те храни уз утрошак енергије'
   - '&f&oПодстакни своја чула.'
-  name: '&6Електрични стимулатор'
+  name: 'Електрични стимулатор'
   type:
   - '&7&oСправа'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fСмарагдни минерализовани пчелињак'
+  name: 'Смарагдни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oМашина'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bЗачарано језгро машине'
+  name: 'Зачарано језгро машине'
   type:
   - '&7&oКомпонента'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fАутоматски узгаја &dхорус цветове.'
-  name: '&dЕндска комора за раст'
+  name: 'Ендска комора за раст'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fАутоматски узгаја &dхорус цветове.'
   - '&c3x производња.'
-  name: '&dЕндска комора за раст МК2'
+  name: 'Ендска комора за раст МК2'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oМашина'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cКомпонента за улаз енергије'
+  name: 'Компонента за улаз енергије'
   type:
   - '&7&oКомпонента'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cКомпонента за излаз енергије'
+  name: 'Компонента за излаз енергије'
   type:
   - '&7&oКомпонента'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cКомпонента за складиштење енергије'
+  name: 'Компонента за складиштење енергије'
   type:
   - '&7&oКомпонента'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fСпоља греје пећи, високе пећи'
   - '&fи димаре.'
-  name: '&6Спољни грејач'
+  name: 'Спољни грејач'
   stats:
   - '&8⇨ &e⚡ &72048 J бафер'
   - '&8⇨ &e⚡ &7128 J по загрејаном блоку'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fФеросилицијумски минерализовани пчелињак'
+  name: 'Феросилицијумски минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Посебна кофа која скупља течност док пуниш или празниш'
   - '&7основне кофе у близини, чувајући до 16,000 mB.'
-  name: '&fРезервоар за течност'
+  name: 'Резервоар за течност'
   stats:
   - '&7Капацитет: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Размењује глад за енергију'
-  name: '&bКулинарски генератор'
+  name: 'Кулинарски генератор'
   stats:
   - '&8⇨ &e⚡ &7256 J бафера'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oГенератор'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Сабласна есенција'
+  name: 'Сабласна есенција'
   type:
   - '&7&oРесурс'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од позлаћеног гвожђа'
+  name: 'Минерализовани пчелињак од позлаћеног гвожђа'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fЗлатни минерализовани пчелињак'
+  name: 'Златни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fАутоматски узгаја &eбиљке&f.'
   - '&f&oКао мала стаклена башта!'
-  name: '&6Комора за раст'
+  name: 'Комора за раст'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fАутоматски узгаја &eбиљке&f.'
   - '&f&oКао мала стаклена башта!'
   - '&c3x производња.'
-  name: '&6Комора за раст МК2'
+  name: 'Комора за раст МК2'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од очврснутог метала'
+  name: 'Минерализовани пчелињак од очврснутог метала'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fКада се примени на оклоп или алат'
   - '&fдаје ти 2 нивоа журбе'
   - '&f&oОјачање!'
-  name: '&6Журна трака за предмете'
+  name: 'Журна трака за предмете'
   type:
   - '&7&oТалисман'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fКада се примени на оклоп или алат'
   - '&fдаје ти 2 нивоа појачања здравља'
   - '&f&oОјачање!'
-  name: '&6Здрава трака за предмете'
+  name: 'Здрава трака за предмете'
   type:
   - '&7&oТалисман'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Кофа течног меда која се користи у рецептима и машинама.'
-  name: '&fКофа меда'
+  name: 'Кофа меда'
   stats:
   - '&7Капацитет: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fФилтрира предмете на тлу који се налазе у његовом инвентару'
-  name: '&6Филтер инвентара'
+  name: 'Филтер инвентара'
   type:
   - '&7&oСправа'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fГвоздени минерализовани пчелињак'
+  name: 'Гвоздени минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oМашина'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fГвоздено језгро машине'
+  name: 'Гвоздено језгро машине'
   type:
   - '&7&oКомпонента'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fАутоматски прави рецепте кухиње'
   - '&f&oМирише на колачиће'
-  name: '&6Кухињски ауто израђивач'
+  name: 'Кухињски ауто израђивач'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од лаписа лазулија'
+  name: 'Минерализовани пчелињак од лаписа лазулија'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Течност у боци која служи као извор лаве у рецептима и машинама.'
-  name: '&fБоца лаве'
+  name: 'Боца лаве'
   stats:
   - '&7Капацитет: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fОловни минерализовани пчелињак'
+  name: 'Оловни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fЈедноставни хватач течности.'
-  name: '&6Преносни резервоар за течност'
+  name: 'Преносни резервоар за течност'
   stats:
   - '&7Капацитет: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Десни клик за хватање течности
   - Шифт клик за постављање течности
 DYNATECH_LIVINGROCK:
-  name: '&6Живи камен'
+  name: 'Живи камен'
   type:
   - '&7&oРесурс'
 DYNATECH_LIVINGWOOD:
-  name: '&6Живо дрво'
+  name: 'Живо дрво'
   type:
   - '&7&oРесурс'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Отпад од машина'
+  name: 'Отпад од машина'
   type:
   - '&7&oРесурс'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМагнезијумски минерализовани пчелињак'
+  name: 'Магнезијумски минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fКористећи енергију и пчеле, полако ствара материјале.'
-  name: '&6Кошница материјала'
+  name: 'Кошница материјала'
   stats:
   - '&a☢&7 Ниво радијације: &6ВИСОК'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Течност у боци која служи као извор млека у рецептима и машинама.'
-  name: '&fБоца млека'
+  name: 'Боца млека'
   stats:
   - '&7Капацитет: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fНетеритни минерализовани пчелињак'
+  name: 'Нетеритни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fАутоматски узгаја &cнетерске &fбиљке.'
-  name: '&cНетерска комора за раст'
+  name: 'Нетерска комора за раст'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fАутоматски узгаја &cнетерске &fбиљке.'
   - '&c3x производња.'
-  name: '&cНетерска комора за раст МК2'
+  name: 'Нетерска комора за раст МК2'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fНиклени минерализовани пчелињак'
+  name: 'Никлени минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fАутоматски узгаја &9водене &fбиљке.'
   - Може оживети мртве корале!
-  name: '&bОкеанска комора за раст'
+  name: 'Океанска комора за раст'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fАутоматски узгаја &9водене &fбиљке.'
   - Може оживети мртве корале!
   - '&c3x производња.'
-  name: '&bОкеанска комора за раст МК2'
+  name: 'Океанска комора за раст МК2'
   stats:
   - '&8⇨ &b⚡ &7Брзина: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fКористећи камен или нетерак и енергију, прави њихове одговарајуће руде.'
-  name: '&6Орекид'
+  name: 'Орекид'
   stats:
   - '&8⇨ &e⚡ &71024 J по претвореном блоку.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fДодај искре природе да направиш моћне цветове'
-  name: '&dАпотека латица'
+  name: 'Апотека латица'
   type:
   - '&7&oМашина'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fОмогућава ти да чуваш храну'
   - '&fАутоматски је троши када си гладан'
   - '&fМора бити у твом инвентару'
-  name: '&6Корпа за пикник'
+  name: 'Корпа за пикник'
   stats:
   - '&fВеличина: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Кофа течног напитка која се користи у рецептима и машинама.'
-  name: '&fКофа напитка'
+  name: 'Кофа напитка'
   stats:
   - '&7Капацитет: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fНаноси ефекте напитака на више особа из даљине.'
-  name: '&6Прскалица напитака'
+  name: 'Прскалица напитака'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fКварцни минерализовани пчелињак'
+  name: 'Кварцни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Приказује претраживу књигу сваког рецепта који додаје DynaTech.'
-  name: '&6Књига рецепата'
+  name: 'Књига рецепата'
   type:
   - '&7&oСправа'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fРедстонски минерализовани пчелињак'
+  name: 'Редстонски минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од редстон легуре'
+  name: 'Минерализовани пчелињак од редстон легуре'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од ојачане легуре'
+  name: 'Минерализовани пчелињак од ојачане легуре'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Поставља се у кошницу материјала да убрза њену производњу.'
-  name: '&6Роботска пчела'
+  name: 'Роботска пчела'
   type:
   - '&7&oРесурс'
 DYNATECH_SCOOP:
   description:
   - '&fКористи се за хватање пчела.'
   - '&f&oПази да те не убоду'
-  name: '&6Хватаљка'
+  name: 'Хватаљка'
   type:
   - '&7&oАлат'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fВади семе из предмета биљног порекла.'
-  name: '&6Вадилица семена'
+  name: 'Вадилица семена'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fСребрни минерализовани пчелињак'
+  name: 'Сребрни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од лема'
+  name: 'Минерализовани пчелињак од лема'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fАутоматски је троши када си гладан'
   - '&fМора бити у твом инвентару'
   - '&dВезано за душу'
-  name: '&6Корпа за пикник везана за душу'
+  name: 'Корпа за пикник везана за душу'
   stats:
   - '&fВеличина: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eДесни клик &7за отварање.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fПолуга нерђајућег челика'
+  name: 'Полуга нерђајућег челика'
   type:
   - '&7&oРесурс'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fРотор од нерђајућег челика'
+  name: 'Ротор од нерђајућег челика'
   type:
   - '&7&oРесурс'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Размењује звездану прашину за велику количину енергије.'
-  name: '&bРеактор на звездану прашину'
+  name: 'Реактор на звездану прашину'
   stats:
   - '&8⇨ &e⚡ &732768 J бафера'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oГенератор'
 DYNATECH_STAR_DUST:
-  name: '&6Звездана прашина'
+  name: 'Звездана прашина'
   type:
   - '&7&oРесурс'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fЧелични минерализовани пчелињак'
+  name: 'Челични минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oМашина'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fКамено језгро машине'
+  name: 'Камено језгро машине'
   type:
   - '&7&oКомпонента'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од синтетичког дијаманта'
+  name: 'Минерализовани пчелињак од синтетичког дијаманта'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од синтетичког смарагда'
+  name: 'Минерализовани пчелињак од синтетичког смарагда'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fМинерализовани пчелињак од синтетичког сафира'
+  name: 'Минерализовани пчелињак од синтетичког сафира'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fПреноси предмете и енергију бежично'
   - '&fОви су чак и 2-смерни!'
-  name: '&6Тесеракт'
+  name: 'Тесеракт'
   stats:
   - '&8⇨ &e⚡ &765535 J бафера'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oСветлуца и мења облик у твојим рукама'
-  name: '&6Тесерактни предмет'
+  name: 'Тесерактни предмет'
   type:
   - '&7&oРесурс'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Користи се за повезивање 2 тесеракта.'
-  name: '&6Повезивач тесеракта'
+  name: 'Повезивач тесеракта'
   type:
   - '&7&oАлат'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fКалајни минерализовани пчелињак'
+  name: 'Калајни минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oМашина'
 DYNATECH_VEX_GEM:
-  name: '&6Драгуљ векса'
+  name: 'Драгуљ векса'
   type:
   - '&7&oРесурс'
 DYNATECH_WATER_MILL:
   description:
   - '&7Пропада временом.'
-  name: '&bВодени млин'
+  name: 'Водени млин'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J бафер'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Пропада временом.'
-  name: '&bХидро турбина'
+  name: 'Хидро турбина'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J бафер'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fУправља временом када му се да кључни предмет.'
-  name: '&6Контролер времена'
+  name: 'Контролер времена'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Пропада временом.'
-  name: '&bВетрени млин'
+  name: 'Ветрени млин'
   stats:
   - '&fМинимална стопа генерисања енергије: &b16j/тик'
   - '&fМаксимална стопа генерисања енергије: &b64j/тик'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Пропада временом.'
-  name: '&bВетротурбина'
+  name: 'Ветротурбина'
   stats:
   - '&fМинимална стопа генерисања енергије: &b64j/тик'
   - '&fМаксимална стопа генерисања енергије: &b256j/тик'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fБежично пуни предмете у твом инвентару'
-  name: '&6Бежични пуњач'
+  name: 'Бежични пуњач'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fЧува енергију за'
   - '&fбежичну тачку енергије.'
-  name: '&6Бежична банка енергије'
+  name: 'Бежична банка енергије'
   stats:
   - '&8⇨ &e⚡ &710240 J бафера'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fПреноси енергију бежично'
   - '&fиз бежичне банке енергије'
-  name: '&6Бежична тачка енергије'
+  name: 'Бежична тачка енергије'
   stats:
   - '&8⇨ &e⚡ &75120 J бафера'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fПреноси предмете бежично'
   - '&f до бежичног излаза предмета'
-  name: '&6Бежични улаз предмета'
+  name: 'Бежични улаз предмета'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по гомили предмета'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fПреноси предмете бежично'
   - '&fиз бежичног улаза предмета'
-  name: '&6Бежични излаз предмета'
+  name: 'Бежични излаз предмета'
   stats:
   - '&8⇨ &e⚡ &71024 J бафер'
   - '&8⇨ &e⚡ &78 J по гомили предмета'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Ствара видеровог скелета
-  name: '&6Мултиблок видеровог голема'
+  name: 'Мултиблок видеровог голема'
   type:
   - '&7&oМултиблок'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fДрвено језгро машине'
+  name: 'Дрвено језгро машине'
   type:
   - '&7&oКомпонента'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fПроизводи материјал'
   - '&fуз помоћ пчела'
-  name: '&fЦинкани минерализовани пчелињак'
+  name: 'Цинкани минерализовани пчелињак'
   stats:
   - '&8⇨ &e⚡ &716384 J бафер'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Постави у симулациону комору мобова да активираш'
-  name: '&bКартица са подацима о фантому'
+  name: 'Картица са подацима о фантому'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fИскопан у планинским или пустарским биомима'
-  name: '&6Метеор звездане прашине'
+  name: 'Метеор звездане прашине'
   type:
   - '&7&oРесурс'
 VEX_DATA_CARD:
   description:
   - '&7Постави у симулациону комору мобова да активираш'
-  name: '&bКартица са подацима о вексу'
+  name: 'Картица са подацима о вексу'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

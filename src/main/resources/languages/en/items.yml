@@ -3,83 +3,83 @@
 
 # --- Mechanical Components ---
 DYNATECH_WOOD_MACHINE_CORE:
-  name: "&fWood Machine Core"
+  name: 'Wood Machine Core'
   type:
     - "&7&oComponent"
 
 DYNATECH_STONE_MACHINE_CORE:
-  name: "&fStone Machine Core"
+  name: 'Stone Machine Core'
   type:
     - "&7&oComponent"
 
 DYNATECH_IRON_MACHINE_CORE:
-  name: "&fIron Machine Core"
+  name: 'Iron Machine Core'
   type:
     - "&7&oComponent"
 
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: "&fDiamond Machine Core"
+  name: 'Diamond Machine Core'
   type:
     - "&7&oComponent"
 
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: "&bEnchanted Machine Core"
+  name: 'Enchanted Machine Core'
   type:
     - "&7&oComponent"
 
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: "&fAncient Machine Core"
+  name: 'Ancient Machine Core'
   type:
     - "&7&oComponent"
 
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: "&cEnergy Storage Component"
+  name: 'Energy Storage Component'
   type:
     - "&7&oComponent"
 
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: "&cEnergy Input Component"
+  name: 'Energy Input Component'
   type:
     - "&7&oComponent"
 
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: "&cEnergy Output Component"
+  name: 'Energy Output Component'
   type:
     - "&7&oComponent"
 
 DYNATECH_DEGRADED_WATER_MILL:
-  name: "&cDegraded Water Mill"
+  name: 'Degraded Water Mill'
   type:
     - "&7&oComponent"
 
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: "&cDegraded Hydro Turbine"
+  name: 'Degraded Hydro Turbine'
   type:
     - "&7&oComponent"
 
 DYNATECH_DEGRADED_WIND_MILL:
-  name: "&cDegraded Wind Mill"
+  name: 'Degraded Wind Mill'
   type:
     - "&7&oComponent"
 
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: "&cDegraded Wind Turbine"
+  name: 'Degraded Wind Turbine'
   type:
     - "&7&oComponent"
 
 DYNATECH_DEGRADED_EGG_MILL:
-  name: "&cDegraded Dragon Egg Mill"
+  name: 'Degraded Dragon Egg Mill'
   type:
     - "&7&oComponent"
 
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: "&cDegraded Dragon Egg Turbine"
+  name: 'Degraded Dragon Egg Turbine'
   type:
     - "&7&oComponent"
 
 # --- Energy Generators ---
 DYNATECH_WATER_MILL:
-  name: "&bWater Mill"
+  name: 'Water Mill'
   type:
     - "&7&oGenerator"
   description:
@@ -89,7 +89,7 @@ DYNATECH_WATER_MILL:
     - "&8⇨ &e⚡ &764 J Buffer"
 
 DYNATECH_WATER_MILL_2:
-  name: "&bHydro Turbine"
+  name: 'Hydro Turbine'
   type:
     - "&7&oGenerator"
   description:
@@ -99,7 +99,7 @@ DYNATECH_WATER_MILL_2:
     - "&8⇨ &e⚡ &7256 J Buffer"
 
 DYNATECH_WIND_MILL:
-  name: "&bWind Mill"
+  name: 'Wind Mill'
   type:
     - "&7&oGenerator"
   description:
@@ -110,7 +110,7 @@ DYNATECH_WIND_MILL:
     - "&8⇨ &e⚡ &7256 J Buffer"
 
 DYNATECH_WIND_MILL_2:
-  name: "&bWind Turbine"
+  name: 'Wind Turbine'
   type:
     - "&7&oGenerator"
   description:
@@ -121,7 +121,7 @@ DYNATECH_WIND_MILL_2:
     - "&8⇨ &e⚡ &71024 J Buffer"
 
 DYNATECH_EGG_MILL:
-  name: "&bDragon Egg Mill"
+  name: 'Dragon Egg Mill'
   type:
     - "&7&oGenerator"
   description:
@@ -131,7 +131,7 @@ DYNATECH_EGG_MILL:
     - "&8⇨ &e⚡ &764 J Buffer"
 
 DYNATECH_EGG_MILL_2:
-  name: "&bDragon Egg Turbine"
+  name: 'Dragon Egg Turbine'
   type:
     - "&7&oGenerator"
   description:
@@ -141,7 +141,7 @@ DYNATECH_EGG_MILL_2:
     - "&8⇨ &e⚡ &7256 J Buffer"
 
 DYNATECH_DURABILITY_GENERATOR:
-  name: "&bChipping Generator"
+  name: 'Chipping Generator'
   type:
     - "&7&oGenerator"
   description:
@@ -151,7 +151,7 @@ DYNATECH_DURABILITY_GENERATOR:
     - "&8⇨ &e⚡ &78 J per durability point"
 
 DYNATECH_FOOD_GENERATOR:
-  name: "&bCulinary Generator"
+  name: 'Culinary Generator'
   type:
     - "&7&oGenerator"
   description:
@@ -161,7 +161,7 @@ DYNATECH_FOOD_GENERATOR:
     - "&8⇨ &e⚡ &78 J/s"
 
 DYNATECH_STARDUST_GENERATOR:
-  name: "&bStardust Reactor"
+  name: 'Stardust Reactor'
   type:
     - "&7&oGenerator"
   description:
@@ -172,86 +172,86 @@ DYNATECH_STARDUST_GENERATOR:
 
 # --- Materials ---
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: "&fStainless Steel Ingot"
+  name: 'Stainless Steel Ingot'
   type:
     - "&7&oResource"
 
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: "&fStainless Steel Rotor"
+  name: 'Stainless Steel Rotor'
   type:
     - "&7&oResource"
 
 DYNATECH_COAL_COKE:
-  name: "&fCoal Coke"
+  name: 'Coal Coke'
   type:
     - "&7&oResource"
 
 DYNATECH_BEE:
-  name: "&6Bee"
+  name: 'Bee'
   type:
     - "&7&oResource"
   description:
     - "&7Placed inside a Material Hive to speed up its production."
 
 DYNATECH_ROBOTIC_BEE:
-  name: "&6Robotic Bee"
+  name: 'Robotic Bee'
   type:
     - "&7&oResource"
   description:
     - "&7Placed inside a Material Hive to speed up its production."
 
 DYNATECH_ADVANCED_ROBOTIC_BEE:
-  name: "&6Advanced Robotic Bee"
+  name: 'Advanced Robotic Bee'
   type:
     - "&7&oResource"
   description:
     - "&7Placed inside a Material Hive to speed up its production."
 
 DYNATECH_VEX_GEM:
-  name: "&6Vex Gem"
+  name: 'Vex Gem'
   type:
     - "&7&oResource"
 
 DYNATECH_MACHINE_SCRAP:
-  name: "&6Machine Scrap"
+  name: 'Machine Scrap'
   type:
     - "&7&oResource"
 
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: "&6Advanced Machine Scrap"
+  name: 'Advanced Machine Scrap'
   type:
     - "&7&oResource"
 
 DYNATECH_STAR_DUST:
-  name: "&6Star Dust"
+  name: 'Star Dust'
   type:
     - "&7&oResource"
 
 DYNATECH_GHOSTLY_ESSENCE:
-  name: "&6Ghostly Essence"
+  name: 'Ghostly Essence'
   type:
     - "&7&oResource"
 
 DYNATECH_TESSERACTING_OBJECT:
-  name: "&6Tesseracting Object"
+  name: 'Tesseracting Object'
   type:
     - "&7&oResource"
   description:
     - "&f&oIt shimmers and shifts in your hands"
 
 DYNATECH_LIVINGROCK:
-  name: "&6Livingrock"
+  name: 'Livingrock'
   type:
     - "&7&oResource"
 
 DYNATECH_LIVINGWOOD:
-  name: "&6Livingwood"
+  name: 'Livingwood'
   type:
     - "&7&oResource"
 
 # --- Tools ---
 DYNATECH_ELECTRICAL_STIMULATOR:
-  name: "&6Electrical Stimulator"
+  name: 'Electrical Stimulator'
   type:
     - "&7&oGadget"
   description:
@@ -259,7 +259,7 @@ DYNATECH_ELECTRICAL_STIMULATOR:
     - "&f&oStimulate your senses."
 
 DYNATECH_INVENTORY_FILTER:
-  name: "&6Inventory Filter"
+  name: 'Inventory Filter'
   type:
     - "&7&oGadget"
   description:
@@ -268,7 +268,7 @@ DYNATECH_INVENTORY_FILTER:
     - "&eRight Click &7to open."
 
 DYNATECH_ANGEL_GEM:
-  name: "&6Flight Gem"
+  name: 'Flight Gem'
   type:
     - "&7&oGadget"
   description:
@@ -277,7 +277,7 @@ DYNATECH_ANGEL_GEM:
     - "&f&oFly just like a bird~"
 
 DYNATECH_RECIPE_BOOK:
-  name: "&6Recipe Book"
+  name: 'Recipe Book'
   type:
     - "&7&oGadget"
   description:
@@ -286,7 +286,7 @@ DYNATECH_RECIPE_BOOK:
     - "&eRight Click &7to open."
 
 DYNATECH_AUTO_INPUT_UPGRADE:
-  name: "&6Auto Input Upgrade"
+  name: 'Auto Input Upgrade'
   type:
     - "&7&oGadget"
   description:
@@ -296,7 +296,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
     - "&eRight Click&7 a machine's face to apply."
 
 DYNATECH_AUTO_OUTPUT_UPGRADE:
-  name: "&6Auto Output Upgrade"
+  name: 'Auto Output Upgrade'
   type:
     - "&7&oGadget"
   description:
@@ -306,7 +306,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
     - "&eRight Click&7 a machine's face to apply."
 
 DYNATECH_FLUID_TANK:
-  name: "&fFluid Tank"
+  name: 'Fluid Tank'
   type:
     - "&7&oTool"
   description:
@@ -318,7 +318,7 @@ DYNATECH_FLUID_TANK:
     - "&eSneak&7 + &eRight Click&7 to convert it into the matching vanilla bucket."
 
 DYNATECH_LIQUID_TANK:
-  name: "&6Portable Liquid Tank"
+  name: 'Portable Liquid Tank'
   type:
     - "&7&oTool"
   description:
@@ -330,7 +330,7 @@ DYNATECH_LIQUID_TANK:
     - "Shift click to place a fluid"
 
 DYNATECH_PICNIC_BASKET:
-  name: "&6Picnic Basket"
+  name: 'Picnic Basket'
   type:
     - "&7&oBackpack"
   description:
@@ -343,7 +343,7 @@ DYNATECH_PICNIC_BASKET:
     - "&eRight Click &7to open."
 
 DYNATECH_SOUL_BOUND_PICNIC_BASKET:
-  name: "&6Soulbound Picnic Basket"
+  name: 'Soulbound Picnic Basket'
   type:
     - "&7&oBackpack"
   description:
@@ -357,7 +357,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
     - "&eRight Click &7to open."
 
 DYNATECH_SCOOP:
-  name: "&6Scoop"
+  name: 'Scoop'
   type:
     - "&7&oTool"
   description:
@@ -365,7 +365,7 @@ DYNATECH_SCOOP:
     - "&f&oMake sure not to get stung"
 
 DYNATECH_DIMENSIONAL_HOME:
-  name: "&6Dimensional Home"
+  name: 'Dimensional Home'
   type:
     - "&7&oGadget"
   description:
@@ -374,7 +374,7 @@ DYNATECH_DIMENSIONAL_HOME:
     - "&f&oHome Sweet Home"
 
 DYNATECH_HASTE_ITEM_BAND:
-  name: "&6Hasty Item Band"
+  name: 'Hasty Item Band'
   type:
     - "&7&oTalisman"
   description:
@@ -383,7 +383,7 @@ DYNATECH_HASTE_ITEM_BAND:
     - "&f&oPowerup!"
 
 DYNATECH_HEALTH_ITEM_BAND:
-  name: "&6Healthy Item Band"
+  name: 'Healthy Item Band'
   type:
     - "&7&oTalisman"
   description:
@@ -392,7 +392,7 @@ DYNATECH_HEALTH_ITEM_BAND:
     - "&f&oPowerup!"
 
 DYNATECH_TESSERACT_BINDER:
-  name: "&6Tesseract Binder"
+  name: 'Tesseract Binder'
   type:
     - "&7&oTool"
   description:
@@ -402,7 +402,7 @@ DYNATECH_TESSERACT_BINDER:
     - "&fCrouch Right Click to bind location to Tesseract"
 
 DYNATECH_WITHER_SKELETON_GOLEM:
-  name: "&6Wither Golem MultiBlock"
+  name: 'Wither Golem MultiBlock'
   type:
     - "&7&oMultiblock"
   description:
@@ -410,7 +410,7 @@ DYNATECH_WITHER_SKELETON_GOLEM:
 
 # --- Machines ---
 DYNATECH_COAL_COKE_OVEN:
-  name: "&fCoke Oven Controller"
+  name: 'Coke Oven Controller'
   type:
     - "&7&oMultiblock"
   description:
@@ -421,7 +421,7 @@ DYNATECH_COAL_COKE_OVEN:
     - "&eRight Click&7 to validate the multiblock structure."
 
 DYNATECH_AUTO_KITCHEN:
-  name: "&6Auto Kitchen"
+  name: 'Auto Kitchen'
   type:
     - "&7&oMachine"
   description:
@@ -432,7 +432,7 @@ DYNATECH_AUTO_KITCHEN:
     - "&8⇨ &e⚡ &716 J/s"
 
 DYNATECH_KITCHEN_AUTO_CRAFTER:
-  name: "&6Kitchen Auto Crafter"
+  name: 'Kitchen Auto Crafter'
   type:
     - "&7&oMachine"
   description:
@@ -443,7 +443,7 @@ DYNATECH_KITCHEN_AUTO_CRAFTER:
     - "&8⇨ &e⚡ &716 J/s"
 
 DYNATECH_ANTIGRAVITY_BUBBLE:
-  name: "&6Antigravity Bubble"
+  name: 'Antigravity Bubble'
   type:
     - "&7&oMachine"
   description:
@@ -452,7 +452,7 @@ DYNATECH_ANTIGRAVITY_BUBBLE:
     - "&8⇨ &e⚡ &7128 J/s"
 
 DYNATECH_WEATHER_CONTROLLER:
-  name: "&6Weather Controller"
+  name: 'Weather Controller'
   type:
     - "&7&oMachine"
   description:
@@ -461,7 +461,7 @@ DYNATECH_WEATHER_CONTROLLER:
     - "&8⇨ &e⚡ &732 J/s"
 
 DYNATECH_POTION_SPRINKLER:
-  name: "&6Potion Sprinkler"
+  name: 'Potion Sprinkler'
   type:
     - "&7&oMachine"
   description:
@@ -470,7 +470,7 @@ DYNATECH_POTION_SPRINKLER:
     - "&8⇨ &e⚡ &732 J/s"
 
 DYNATECH_BARBED_WIRE:
-  name: "&6Barbed Wire"
+  name: 'Barbed Wire'
   type:
     - "&7&oMachine"
   description:
@@ -479,7 +479,7 @@ DYNATECH_BARBED_WIRE:
     - "&8⇨ &e⚡ &716 J/s"
 
 DYNATECH_MATERIAL_HIVE:
-  name: "&6Material Hive"
+  name: 'Material Hive'
   type:
     - "&7&oMachine"
   description:
@@ -489,7 +489,7 @@ DYNATECH_MATERIAL_HIVE:
     - "&8⇨ &e⚡ &71024 J/s"
 
 DYNATECH_WIRELESS_CHARGER:
-  name: "&6Wireless Charger"
+  name: 'Wireless Charger'
   type:
     - "&7&oMachine"
   description:
@@ -498,7 +498,7 @@ DYNATECH_WIRELESS_CHARGER:
     - "&8⇨ &e⚡ &716 J/s"
 
 DYNATECH_SEED_PLUCKER:
-  name: "&6Seed Plucker"
+  name: 'Seed Plucker'
   type:
     - "&7&oMachine"
   description:
@@ -507,7 +507,7 @@ DYNATECH_SEED_PLUCKER:
     - "&8⇨ &e⚡ &732 J/s"
 
 DYNATECH_BANDAID_MANAGER:
-  name: "&6Item Band Manager"
+  name: 'Item Band Manager'
   type:
     - "&7&oMachine"
   description:
@@ -516,7 +516,7 @@ DYNATECH_BANDAID_MANAGER:
     - "&8⇨ &e⚡ &748 J/s"
 
 DYNATECH_ORECHID:
-  name: "&6Orechid"
+  name: 'Orechid'
   type:
     - "&7&oMachine"
   description:
@@ -525,7 +525,7 @@ DYNATECH_ORECHID:
     - "&8⇨ &e⚡ &71024 J per block converted."
 
 DYNATECH_WIRELESS_ENERGY_POINT:
-  name: "&6Wireless Energy Point"
+  name: 'Wireless Energy Point'
   type:
     - "&7&oMachine"
   description:
@@ -538,7 +538,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
     - "Right Click on the Wireless Energy Bank to connect!"
 
 DYNATECH_WIRELESS_ENERGY_BANK:
-  name: "&6Wireless Energy Bank"
+  name: 'Wireless Energy Bank'
   type:
     - "&7&oMachine"
   description:
@@ -549,7 +549,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
     - "&8⇨ &e⚡ &71024 J/s"
 
 DYNATECH_TESSERACT:
-  name: "&6Tesseract"
+  name: 'Tesseract'
   type:
     - "&7&oMachine"
   description:
@@ -562,7 +562,7 @@ DYNATECH_TESSERACT:
     - "Right Click on another Tesseract to connect!"
 
 DYNATECH_WIRELESS_ITEM_INPUT:
-  name: "&6Wireless Item Input"
+  name: 'Wireless Item Input'
   type:
     - "&7&oMachine"
   description:
@@ -573,7 +573,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
     - "&8⇨ &e⚡ &78 J per stack of items"
 
 DYNATECH_WIRELESS_ITEM_OUTPUT:
-  name: "&6Wireless Item Output"
+  name: 'Wireless Item Output'
   type:
     - "&7&oMachine"
   description:
@@ -586,7 +586,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
     - "Right Click on the Wireless Item Input to connect!"
 
 DYNATECH_EXTERNAL_HEATER:
-  name: "&6External Heater"
+  name: 'External Heater'
   type:
     - "&7&oMachine"
   description:
@@ -597,7 +597,7 @@ DYNATECH_EXTERNAL_HEATER:
     - "&8⇨ &e⚡ &7128 J per heated block"
 
 DYNATECH_GROWTH_CHAMBER:
-  name: "&6Growth Chamber"
+  name: 'Growth Chamber'
   type:
     - "&7&oMachine"
   description:
@@ -608,7 +608,7 @@ DYNATECH_GROWTH_CHAMBER:
     - "&8⇨ &e⚡ &732 J/s"
 
 DYNATECH_OCEAN_GROWTH_CHAMBER:
-  name: "&bOcean Growth Chamber"
+  name: 'Ocean Growth Chamber'
   type:
     - "&7&oMachine"
   description:
@@ -619,7 +619,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
     - "&8⇨ &e⚡ &732 J/s"
 
 DYNATECH_NETHER_GROWTH_CHAMBER:
-  name: "&cNether Growth Chamber"
+  name: 'Nether Growth Chamber'
   type:
     - "&7&oMachine"
   description:
@@ -629,7 +629,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER:
     - "&8⇨ &e⚡ &732 J/s"
 
 DYNATECH_END_GROWTH_CHAMBER:
-  name: "&dEnd Growth Chamber"
+  name: 'End Growth Chamber'
   type:
     - "&7&oMachine"
   description:
@@ -639,7 +639,7 @@ DYNATECH_END_GROWTH_CHAMBER:
     - "&8⇨ &e⚡ &732 J/s"
 
 DYNATECH_GROWTH_CHAMBER_MARK_2:
-  name: "&6Growth Chamber MK2"
+  name: 'Growth Chamber MK2'
   type:
     - "&7&oMachine"
   description:
@@ -651,7 +651,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
     - "&8⇨ &e⚡ &7128 J/s"
 
 DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
-  name: "&bOcean Growth Chamber MK2"
+  name: 'Ocean Growth Chamber MK2'
   type:
     - "&7&oMachine"
   description:
@@ -663,7 +663,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
     - "&8⇨ &e⚡ &7128 J/s"
 
 DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
-  name: "&cNether Growth Chamber MK2"
+  name: 'Nether Growth Chamber MK2'
   type:
     - "&7&oMachine"
   description:
@@ -674,7 +674,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
     - "&8⇨ &e⚡ &7128 J/s"
 
 DYNATECH_END_GROWTH_CHAMBER_MARK_2:
-  name: "&dEnd Growth Chamber MK2"
+  name: 'End Growth Chamber MK2'
   type:
     - "&7&oMachine"
   description:
@@ -685,7 +685,7 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
     - "&8⇨ &e⚡ &7128 J/s"
 
 DYNATECH_PETAL_APOTHECARY:
-  name: "&dPetal Apothecary"
+  name: 'Petal Apothecary'
   type:
     - "&7&oMachine"
   description:
@@ -693,7 +693,7 @@ DYNATECH_PETAL_APOTHECARY:
 
 # --- Fluid Containers ---
 DYNATECH_LAVA_BOTTLE:
-  name: "&fLava Bottle"
+  name: 'Lava Bottle'
   type:
     - "&7&oResource"
   description:
@@ -702,7 +702,7 @@ DYNATECH_LAVA_BOTTLE:
     - "&7Capacity: &e250mb"
 
 DYNATECH_MILK_BOTTLE:
-  name: "&fMilk Bottle"
+  name: 'Milk Bottle'
   type:
     - "&7&oResource"
   description:
@@ -711,7 +711,7 @@ DYNATECH_MILK_BOTTLE:
     - "&7Capacity: &e1000mb"
 
 DYNATECH_HONEY_BUCKET:
-  name: "&fHoney Bucket"
+  name: 'Honey Bucket'
   type:
     - "&7&oResource"
   description:
@@ -720,7 +720,7 @@ DYNATECH_HONEY_BUCKET:
     - "&7Capacity: &e1000mb"
 
 DYNATECH_POTION_BUCKET:
-  name: "&fPotion Bucket"
+  name: 'Potion Bucket'
   type:
     - "&7&oResource"
   description:
@@ -729,7 +729,7 @@ DYNATECH_POTION_BUCKET:
     - "&7Capacity: &e1000mb"
 
 STARDUST_METEOR:
-  name: "&6Stardust Meteor"
+  name: 'Stardust Meteor'
   type:
     - "&7&oResource"
   description:
@@ -737,7 +737,7 @@ STARDUST_METEOR:
 
 # --- Mineralized Apiaries (templated family: same block per material variant) ---
 DYNATECH_IRONMINERALIZED_APIARY:
-  name: "&fIron Mineralized Apiary"
+  name: 'Iron Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -748,7 +748,7 @@ DYNATECH_IRONMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_GOLDMINERALIZED_APIARY:
-  name: "&fGold Mineralized Apiary"
+  name: 'Gold Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -759,7 +759,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_NETHERITEMINERALIZED_APIARY:
-  name: "&fNetherite Mineralized Apiary"
+  name: 'Netherite Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -770,7 +770,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_DIAMONDMINERALIZED_APIARY:
-  name: "&fDiamond Mineralized Apiary"
+  name: 'Diamond Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -781,7 +781,7 @@ DYNATECH_DIAMONDMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_EMERALDMINERALIZED_APIARY:
-  name: "&fEmerald Mineralized Apiary"
+  name: 'Emerald Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -792,7 +792,7 @@ DYNATECH_EMERALDMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
-  name: "&fLapis Lazuli Mineralized Apiary"
+  name: 'Lapis Lazuli Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -803,7 +803,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_QUARTZMINERALIZED_APIARY:
-  name: "&fQuartz Mineralized Apiary"
+  name: 'Quartz Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -814,7 +814,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_REDSTONEMINERALIZED_APIARY:
-  name: "&fRedstone Mineralized Apiary"
+  name: 'Redstone Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -825,7 +825,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_COALMINERALIZED_APIARY:
-  name: "&fCoal Mineralized Apiary"
+  name: 'Coal Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -836,7 +836,7 @@ DYNATECH_COALMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_COPPERMINERALIZED_APIARY:
-  name: "&fCopper Mineralized Apiary"
+  name: 'Copper Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -847,7 +847,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_TINMINERALIZED_APIARY:
-  name: "&fTin Mineralized Apiary"
+  name: 'Tin Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -858,7 +858,7 @@ DYNATECH_TINMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_SILVERMINERALIZED_APIARY:
-  name: "&fSilver Mineralized Apiary"
+  name: 'Silver Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -869,7 +869,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
-  name: "&fAluminum Mineralized Apiary"
+  name: 'Aluminum Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -880,7 +880,7 @@ DYNATECH_ALUMINUMMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_LEADMINERALIZED_APIARY:
-  name: "&fLead Mineralized Apiary"
+  name: 'Lead Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -891,7 +891,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_ZINCMINERALIZED_APIARY:
-  name: "&fZinc Mineralized Apiary"
+  name: 'Zinc Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -902,7 +902,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
-  name: "&fMagnesium Mineralized Apiary"
+  name: 'Magnesium Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -913,7 +913,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_STEELMINERALIZED_APIARY:
-  name: "&fSteel Mineralized Apiary"
+  name: 'Steel Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -924,7 +924,7 @@ DYNATECH_STEELMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_DURALUMINMINERALIZED_APIARY:
-  name: "&fDuralumin Mineralized Apiary"
+  name: 'Duralumin Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -935,7 +935,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_BILLONMINERALIZED_APIARY:
-  name: "&fBillon Mineralized Apiary"
+  name: 'Billon Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -946,7 +946,7 @@ DYNATECH_BILLONMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_BRASSMINERALIZED_APIARY:
-  name: "&fBrass Mineralized Apiary"
+  name: 'Brass Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -957,7 +957,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
-  name: "&fAluminum Brass Mineralized Apiary"
+  name: 'Aluminum Brass Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -968,7 +968,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
-  name: "&fAluminum Bronze Mineralized Apiary"
+  name: 'Aluminum Bronze Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -979,7 +979,7 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
-  name: "&fCorinthian Bronze Mineralized Apiary"
+  name: 'Corinthian Bronze Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -990,7 +990,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_SOLDERMINERALIZED_APIARY:
-  name: "&fSolder Mineralized Apiary"
+  name: 'Solder Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1001,7 +1001,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
-  name: "&fDamascus Steel Mineralized Apiary"
+  name: 'Damascus Steel Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1012,7 +1012,7 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_HARDENED_METALMINERALIZED_APIARY:
-  name: "&fHardened Metal Mineralized Apiary"
+  name: 'Hardened Metal Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1023,7 +1023,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
-  name: "&fReinforced Alloy Mineralized Apiary"
+  name: 'Reinforced Alloy Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1034,7 +1034,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_FERROSILICONMINERALIZED_APIARY:
-  name: "&fFerrosilicon Mineralized Apiary"
+  name: 'Ferrosilicon Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1045,7 +1045,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
-  name: "&fGilded Iron Mineralized Apiary"
+  name: 'Gilded Iron Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1056,7 +1056,7 @@ DYNATECH_GILDED_IRONMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_NICKELMINERALIZED_APIARY:
-  name: "&fNickel Mineralized Apiary"
+  name: 'Nickel Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1067,7 +1067,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_COBALTMINERALIZED_APIARY:
-  name: "&fCobalt Mineralized Apiary"
+  name: 'Cobalt Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1078,7 +1078,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
-  name: "&fRedstone Alloy Mineralized Apiary"
+  name: 'Redstone Alloy Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1089,7 +1089,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
-  name: "&fSynthetic Diamond Mineralized Apiary"
+  name: 'Synthetic Diamond Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1100,7 +1100,7 @@ DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
-  name: "&fSynthetic Emerald Mineralized Apiary"
+  name: 'Synthetic Emerald Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1111,7 +1111,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
-  name: "&fSynthetic Sapphire Mineralized Apiary"
+  name: 'Synthetic Sapphire Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1122,7 +1122,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
     - "&8⇨ &e⚡ &71024 J/t"
 
 DYNATECH_CARBONADOMINERALIZED_APIARY:
-  name: "&fCarbonado Mineralized Apiary"
+  name: 'Carbonado Mineralized Apiary'
   type:
     - "&7&oMachine"
   description:
@@ -1134,7 +1134,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
 
 # --- Mob Data Cards (InfinityExpansion mob simulation chamber) ---
 VEX_DATA_CARD:
-  name: "&bVex Data Card"
+  name: 'Vex Data Card'
   type:
     - "&7&oComponent"
   description:
@@ -1143,7 +1143,7 @@ VEX_DATA_CARD:
     - "&8⇨ &e⚡ &7300 J/s"
 
 PHANTOM_DATA_CARD:
-  name: "&bPhantom Data Card"
+  name: 'Phantom Data Card'
   type:
     - "&7&oComponent"
   description:

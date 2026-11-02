@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Avancerat maskinskrot'
+  name: 'Avancerat maskinskrot'
   type:
   - '&7&oRåmaterial'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Placeras i en materialkupa för att snabba upp dess produktion.'
-  name: '&6Avancerat robotbi'
+  name: 'Avancerat robotbi'
   type:
   - '&7&oRåmaterial'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fAluminiummineraliserad bigård'
+  name: 'Aluminiummineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fAluminiummässingsmineraliserad bigård'
+  name: 'Aluminiummässingsmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fAluminiumbronsmineraliserad bigård'
+  name: 'Aluminiumbronsmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaskin'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fUråldrig maskinkärna'
+  name: 'Uråldrig maskinkärna'
   type:
   - '&7&oKomponent'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fPermanent kreativt flygande.'
   - '&fHar några inställningar för hastigheten.'
   - '&f&oFlyg precis som en fågel~'
-  name: '&6Flygädelsten'
+  name: 'Flygädelsten'
   type:
   - '&7&oPryl'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Kreativt flygande inom ett område på 45 block'
-  name: '&6Antigravitationsbubbla'
+  name: 'Antigravitationsbubbla'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Högerklicka på en maskins framsida för att automatiskt dra in föremål i'
   - '&7den från ett intilliggande inventarie. Förbrukas vid användning.'
-  name: '&6Autoingångsuppgradering'
+  name: 'Autoingångsuppgradering'
   type:
   - '&7&oPryl'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fTillverkar köksrecept automatiskt'
   - '&f&oDoftar som kakor'
-  name: '&6Autokök'
+  name: 'Autokök'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Högerklicka på en maskins framsida för att automatiskt skjuta ut dess'
   - '&7utgångsföremål till ett intilliggande inventarie. Förbrukas vid användning.'
-  name: '&6Autoutgångsuppgradering'
+  name: 'Autoutgångsuppgradering'
   type:
   - '&7&oPryl'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fHanterar föremålsband'
-  name: '&6Hanterare för föremålsband'
+  name: 'Hanterare för föremålsband'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fPuttar bort mobs inom en radie.'
-  name: '&6Taggtråd'
+  name: 'Taggtråd'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Placeras i en materialkupa för att snabba upp dess produktion.'
-  name: '&6Bi'
+  name: 'Bi'
   type:
   - '&7&oRåmaterial'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fBillonmineraliserad bigård'
+  name: 'Billonmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fMässingsmineraliserad bigård'
+  name: 'Mässingsmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fCarbonadomineraliserad bigård'
+  name: 'Carbonadomineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fKolmineraliserad bigård'
+  name: 'Kolmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaskin'
 DYNATECH_COAL_COKE:
-  name: '&fKoks'
+  name: 'Koks'
   type:
   - '&7&oRåmaterial'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Styr en 3x3x3 koksugn av tegel i multiblock.'
   - '&7Omvandlar föremål som läggs i ingångstunnan till'
   - '&7ugnstillagade produkter över tid.'
-  name: '&fStyrenhet för koksugn'
+  name: 'Styrenhet för koksugn'
   type:
   - '&7&oMultiblock'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fKoboltmineraliserad bigård'
+  name: 'Koboltmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fKopparmineraliserad bigård'
+  name: 'Kopparmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fKorintisk bronsmineraliserad bigård'
+  name: 'Korintisk bronsmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fDamaskusstålsmineraliserad bigård'
+  name: 'Damaskusstålsmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaskin'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cSliten drakäggskvarn'
+  name: 'Sliten drakäggskvarn'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cSliten drakäggsturbin'
+  name: 'Sliten drakäggsturbin'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cSliten vattenkvarn'
+  name: 'Sliten vattenkvarn'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cSliten vattenturbin'
+  name: 'Sliten vattenturbin'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cSliten väderkvarn'
+  name: 'Sliten väderkvarn'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cSliten vindturbin'
+  name: 'Sliten vindturbin'
   type:
   - '&7&oKomponent'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fDiamantmineraliserad bigård'
+  name: 'Diamantmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaskin'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fDiamantmaskinkärna'
+  name: 'Diamantmaskinkärna'
   type:
   - '&7&oKomponent'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fTeleporterar dig till ett'
   - '&fseparat dimensionellt hem och tillbaka'
   - '&f&oHemma bäst'
-  name: '&6Dimensionellt hem'
+  name: 'Dimensionellt hem'
   type:
   - '&7&oPryl'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Byter hållbarhet mot kraft.'
-  name: '&bNötningsgenerator'
+  name: 'Nötningsgenerator'
   stats:
   - '&8⇨ &e⚡ &7256 J buffert'
   - '&8⇨ &e⚡ &78 J per hållbarhetspoäng'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fDuraluminmineraliserad bigård'
+  name: 'Duraluminmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Slits med tiden.'
-  name: '&bDrakäggskvarn'
+  name: 'Drakäggskvarn'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J buffert'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Slits med tiden.'
-  name: '&bDrakäggsturbin'
+  name: 'Drakäggsturbin'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J buffert'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fMatar dig automatiskt med hjälp av energi'
   - '&f&oStimulera dina sinnen.'
-  name: '&6Elektrisk stimulator'
+  name: 'Elektrisk stimulator'
   type:
   - '&7&oPryl'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fSmaragdmineraliserad bigård'
+  name: 'Smaragdmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaskin'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bFörtrollad maskinkärna'
+  name: 'Förtrollad maskinkärna'
   type:
   - '&7&oKomponent'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fOdlar automatiskt &dkorusblommor.'
-  name: '&dEnd-tillväxtkammare'
+  name: 'End-tillväxtkammare'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fOdlar automatiskt &dkorusblommor.'
   - '&c3x produktion.'
-  name: '&dEnd-tillväxtkammare MK2'
+  name: 'End-tillväxtkammare MK2'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMaskin'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cEnergiingångskomponent'
+  name: 'Energiingångskomponent'
   type:
   - '&7&oKomponent'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cEnergiutgångskomponent'
+  name: 'Energiutgångskomponent'
   type:
   - '&7&oKomponent'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cEnergilagringskomponent'
+  name: 'Energilagringskomponent'
   type:
   - '&7&oKomponent'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fVärmer ugnar, masugnar'
   - '&foch rökugnar utifrån.'
-  name: '&6Extern värmare'
+  name: 'Extern värmare'
   stats:
   - '&8⇨ &e⚡ &72048 J buffert'
   - '&8⇨ &e⚡ &7128 J per uppvärmt block'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fFerrokiselmineraliserad bigård'
+  name: 'Ferrokiselmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7En särskild hink som samlar vätska när du fyller eller tömmer'
   - '&7vanilla-hinkar i närheten, och lagrar upp till 16,000 mB.'
-  name: '&fVätsketank'
+  name: 'Vätsketank'
   stats:
   - '&7Kapacitet: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Byter hunger mot kraft'
-  name: '&bKulinarisk generator'
+  name: 'Kulinarisk generator'
   stats:
   - '&8⇨ &e⚡ &7256 J Buffert'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Spöklik essens'
+  name: 'Spöklik essens'
   type:
   - '&7&oRåmaterial'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fFörgyllt järnmineraliserad bigård'
+  name: 'Förgyllt järnmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fGuldmineraliserad bigård'
+  name: 'Guldmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fOdlar automatiskt &eväxter&f.'
   - '&f&oDet är som ett litet växthus!'
-  name: '&6Tillväxtkammare'
+  name: 'Tillväxtkammare'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fOdlar automatiskt &eväxter&f.'
   - '&f&oDet är som ett litet växthus!'
   - '&c3x produktion.'
-  name: '&6Tillväxtkammare MK2'
+  name: 'Tillväxtkammare MK2'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fHärdad metallmineraliserad bigård'
+  name: 'Härdad metallmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fNär det används på rustning eller verktyg'
   - '&fger det dig 2 nivåer av Hast'
   - '&f&oKraftboost!'
-  name: '&6Föremålsband för hast'
+  name: 'Föremålsband för hast'
   type:
   - '&7&oTalisman'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fNär det används på rustning eller verktyg'
   - '&fger det dig 2 nivåer av Hälsoboost'
   - '&f&oKraftboost!'
-  name: '&6Föremålsband för hälsa'
+  name: 'Föremålsband för hälsa'
   type:
   - '&7&oTalisman'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7En hink med honungsvätska som används i recept och maskiner.'
-  name: '&fHonungshink'
+  name: 'Honungshink'
   stats:
   - '&7Kapacitet: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fFiltrerar bort föremål på marken som finns i dess inventarie'
-  name: '&6Inventariefilter'
+  name: 'Inventariefilter'
   type:
   - '&7&oPryl'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fJärnmineraliserad bigård'
+  name: 'Järnmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaskin'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fJärnmaskinkärna'
+  name: 'Järnmaskinkärna'
   type:
   - '&7&oKomponent'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fTillverkar köksrecept automatiskt'
   - '&f&oDoftar som kakor'
-  name: '&6Automatisk kökstillverkare'
+  name: 'Automatisk kökstillverkare'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fLapis lazuli-mineraliserad bigård'
+  name: 'Lapis lazuli-mineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7En flaskad vätska som används som lavakälla i recept och maskiner.'
-  name: '&fLavaflaska'
+  name: 'Lavaflaska'
   stats:
   - '&7Kapacitet: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fBlymineraliserad bigård'
+  name: 'Blymineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fEnkel vätskefångare.'
-  name: '&6Bärbar vätsketank'
+  name: 'Bärbar vätsketank'
   stats:
   - '&7Kapacitet: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Högerklicka för att fånga en vätska
   - Shift-klicka för att placera en vätska
 DYNATECH_LIVINGROCK:
-  name: '&6Levande sten'
+  name: 'Levande sten'
   type:
   - '&7&oRåmaterial'
 DYNATECH_LIVINGWOOD:
-  name: '&6Levande trä'
+  name: 'Levande trä'
   type:
   - '&7&oRåmaterial'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Maskinskrot'
+  name: 'Maskinskrot'
   type:
   - '&7&oRåmaterial'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fMagnesiummineraliserad bigård'
+  name: 'Magnesiummineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fGenererar långsamt material med hjälp av kraft och bin.'
-  name: '&6Materialkupa'
+  name: 'Materialkupa'
   stats:
   - '&a☢&7 Strålningsnivå: &6HÖG'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7En flaskad vätska som används som mjölkkälla i recept och maskiner.'
-  name: '&fMjölkflaska'
+  name: 'Mjölkflaska'
   stats:
   - '&7Kapacitet: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fNetheritmineraliserad bigård'
+  name: 'Netheritmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fOdlar automatiskt &cnether&fväxter.'
-  name: '&cNether-tillväxtkammare'
+  name: 'Nether-tillväxtkammare'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fOdlar automatiskt &cnether&fväxter.'
   - '&c3x produktion.'
-  name: '&cNether-tillväxtkammare MK2'
+  name: 'Nether-tillväxtkammare MK2'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fNickelmineraliserad bigård'
+  name: 'Nickelmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fOdlar automatiskt &9vatten&fväxter.'
   - Kan återuppliva död korall!
-  name: '&bHavstillväxtkammare'
+  name: 'Havstillväxtkammare'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fOdlar automatiskt &9vatten&fväxter.'
   - Kan återuppliva död korall!
   - '&c3x produktion.'
-  name: '&bHavstillväxtkammare MK2'
+  name: 'Havstillväxtkammare MK2'
   stats:
   - '&8⇨ &b⚡ &7Hastighet: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fGör respektive malmer av sten eller netherack med hjälp av kraft.'
-  name: '&6Malmorkidé'
+  name: 'Malmorkidé'
   stats:
   - '&8⇨ &e⚡ &71024 J per omvandlat block.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fTillsätt naturens gnistor för att skapa kraftfulla blommor'
-  name: '&dKronbladsapotek'
+  name: 'Kronbladsapotek'
   type:
   - '&7&oMaskin'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fLåter dig lagra mat'
   - '&fÄter dem automatiskt när du är hungrig'
   - '&fMåste finnas i ditt inventarie'
-  name: '&6Picknickkorg'
+  name: 'Picknickkorg'
   stats:
   - '&fStorlek: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7En hink med brygdvätska som används i recept och maskiner.'
-  name: '&fBrygdhink'
+  name: 'Brygdhink'
   stats:
   - '&7Kapacitet: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fPåför brygdeffekter på flera personer på avstånd.'
-  name: '&6Brygdspridare'
+  name: 'Brygdspridare'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fKvartsmineraliserad bigård'
+  name: 'Kvartsmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Visar en sökbar bok med alla recept som DynaTech lägger till.'
-  name: '&6Receptbok'
+  name: 'Receptbok'
   type:
   - '&7&oPryl'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fRödstensmineraliserad bigård'
+  name: 'Rödstensmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fRödstenslegeringsmineraliserad bigård'
+  name: 'Rödstenslegeringsmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fFörstärkt legeringsmineraliserad bigård'
+  name: 'Förstärkt legeringsmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Placeras i en materialkupa för att snabba upp dess produktion.'
-  name: '&6Robotbi'
+  name: 'Robotbi'
   type:
   - '&7&oRåmaterial'
 DYNATECH_SCOOP:
   description:
   - '&fAnvänds för att fånga bin.'
   - '&f&oSe till att inte bli stucken'
-  name: '&6Skopa'
+  name: 'Skopa'
   type:
   - '&7&oVerktyg'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fDrar ut frön ur växtbaserade föremål.'
-  name: '&6Fröplockare'
+  name: 'Fröplockare'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fSilvermineraliserad bigård'
+  name: 'Silvermineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fLodmineraliserad bigård'
+  name: 'Lodmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fÄter dem automatiskt när du är hungrig'
   - '&fMåste finnas i ditt inventarie'
   - '&dSjälsbunden'
-  name: '&6Själsbunden picknickkorg'
+  name: 'Själsbunden picknickkorg'
   stats:
   - '&fStorlek: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eHögerklicka &7för att öppna.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fRostfri ståltacka'
+  name: 'Rostfri ståltacka'
   type:
   - '&7&oRåmaterial'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRostfri stålrotor'
+  name: 'Rostfri stålrotor'
   type:
   - '&7&oRåmaterial'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Byter stjärndamm mot en stor mängd kraft.'
-  name: '&bStjärndammsreaktor'
+  name: 'Stjärndammsreaktor'
   stats:
   - '&8⇨ &e⚡ &732768 J Buffert'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_STAR_DUST:
-  name: '&6Stjärndamm'
+  name: 'Stjärndamm'
   type:
   - '&7&oRåmaterial'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fStålmineraliserad bigård'
+  name: 'Stålmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaskin'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fStenmaskinkärna'
+  name: 'Stenmaskinkärna'
   type:
   - '&7&oKomponent'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fSyntetisk diamantmineraliserad bigård'
+  name: 'Syntetisk diamantmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fSyntetisk smaragdmineraliserad bigård'
+  name: 'Syntetisk smaragdmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fSyntetisk safirmineraliserad bigård'
+  name: 'Syntetisk safirmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fÖverför föremål och energi trådlöst'
   - '&fDe är till och med 2-vägs!'
-  name: '&6Tesserakt'
+  name: 'Tesserakt'
   stats:
   - '&8⇨ &e⚡ &765535 J Buffert'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oDet skimrar och skiftar i dina händer'
-  name: '&6Tesserakterande föremål'
+  name: 'Tesserakterande föremål'
   type:
   - '&7&oRåmaterial'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Används för att binda ihop 2 tesserakter.'
-  name: '&6Tesseraktbindare'
+  name: 'Tesseraktbindare'
   type:
   - '&7&oVerktyg'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fTennmineraliserad bigård'
+  name: 'Tennmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaskin'
 DYNATECH_VEX_GEM:
-  name: '&6Vex-ädelsten'
+  name: 'Vex-ädelsten'
   type:
   - '&7&oRåmaterial'
 DYNATECH_WATER_MILL:
   description:
   - '&7Slits med tiden.'
-  name: '&bVattenkvarn'
+  name: 'Vattenkvarn'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J buffert'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Slits med tiden.'
-  name: '&bVattenturbin'
+  name: 'Vattenturbin'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J buffert'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fStyr vädret när den får ett nyckelföremål.'
-  name: '&6Väderstyrenhet'
+  name: 'Väderstyrenhet'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Slits med tiden.'
-  name: '&bVäderkvarn'
+  name: 'Väderkvarn'
   stats:
   - '&fMinsta energigenereringstakt: &b16j/tick'
   - '&fHögsta energigenereringstakt: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Slits med tiden.'
-  name: '&bVindturbin'
+  name: 'Vindturbin'
   stats:
   - '&fMinsta energigenereringstakt: &b64j/tick'
   - '&fHögsta energigenereringstakt: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fLaddar föremål i ditt inventarie trådlöst'
-  name: '&6Trådlös laddare'
+  name: 'Trådlös laddare'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fLagrar kraft åt en'
   - '&ftrådlös energipunkt att använda.'
-  name: '&6Trådlös energibank'
+  name: 'Trådlös energibank'
   stats:
   - '&8⇨ &e⚡ &710240 J Buffert'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fÖverför energi trådlöst'
   - '&ffrån en trådlös energibank'
-  name: '&6Trådlös energipunkt'
+  name: 'Trådlös energipunkt'
   stats:
   - '&8⇨ &e⚡ &75120 J Buffert'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fÖverför föremål trådlöst'
   - '&f till trådlös föremålsutgång'
-  name: '&6Trådlös föremålsingång'
+  name: 'Trådlös föremålsingång'
   stats:
   - '&8⇨ &e⚡ &71024 J buffert'
   - '&8⇨ &e⚡ &78 J per stack med föremål'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fÖverför föremål trådlöst'
   - '&ffrån trådlös föremålsingång'
-  name: '&6Trådlös föremålsutgång'
+  name: 'Trådlös föremålsutgång'
   stats:
   - '&8⇨ &e⚡ &71024 J buffert'
   - '&8⇨ &e⚡ &78 J per stack med föremål'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Skapar ett witherskelett
-  name: '&6Withergolem-multiblock'
+  name: 'Withergolem-multiblock'
   type:
   - '&7&oMultiblock'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fTrämaskinkärna'
+  name: 'Trämaskinkärna'
   type:
   - '&7&oKomponent'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fProducerar ett material'
   - '&fmed hjälp av bin'
-  name: '&fZinkmineraliserad bigård'
+  name: 'Zinkmineraliserad bigård'
   stats:
   - '&8⇨ &e⚡ &716384 J buffert'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Placera i en mobsimuleringskammare för att aktivera'
-  name: '&bFantomdatakort'
+  name: 'Fantomdatakort'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fGeobruten ur bergs- eller badlandsbiom'
-  name: '&6Stjärndammsmeteor'
+  name: 'Stjärndammsmeteor'
   type:
   - '&7&oRåmaterial'
 VEX_DATA_CARD:
   description:
   - '&7Placera i en mobsimuleringskammare för att aktivera'
-  name: '&bVex-datakort'
+  name: 'Vex-datakort'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

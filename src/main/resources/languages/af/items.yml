@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Gevorderde Masjienskroot'
+  name: 'Gevorderde Masjienskroot'
   type:
   - '&7&oHulpbron'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Word binne-in ''n Materiaalkorf geplaas om sy produksie te versnel.'
-  name: '&6Gevorderde Robotby'
+  name: 'Gevorderde Robotby'
   type:
   - '&7&oHulpbron'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fAluminium-gemineraliseerde Byestal'
+  name: 'Aluminium-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fAluminiumgeelkoper-gemineraliseerde Byestal'
+  name: 'Aluminiumgeelkoper-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fAluminiumbrons-gemineraliseerde Byestal'
+  name: 'Aluminiumbrons-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMasjien'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fAntieke Masjienkern'
+  name: 'Antieke Masjienkern'
   type:
   - '&7&oKomponent'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fPermanente Kreatiewe Vlug.'
   - '&fHet ''n paar spoedverstellings.'
   - '&f&oVlieg net soos ''n voël~'
-  name: '&6Vlugedelsteen'
+  name: 'Vlugedelsteen'
   type:
   - '&7&oToestel'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Kreatiewe Vlug binne ''n gebied van 45 blokke'
-  name: '&6Antigravitasieborrel'
+  name: 'Antigravitasieborrel'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Regsklik ''n masjien se voorkant om items outomaties daarin te'
   - '&7trek vanuit ''n aangrensende inventaris. Word met gebruik verbruik.'
-  name: '&6Outo-insetopgradering'
+  name: 'Outo-insetopgradering'
   type:
   - '&7&oToestel'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fMaak outomaties Kombuisresepte'
   - '&f&oRuik na koekies'
-  name: '&6Outo-kombuis'
+  name: 'Outo-kombuis'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Regsklik ''n masjien se voorkant om sy uitsetitems outomaties'
   - '&7in ''n aangrensende inventaris te stoot. Word met gebruik verbruik.'
-  name: '&6Outo-uitsetopgradering'
+  name: 'Outo-uitsetopgradering'
   type:
   - '&7&oToestel'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fBestuur Itembande'
-  name: '&6Itembandbestuurder'
+  name: 'Itembandbestuurder'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fStoot mobs binne ''n radius weg.'
-  name: '&6Doringdraad'
+  name: 'Doringdraad'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Word binne-in ''n Materiaalkorf geplaas om sy produksie te versnel.'
-  name: '&6By'
+  name: 'By'
   type:
   - '&7&oHulpbron'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fBillon-gemineraliseerde Byestal'
+  name: 'Billon-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fGeelkoper-gemineraliseerde Byestal'
+  name: 'Geelkoper-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fKarbonado-gemineraliseerde Byestal'
+  name: 'Karbonado-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fSteenkool-gemineraliseerde Byestal'
+  name: 'Steenkool-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMasjien'
 DYNATECH_COAL_COKE:
-  name: '&fSteenkoolkooks'
+  name: 'Steenkoolkooks'
   type:
   - '&7&oHulpbron'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Beheer ''n 3x3x3 steen-multiblokkooksoond.'
   - '&7Omskep items wat in die insetvat geplaas is met'
   - '&7verloop van tyd in oondgebakte uitsette.'
-  name: '&fKooksoondbeheerder'
+  name: 'Kooksoondbeheerder'
   type:
   - '&7&oMultiblok'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fKobalt-gemineraliseerde Byestal'
+  name: 'Kobalt-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fKoper-gemineraliseerde Byestal'
+  name: 'Koper-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fKorintiese Brons-gemineraliseerde Byestal'
+  name: 'Korintiese Brons-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fDamaskusstaal-gemineraliseerde Byestal'
+  name: 'Damaskusstaal-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMasjien'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cVerweerde Draakeiermeul'
+  name: 'Verweerde Draakeiermeul'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cVerweerde Draakeierturbine'
+  name: 'Verweerde Draakeierturbine'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cVerweerde Watermeul'
+  name: 'Verweerde Watermeul'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cVerweerde Hidroturbine'
+  name: 'Verweerde Hidroturbine'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cVerweerde Windmeul'
+  name: 'Verweerde Windmeul'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cVerweerde Windturbine'
+  name: 'Verweerde Windturbine'
   type:
   - '&7&oKomponent'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fDiamant-gemineraliseerde Byestal'
+  name: 'Diamant-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMasjien'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fDiamantmasjienkern'
+  name: 'Diamantmasjienkern'
   type:
   - '&7&oKomponent'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fTeleporteer jou na ''n'
   - '&faparte dimensionele tuiste en terug'
   - '&f&oOos wes, tuis bes'
-  name: '&6Dimensionele Tuiste'
+  name: 'Dimensionele Tuiste'
   type:
   - '&7&oToestel'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Ruil duursaamheid vir krag.'
-  name: '&bAfslytgenerator'
+  name: 'Afslytgenerator'
   stats:
   - '&8⇨ &e⚡ &7256 J Buffer'
   - '&8⇨ &e⚡ &78 J per duursaamheidspunt'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fDuraluminium-gemineraliseerde Byestal'
+  name: 'Duraluminium-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Verweer mettertyd.'
-  name: '&bDraakeiermeul'
+  name: 'Draakeiermeul'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Buffer'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Verweer mettertyd.'
-  name: '&bDraakeierturbine'
+  name: 'Draakeierturbine'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Buffer'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fVoer jou outomaties met energie'
   - '&f&oStimuleer jou sintuie.'
-  name: '&6Elektriese Stimuleerder'
+  name: 'Elektriese Stimuleerder'
   type:
   - '&7&oToestel'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fSmarag-gemineraliseerde Byestal'
+  name: 'Smarag-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMasjien'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bBetowerde Masjienkern'
+  name: 'Betowerde Masjienkern'
   type:
   - '&7&oKomponent'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fGroei outomaties &dchorusblomme.'
-  name: '&dEinde-groeikamer'
+  name: 'Einde-groeikamer'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fGroei outomaties &dchorusblomme.'
   - '&c3x produksie.'
-  name: '&dEinde-groeikamer MK2'
+  name: 'Einde-groeikamer MK2'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMasjien'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cEnergie-insetkomponent'
+  name: 'Energie-insetkomponent'
   type:
   - '&7&oKomponent'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cEnergie-uitsetkomponent'
+  name: 'Energie-uitsetkomponent'
   type:
   - '&7&oKomponent'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cEnergiebergingskomponent'
+  name: 'Energiebergingskomponent'
   type:
   - '&7&oKomponent'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fVerhit Oonde, Hoogoonde'
   - '&fen Rokers van buite af.'
-  name: '&6Eksterne Verhitter'
+  name: 'Eksterne Verhitter'
   stats:
   - '&8⇨ &e⚡ &72048 J Buffer'
   - '&8⇨ &e⚡ &7128 J per verhitte blok'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fFerrosilikon-gemineraliseerde Byestal'
+  name: 'Ferrosilikon-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7''n Spesiale emmer wat vloeistof ophoop soos jy standaard-emmers'
   - '&7naby vul of leegmaak, en stoor tot 16,000 mB.'
-  name: '&fVloeistoftenk'
+  name: 'Vloeistoftenk'
   stats:
   - '&7Kapasiteit: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Ruil honger vir krag'
-  name: '&bKulinêre Generator'
+  name: 'Kulinêre Generator'
   stats:
   - '&8⇨ &e⚡ &7256 J Buffer'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oKragopwekker'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Spookagtige Essens'
+  name: 'Spookagtige Essens'
   type:
   - '&7&oHulpbron'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fVergulde Yster-gemineraliseerde Byestal'
+  name: 'Vergulde Yster-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fGoud-gemineraliseerde Byestal'
+  name: 'Goud-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fGroei outomaties &eplante&f.'
   - '&f&oDis soos ''n klein kweekhuis!'
-  name: '&6Groeikamer'
+  name: 'Groeikamer'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fGroei outomaties &eplante&f.'
   - '&f&oDis soos ''n klein kweekhuis!'
   - '&c3x produksie.'
-  name: '&6Groeikamer MK2'
+  name: 'Groeikamer MK2'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fGeharde Metaal-gemineraliseerde Byestal'
+  name: 'Geharde Metaal-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fWanneer dit op wapenrusting of werktuie toegepas word'
   - '&fgee dit jou 2 vlakke van Haas'
   - '&f&oOpkikker!'
-  name: '&6Haastige Itemband'
+  name: 'Haastige Itemband'
   type:
   - '&7&oTalisman'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fWanneer dit op wapenrusting of werktuie toegepas word'
   - '&fgee dit jou 2 vlakke van Gesondheidshupstoot'
   - '&f&oOpkikker!'
-  name: '&6Gesonde Itemband'
+  name: 'Gesonde Itemband'
   type:
   - '&7&oTalisman'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7''n Emmer Heuningvloeistof wat in resepte en masjiene gebruik word.'
-  name: '&fHeuningemmer'
+  name: 'Heuningemmer'
   stats:
   - '&7Kapasiteit: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fFilter items op die vloer uit wat in sy inventaris is'
-  name: '&6Inventarisfilter'
+  name: 'Inventarisfilter'
   type:
   - '&7&oToestel'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fYster-gemineraliseerde Byestal'
+  name: 'Yster-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMasjien'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fYstermasjienkern'
+  name: 'Ystermasjienkern'
   type:
   - '&7&oKomponent'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fMaak outomaties Kombuisresepte'
   - '&f&oRuik na koekies'
-  name: '&6Kombuis-outovervaardiger'
+  name: 'Kombuis-outovervaardiger'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fLapis Lazuli-gemineraliseerde Byestal'
+  name: 'Lapis Lazuli-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7''n Gebottelde vloeistof wat as Lawabron in resepte en masjiene gebruik word.'
-  name: '&fLawabottel'
+  name: 'Lawabottel'
   stats:
   - '&7Kapasiteit: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fLood-gemineraliseerde Byestal'
+  name: 'Lood-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fEenvoudige Vloeistofgryper.'
-  name: '&6Draagbare Vloeistoftenk'
+  name: 'Draagbare Vloeistoftenk'
   stats:
   - '&7Kapasiteit: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Regsklik om 'n vloeistof te gryp
   - Shift-klik om 'n vloeistof te plaas
 DYNATECH_LIVINGROCK:
-  name: '&6Lewendeklip'
+  name: 'Lewendeklip'
   type:
   - '&7&oHulpbron'
 DYNATECH_LIVINGWOOD:
-  name: '&6Lewendehout'
+  name: 'Lewendehout'
   type:
   - '&7&oHulpbron'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Masjienskroot'
+  name: 'Masjienskroot'
   type:
   - '&7&oHulpbron'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fMagnesium-gemineraliseerde Byestal'
+  name: 'Magnesium-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fGenereer stadig materiale met behulp van krag en bye.'
-  name: '&6Materiaalkorf'
+  name: 'Materiaalkorf'
   stats:
   - '&a☢&7 Stralingsvlak: &6HOOG'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7''n Gebottelde vloeistof wat as Melkbron in resepte en masjiene gebruik word.'
-  name: '&fMelkbottel'
+  name: 'Melkbottel'
   stats:
   - '&7Kapasiteit: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fNetheriet-gemineraliseerde Byestal'
+  name: 'Netheriet-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fGroei outomaties &cnether&fplante.'
-  name: '&cNethergroeikamer'
+  name: 'Nethergroeikamer'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fGroei outomaties &cnether&fplante.'
   - '&c3x produksie.'
-  name: '&cNethergroeikamer MK2'
+  name: 'Nethergroeikamer MK2'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fNikkel-gemineraliseerde Byestal'
+  name: 'Nikkel-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fGroei outomaties &9water&fplante.'
   - Kan dooie koraal herleef!
-  name: '&bOseaangroeikamer'
+  name: 'Oseaangroeikamer'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fGroei outomaties &9water&fplante.'
   - Kan dooie koraal herleef!
   - '&c3x produksie.'
-  name: '&bOseaangroeikamer MK2'
+  name: 'Oseaangroeikamer MK2'
   stats:
   - '&8⇨ &b⚡ &7Spoed: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fMet Klip of Netherack en krag maak dit hul onderskeie ertse.'
-  name: '&6Orechid'
+  name: 'Orechid'
   stats:
   - '&8⇨ &e⚡ &71024 J per blok omgeskakel.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fVoeg vonke van die natuur by om kragtige blomme te maak'
-  name: '&dBlomblaarapteek'
+  name: 'Blomblaarapteek'
   type:
   - '&7&oMasjien'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fLaat jou toe om kos te stoor'
   - '&fVerbruik dit outomaties wanneer jy honger is'
   - '&fMoet in jou inventaris wees'
-  name: '&6Piekniekmandjie'
+  name: 'Piekniekmandjie'
   stats:
   - '&fGrootte: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7''n Emmer Toordrankvloeistof wat in resepte en masjiene gebruik word.'
-  name: '&fToordrankemmer'
+  name: 'Toordrankemmer'
   stats:
   - '&7Kapasiteit: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fLangafstandtoediener van toordrankeffekte op meer as een persoon.'
-  name: '&6Toordranksprinkelaar'
+  name: 'Toordranksprinkelaar'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fKwarts-gemineraliseerde Byestal'
+  name: 'Kwarts-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Wys ''n deursoekbare boek van elke resep wat deur DynaTech bygevoeg is.'
-  name: '&6Resepteboek'
+  name: 'Resepteboek'
   type:
   - '&7&oToestel'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fRooiklip-gemineraliseerde Byestal'
+  name: 'Rooiklip-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fRooikliplegering-gemineraliseerde Byestal'
+  name: 'Rooikliplegering-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fVersterkte Legering-gemineraliseerde Byestal'
+  name: 'Versterkte Legering-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Word binne-in ''n Materiaalkorf geplaas om sy produksie te versnel.'
-  name: '&6Robotby'
+  name: 'Robotby'
   type:
   - '&7&oHulpbron'
 DYNATECH_SCOOP:
   description:
   - '&fGebruik om bye te vang.'
   - '&f&oSorg dat jy nie gesteek word nie'
-  name: '&6Skepnet'
+  name: 'Skepnet'
   type:
   - '&7&oGereedskap'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fTrek sade uit plantgebaseerde items.'
-  name: '&6Saadplukker'
+  name: 'Saadplukker'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fSilwer-gemineraliseerde Byestal'
+  name: 'Silwer-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fSoldeersel-gemineraliseerde Byestal'
+  name: 'Soldeersel-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fVerbruik dit outomaties wanneer jy honger is'
   - '&fMoet in jou inventaris wees'
   - '&dSielgebonde'
-  name: '&6Sielgebonde Piekniekmandjie'
+  name: 'Sielgebonde Piekniekmandjie'
   stats:
   - '&fGrootte: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eRegsklik &7om oop te maak.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fVlekvrye Staalstaaf'
+  name: 'Vlekvrye Staalstaaf'
   type:
   - '&7&oHulpbron'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fVlekvrye Staalrotor'
+  name: 'Vlekvrye Staalrotor'
   type:
   - '&7&oHulpbron'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Ruil Sterstof vir ''n groot hoeveelheid krag.'
-  name: '&bSterstofreaktor'
+  name: 'Sterstofreaktor'
   stats:
   - '&8⇨ &e⚡ &732768 J Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oKragopwekker'
 DYNATECH_STAR_DUST:
-  name: '&6Sterstof'
+  name: 'Sterstof'
   type:
   - '&7&oHulpbron'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fStaal-gemineraliseerde Byestal'
+  name: 'Staal-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMasjien'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fKlipmasjienkern'
+  name: 'Klipmasjienkern'
   type:
   - '&7&oKomponent'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fSintetiese Diamant-gemineraliseerde Byestal'
+  name: 'Sintetiese Diamant-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fSintetiese Smarag-gemineraliseerde Byestal'
+  name: 'Sintetiese Smarag-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fSintetiese Saffier-gemineraliseerde Byestal'
+  name: 'Sintetiese Saffier-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fDra Items en Energie Draadloos oor'
   - '&fHierdie is selfs 2-rigting!'
-  name: '&6Tesserak'
+  name: 'Tesserak'
   stats:
   - '&8⇨ &e⚡ &765535 J Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oDit glinster en verskuif in jou hande'
-  name: '&6Tesserakterende Voorwerp'
+  name: 'Tesserakterende Voorwerp'
   type:
   - '&7&oHulpbron'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Gebruik om 2 Tesserakte saam te bind.'
-  name: '&6Tesserakbinder'
+  name: 'Tesserakbinder'
   type:
   - '&7&oGereedskap'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fTin-gemineraliseerde Byestal'
+  name: 'Tin-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMasjien'
 DYNATECH_VEX_GEM:
-  name: '&6Vex-edelsteen'
+  name: 'Vex-edelsteen'
   type:
   - '&7&oHulpbron'
 DYNATECH_WATER_MILL:
   description:
   - '&7Verweer mettertyd.'
-  name: '&bWatermeul'
+  name: 'Watermeul'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Buffer'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Verweer mettertyd.'
-  name: '&bHidroturbine'
+  name: 'Hidroturbine'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Buffer'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fBeheer die weer wanneer dit ''n sleutelitem ontvang.'
-  name: '&6Weerbeheerder'
+  name: 'Weerbeheerder'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Verweer mettertyd.'
-  name: '&bWindmeul'
+  name: 'Windmeul'
   stats:
   - '&fMinimum Energie-opwekkingstempo: &b16j/tik'
   - '&fMaksimum Energie-opwekkingstempo: &b64j/tik'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Verweer mettertyd.'
-  name: '&bWindturbine'
+  name: 'Windturbine'
   stats:
   - '&fMinimum Energie-opwekkingstempo: &b64j/tik'
   - '&fMaksimum Energie-opwekkingstempo: &b256j/tik'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fLaai items in jou inventaris draadloos'
-  name: '&6Draadlose Laaier'
+  name: 'Draadlose Laaier'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fStoor krag vir ''n'
   - '&fDraadlose Energiepunt om te gebruik.'
-  name: '&6Draadlose Energiebank'
+  name: 'Draadlose Energiebank'
   stats:
   - '&8⇨ &e⚡ &710240 J Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fDra Energie Draadloos oor'
   - '&fvanaf ''n Draadlose Energiebank'
-  name: '&6Draadlose Energiepunt'
+  name: 'Draadlose Energiepunt'
   stats:
   - '&8⇨ &e⚡ &75120 J Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fDra Items Draadloos oor'
   - '&f na Draadlose Item-uitset'
-  name: '&6Draadlose Item-inset'
+  name: 'Draadlose Item-inset'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per stapel items'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fDra Items Draadloos oor'
   - '&fvanaf Draadlose Item-inset'
-  name: '&6Draadlose Item-uitset'
+  name: 'Draadlose Item-uitset'
   stats:
   - '&8⇨ &e⚡ &71024 J Buffer'
   - '&8⇨ &e⚡ &78 J per stapel items'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Skep 'n Wither-skelet
-  name: '&6Wither-golem-multiblok'
+  name: 'Wither-golem-multiblok'
   type:
   - '&7&oMultiblok'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fHoutmasjienkern'
+  name: 'Houtmasjienkern'
   type:
   - '&7&oKomponent'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fProduseer ''n materiaal'
   - '&fmet behulp van bye'
-  name: '&fSink-gemineraliseerde Byestal'
+  name: 'Sink-gemineraliseerde Byestal'
   stats:
   - '&8⇨ &e⚡ &716384 J Buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Plaas in ''n mob-simulasiekamer om te aktiveer'
-  name: '&bPhantom-datakaart'
+  name: 'Phantom-datakaart'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fGeomyn uit Berg- of Badlands-biome'
-  name: '&6Sterstofmeteoor'
+  name: 'Sterstofmeteoor'
   type:
   - '&7&oHulpbron'
 VEX_DATA_CARD:
   description:
   - '&7Plaas in ''n mob-simulasiekamer om te aktiveer'
-  name: '&bVex-datakaart'
+  name: 'Vex-datakaart'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

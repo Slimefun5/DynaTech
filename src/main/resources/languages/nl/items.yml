@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Geavanceerd machineschroot'
+  name: 'Geavanceerd machineschroot'
   type:
   - '&7&oGrondstof'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Geplaatst in een Materiaalkorf om de productie te versnellen.'
-  name: '&6Geavanceerde robotbij'
+  name: 'Geavanceerde robotbij'
   type:
   - '&7&oGrondstof'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Aluminium Bijenkorf'
+  name: 'Gemineraliseerde Aluminium Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Aluminiummessing Bijenkorf'
+  name: 'Gemineraliseerde Aluminiummessing Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Aluminiumbrons Bijenkorf'
+  name: 'Gemineraliseerde Aluminiumbrons Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fOude machinekern'
+  name: 'Oude machinekern'
   type:
   - '&7&oOnderdeel'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fPermanent creatief vliegen.'
   - '&fHeeft instellingen om de snelheid aan te passen.'
   - '&f&oVlieg net zoals een vogel~'
-  name: '&6Vlucht-edelsteen'
+  name: 'Vlucht-edelsteen'
   type:
   - '&7&oGadget'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Creatief vliegen binnen een gebied van 45 blokken'
-  name: '&6Antizwaartekrachtbel'
+  name: 'Antizwaartekrachtbel'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Rechtsklik op de voorkant van een machine om items er automatisch'
   - '&7in te trekken uit een aangrenzende inventaris. Verbruikt bij gebruik.'
-  name: '&6Auto-invoer-upgrade'
+  name: 'Auto-invoer-upgrade'
   type:
   - '&7&oGadget'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fMaakt automatisch keukenrecepten'
   - '&f&oRuikt naar koekjes'
-  name: '&6Auto-keuken'
+  name: 'Auto-keuken'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Rechtsklik op de voorkant van een machine om zijn uitvoer automatisch'
   - '&7naar een aangrenzende inventaris te duwen. Verbruikt bij gebruik.'
-  name: '&6Auto-uitvoer-upgrade'
+  name: 'Auto-uitvoer-upgrade'
   type:
   - '&7&oGadget'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fBeheert itembanden'
-  name: '&6Voorwerpbandbeheerder'
+  name: 'Voorwerpbandbeheerder'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fDuwt mobs weg binnen een straal.'
-  name: '&6Prikkeldraad'
+  name: 'Prikkeldraad'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Geplaatst in een Materiaalkorf om de productie te versnellen.'
-  name: '&6Bij'
+  name: 'Bij'
   type:
   - '&7&oGrondstof'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Billon Bijenkorf'
+  name: 'Gemineraliseerde Billon Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Messing Bijenkorf'
+  name: 'Gemineraliseerde Messing Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Carbonado Bijenkorf'
+  name: 'Gemineraliseerde Carbonado Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Kolen Bijenkorf'
+  name: 'Gemineraliseerde Kolen Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_COAL_COKE:
-  name: '&fSteenkoolcokes'
+  name: 'Steenkoolcokes'
   type:
   - '&7&oGrondstof'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Bestuurt een 3x3x3 multiblock cokesoven van bakstenen.'
   - '&7Zet items in de invoerton om in'
   - '&7ovengebakken uitvoer na verloop van tijd.'
-  name: '&fCokesoven-controller'
+  name: 'Cokesoven-controller'
   type:
   - '&7&oMultiblok'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Kobalten Bijenkorf'
+  name: 'Gemineraliseerde Kobalten Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Koperen Bijenkorf'
+  name: 'Gemineraliseerde Koperen Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Korinthisch Brons Bijenkorf'
+  name: 'Gemineraliseerde Korinthisch Brons Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Damaststalen Bijenkorf'
+  name: 'Gemineraliseerde Damaststalen Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cVersleten drakeneimolen'
+  name: 'Versleten drakeneimolen'
   type:
   - '&7&oOnderdeel'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cVersleten drakeneiturbine'
+  name: 'Versleten drakeneiturbine'
   type:
   - '&7&oOnderdeel'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cVersleten watermolen'
+  name: 'Versleten watermolen'
   type:
   - '&7&oOnderdeel'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cVersleten hydroturbine'
+  name: 'Versleten hydroturbine'
   type:
   - '&7&oOnderdeel'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cVersleten windmolen'
+  name: 'Versleten windmolen'
   type:
   - '&7&oOnderdeel'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cVersleten windturbine'
+  name: 'Versleten windturbine'
   type:
   - '&7&oOnderdeel'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Diamanten Bijenkorf'
+  name: 'Gemineraliseerde Diamanten Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fDiamanten machinekern'
+  name: 'Diamanten machinekern'
   type:
   - '&7&oOnderdeel'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fTeleporteert je naar een'
   - '&fapart dimensionaal thuis en terug'
   - '&f&oOost west, thuis best'
-  name: '&6Dimensionaal thuis'
+  name: 'Dimensionaal thuis'
   type:
   - '&7&oGadget'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Wisselt duurzaamheid in voor stroom.'
-  name: '&bVersplinteringsgenerator'
+  name: 'Versplinteringsgenerator'
   stats:
   - '&8⇨ &e⚡ &7256 J buffer'
   - '&8⇨ &e⚡ &78 J per duurzaamheidspunt'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Duraluminium Bijenkorf'
+  name: 'Gemineraliseerde Duraluminium Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Gaat na verloop van tijd achteruit.'
-  name: '&bDrakeneimolen'
+  name: 'Drakeneimolen'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J buffer'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Gaat na verloop van tijd achteruit.'
-  name: '&bDrakeneiturbine'
+  name: 'Drakeneiturbine'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J buffer'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fVoedt je automatisch in ruil voor energie'
   - '&f&oPrikkel je zintuigen.'
-  name: '&6Elektrische stimulator'
+  name: 'Elektrische stimulator'
   type:
   - '&7&oGadget'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Smaragden Bijenkorf'
+  name: 'Gemineraliseerde Smaragden Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bBetoverde machinekern'
+  name: 'Betoverde machinekern'
   type:
   - '&7&oOnderdeel'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fKweekt automatisch &dchorusbloemen.'
-  name: '&dEndgroeikamer'
+  name: 'Endgroeikamer'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fKweekt automatisch &dchorusbloemen.'
   - '&c3x productie.'
-  name: '&dEndgroeikamer MK2'
+  name: 'Endgroeikamer MK2'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMachine'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cEnergie-invoercomponent'
+  name: 'Energie-invoercomponent'
   type:
   - '&7&oOnderdeel'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cEnergie-uitvoercomponent'
+  name: 'Energie-uitvoercomponent'
   type:
   - '&7&oOnderdeel'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cEnergieopslagcomponent'
+  name: 'Energieopslagcomponent'
   type:
   - '&7&oOnderdeel'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fVerwarmt ovens, hoogovens'
   - '&fen rokers van buitenaf.'
-  name: '&6Externe verwarmer'
+  name: 'Externe verwarmer'
   stats:
   - '&8⇨ &e⚡ &72048 J buffer'
   - '&8⇨ &e⚡ &7128 J per verwarmd blok'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Ferrosilicium Bijenkorf'
+  name: 'Gemineraliseerde Ferrosilicium Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Een speciale emmer die vloeistof verzamelt terwijl je nabijgelegen'
   - '&7vanilla emmers vult of leegt, met opslag tot 16,000 mB.'
-  name: '&fVloeistoftank'
+  name: 'Vloeistoftank'
   stats:
   - '&7Capaciteit: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Wisselt honger in voor stroom'
-  name: '&bCulinaire generator'
+  name: 'Culinaire generator'
   stats:
   - '&8⇨ &e⚡ &7256 J Buffer'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Spookachtige essentie'
+  name: 'Spookachtige essentie'
   type:
   - '&7&oGrondstof'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Verguld IJzeren Bijenkorf'
+  name: 'Gemineraliseerde Verguld IJzeren Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Gouden Bijenkorf'
+  name: 'Gemineraliseerde Gouden Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fKweekt automatisch &eplanten&f.'
   - '&f&oHet is net een kleine kas!'
-  name: '&6Groeikamer'
+  name: 'Groeikamer'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fKweekt automatisch &eplanten&f.'
   - '&f&oHet is net een kleine kas!'
   - '&c3x productie.'
-  name: '&6Groeikamer MK2'
+  name: 'Groeikamer MK2'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Gehard Metalen Bijenkorf'
+  name: 'Gemineraliseerde Gehard Metalen Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fWanneer toegepast op harnas of gereedschap'
   - '&fgeeft het je 2 niveaus Haast'
   - '&f&oKrachtbonus!'
-  name: '&6Haast-voorwerpband'
+  name: 'Haast-voorwerpband'
   type:
   - '&7&oTalisman'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fWanneer toegepast op harnas of gereedschap'
   - '&fgeeft het je 2 niveaus Levensboost'
   - '&f&oKrachtbonus!'
-  name: '&6Gezondheids-voorwerpband'
+  name: 'Gezondheids-voorwerpband'
   type:
   - '&7&oTalisman'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Een emmer honingvloeistof voor recepten en machines.'
-  name: '&fHoningemmer'
+  name: 'Honingemmer'
   stats:
   - '&7Capaciteit: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fFiltert items op de grond die in zijn inventaris zitten'
-  name: '&6Inventarisfilter'
+  name: 'Inventarisfilter'
   type:
   - '&7&oGadget'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde IJzeren Bijenkorf'
+  name: 'Gemineraliseerde IJzeren Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fIJzeren machinekern'
+  name: 'IJzeren machinekern'
   type:
   - '&7&oOnderdeel'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fMaakt automatisch keukenrecepten'
   - '&f&oRuikt naar koekjes'
-  name: '&6Keuken-autocrafter'
+  name: 'Keuken-autocrafter'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Lapis Lazuli Bijenkorf'
+  name: 'Gemineraliseerde Lapis Lazuli Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Een gebottelde vloeistof die als lavabron dient in recepten en machines.'
-  name: '&fLavafles'
+  name: 'Lavafles'
   stats:
   - '&7Capaciteit: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Loden Bijenkorf'
+  name: 'Gemineraliseerde Loden Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fEenvoudige vloeistofgrijper.'
-  name: '&6Draagbare vloeistoftank'
+  name: 'Draagbare vloeistoftank'
   stats:
   - '&7Capaciteit: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Rechtsklik om een vloeistof te pakken
   - Shift-klik om een vloeistof te plaatsen
 DYNATECH_LIVINGROCK:
-  name: '&6Levend gesteente'
+  name: 'Levend gesteente'
   type:
   - '&7&oGrondstof'
 DYNATECH_LIVINGWOOD:
-  name: '&6Levend hout'
+  name: 'Levend hout'
   type:
   - '&7&oGrondstof'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Machineschroot'
+  name: 'Machineschroot'
   type:
   - '&7&oGrondstof'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Magnesium Bijenkorf'
+  name: 'Gemineraliseerde Magnesium Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fGenereert langzaam materialen met behulp van stroom en bijen.'
-  name: '&6Materiaalkorf'
+  name: 'Materiaalkorf'
   stats:
   - '&a☢&7 Stralingsniveau: &6HOOG'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Een gebottelde vloeistof die als melkbron dient in recepten en machines.'
-  name: '&fMelkfles'
+  name: 'Melkfles'
   stats:
   - '&7Capaciteit: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Netherieten Bijenkorf'
+  name: 'Gemineraliseerde Netherieten Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fKweekt automatisch &cnether&fplanten.'
-  name: '&cNethergroeikamer'
+  name: 'Nethergroeikamer'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fKweekt automatisch &cnether&fplanten.'
   - '&c3x productie.'
-  name: '&cNethergroeikamer MK2'
+  name: 'Nethergroeikamer MK2'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Nikkelen Bijenkorf'
+  name: 'Gemineraliseerde Nikkelen Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fKweekt automatisch &9water&fplanten.'
   - Kan dood koraal weer tot leven wekken!
-  name: '&bOceaangroeikamer'
+  name: 'Oceaangroeikamer'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fKweekt automatisch &9water&fplanten.'
   - Kan dood koraal weer tot leven wekken!
   - '&c3x productie.'
-  name: '&bOceaangroeikamer MK2'
+  name: 'Oceaangroeikamer MK2'
   stats:
   - '&8⇨ &b⚡ &7Snelheid: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fMaakt met steen of netherrack en stroom hun bijbehorende ertsen.'
-  name: '&6Ertsorchidee'
+  name: 'Ertsorchidee'
   stats:
   - '&8⇨ &e⚡ &71024 J per omgezet blok.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fVoeg vonken van de natuur toe om krachtige bloemen te maken'
-  name: '&dBloembladapotheek'
+  name: 'Bloembladapotheek'
   type:
   - '&7&oMachine'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fStelt je in staat voedsel op te slaan'
   - '&fEet ze automatisch op wanneer je honger hebt'
   - '&fMoet in je inventaris zitten'
-  name: '&6Picknickmand'
+  name: 'Picknickmand'
   stats:
   - '&fGrootte: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Een emmer drankvloeistof voor recepten en machines.'
-  name: '&fDrankjesemmer'
+  name: 'Drankjesemmer'
   stats:
   - '&7Capaciteit: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fToepasser van drankeffecten op meerdere personen op afstand.'
-  name: '&6Drankjessproeier'
+  name: 'Drankjessproeier'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Kwartsen Bijenkorf'
+  name: 'Gemineraliseerde Kwartsen Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Toont een doorzoekbaar boek met elk recept dat DynaTech toevoegt.'
-  name: '&6Receptenboek'
+  name: 'Receptenboek'
   type:
   - '&7&oGadget'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Redstone Bijenkorf'
+  name: 'Gemineraliseerde Redstone Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Redstone-legering Bijenkorf'
+  name: 'Gemineraliseerde Redstone-legering Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Versterkte Legering Bijenkorf'
+  name: 'Gemineraliseerde Versterkte Legering Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Geplaatst in een Materiaalkorf om de productie te versnellen.'
-  name: '&6Robotbij'
+  name: 'Robotbij'
   type:
   - '&7&oGrondstof'
 DYNATECH_SCOOP:
   description:
   - '&fGebruikt om bijen te vangen.'
   - '&f&oZorg dat je niet gestoken wordt'
-  name: '&6Schepje'
+  name: 'Schepje'
   type:
   - '&7&oGereedschap'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fHaal zaden uit items op plantbasis.'
-  name: '&6Zaadplukker'
+  name: 'Zaadplukker'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Zilveren Bijenkorf'
+  name: 'Gemineraliseerde Zilveren Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Soldeer Bijenkorf'
+  name: 'Gemineraliseerde Soldeer Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fEet ze automatisch op wanneer je honger hebt'
   - '&fMoet in je inventaris zitten'
   - '&dZielgebonden'
-  name: '&6Zielgebonden picknickmand'
+  name: 'Zielgebonden picknickmand'
   stats:
   - '&fGrootte: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eRechtsklik &7om te openen.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fRoestvrijstalen staaf'
+  name: 'Roestvrijstalen staaf'
   type:
   - '&7&oGrondstof'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRoestvrijstalen rotor'
+  name: 'Roestvrijstalen rotor'
   type:
   - '&7&oGrondstof'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Wisselt Sterrenpoeder in voor een grote hoeveelheid stroom.'
-  name: '&bSterrenstofreactor'
+  name: 'Sterrenstofreactor'
   stats:
   - '&8⇨ &e⚡ &732768 J Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_STAR_DUST:
-  name: '&6Sterrenstof'
+  name: 'Sterrenstof'
   type:
   - '&7&oGrondstof'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Stalen Bijenkorf'
+  name: 'Gemineraliseerde Stalen Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fStenen machinekern'
+  name: 'Stenen machinekern'
   type:
   - '&7&oOnderdeel'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Synthetisch Diamanten Bijenkorf'
+  name: 'Gemineraliseerde Synthetisch Diamanten Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Synthetisch Smaragden Bijenkorf'
+  name: 'Gemineraliseerde Synthetisch Smaragden Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Synthetisch Saffieren Bijenkorf'
+  name: 'Gemineraliseerde Synthetisch Saffieren Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fVerplaatst items en energie draadloos'
   - '&fDeze zijn zelfs 2-zijdig!'
-  name: '&6Tesseract'
+  name: 'Tesseract'
   stats:
   - '&8⇨ &e⚡ &765535 J Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oHet glinstert en verschuift in je handen'
-  name: '&6Tesseractobject'
+  name: 'Tesseractobject'
   type:
   - '&7&oGrondstof'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Gebruikt om 2 Tesseracts aan elkaar te binden.'
-  name: '&6Tesseractbinder'
+  name: 'Tesseractbinder'
   type:
   - '&7&oGereedschap'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Tinnen Bijenkorf'
+  name: 'Gemineraliseerde Tinnen Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMachine'
 DYNATECH_VEX_GEM:
-  name: '&6Vex-edelsteen'
+  name: 'Vex-edelsteen'
   type:
   - '&7&oGrondstof'
 DYNATECH_WATER_MILL:
   description:
   - '&7Gaat na verloop van tijd achteruit.'
-  name: '&bWatermolen'
+  name: 'Watermolen'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J buffer'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Gaat na verloop van tijd achteruit.'
-  name: '&bHydroturbine'
+  name: 'Hydroturbine'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J buffer'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fBestuurt het weer wanneer het een sleutelitem krijgt.'
-  name: '&6Weercontroller'
+  name: 'Weercontroller'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Gaat na verloop van tijd achteruit.'
-  name: '&bWindmolen'
+  name: 'Windmolen'
   stats:
   - '&fMinimaal energieopwekkingstempo: &b16j/tick'
   - '&fMaximaal energieopwekkingstempo: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Gaat na verloop van tijd achteruit.'
-  name: '&bWindturbine'
+  name: 'Windturbine'
   stats:
   - '&fMinimaal energieopwekkingstempo: &b64j/tick'
   - '&fMaximaal energieopwekkingstempo: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fLaad items in je inventaris draadloos op'
-  name: '&6Draadloze oplader'
+  name: 'Draadloze oplader'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fSlaat stroom op voor een'
   - '&fDraadloos Energiepunt om te gebruiken.'
-  name: '&6Draadloze energiebank'
+  name: 'Draadloze energiebank'
   stats:
   - '&8⇨ &e⚡ &710240 J Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fVerplaatst energie draadloos'
   - '&fvanuit een Draadloze Energiebank'
-  name: '&6Draadloos energiepunt'
+  name: 'Draadloos energiepunt'
   stats:
   - '&8⇨ &e⚡ &75120 J Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fVerplaatst items draadloos'
   - '&f naar Draadloze Itemuitvoer'
-  name: '&6Draadloze voorwerpinvoer'
+  name: 'Draadloze voorwerpinvoer'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per stapel items'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fVerplaats items draadloos'
   - '&fvanuit Draadloze Iteminvoer'
-  name: '&6Draadloze voorwerpuitvoer'
+  name: 'Draadloze voorwerpuitvoer'
   stats:
   - '&8⇨ &e⚡ &71024 J buffer'
   - '&8⇨ &e⚡ &78 J per stapel items'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Roept een Witherskelet op
-  name: '&6Wither-golem-multiblok'
+  name: 'Wither-golem-multiblok'
   type:
   - '&7&oMultiblok'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fHouten machinekern'
+  name: 'Houten machinekern'
   type:
   - '&7&oOnderdeel'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fProduceert een materiaal'
   - '&fmet de hulp van bijen'
-  name: '&fGemineraliseerde Zinken Bijenkorf'
+  name: 'Gemineraliseerde Zinken Bijenkorf'
   stats:
   - '&8⇨ &e⚡ &716384 J buffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Plaats in een mobsimulatiekamer om te activeren'
-  name: '&bPhantom-datakaart'
+  name: 'Phantom-datakaart'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fGeomijnd uit berg- of badlandsbiomen'
-  name: '&6Sterrenstofmeteoor'
+  name: 'Sterrenstofmeteoor'
   type:
   - '&7&oGrondstof'
 VEX_DATA_CARD:
   description:
   - '&7Plaats in een mobsimulatiekamer om te activeren'
-  name: '&bVex-datakaart'
+  name: 'Vex-datakaart'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Fejlett Géphulladék'
+  name: 'Fejlett Géphulladék'
   type:
   - '&7&oNyersanyag'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Anyagkaptárba helyezve gyorsítja annak termelését.'
-  name: '&6Fejlett Robotméh'
+  name: 'Fejlett Robotméh'
   type:
   - '&7&oNyersanyag'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fAlumínium Mineralizált Méhészet'
+  name: 'Alumínium Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fAlumínium Sárgaréz Mineralizált Méhészet'
+  name: 'Alumínium Sárgaréz Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fAlumínium Bronz Mineralizált Méhészet'
+  name: 'Alumínium Bronz Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oGép'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fŐsi Gépmag'
+  name: 'Ősi Gépmag'
   type:
   - '&7&oAlkatrész'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fÁllandó kreatív repülés.'
   - '&fVan néhány sebességbeállítása.'
   - '&f&oSzállj, mint egy madár~'
-  name: '&6Repülés Drágakő'
+  name: 'Repülés Drágakő'
   type:
   - '&7&oKütyü'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Kreatív repülés egy 45 blokkos területen belül'
-  name: '&6Antigravitációs Burok'
+  name: 'Antigravitációs Burok'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Jobb klikk egy gép oldalára, hogy automatikusan behúzza a tárgyakat'
   - '&7egy szomszédos leltárból. Használatkor elfogy.'
-  name: '&6Automatikus Bemeneti Fejlesztés'
+  name: 'Automatikus Bemeneti Fejlesztés'
   type:
   - '&7&oKütyü'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fAutomatikusan elkészíti a Konyha receptjeit'
   - '&f&oSütiszaga van'
-  name: '&6Automatikus Konyha'
+  name: 'Automatikus Konyha'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Jobb klikk egy gép oldalára, hogy automatikusan kitolja a kimeneti'
   - '&7tárgyait egy szomszédos leltárba. Használatkor elfogy.'
-  name: '&6Automatikus Kimeneti Fejlesztés'
+  name: 'Automatikus Kimeneti Fejlesztés'
   type:
   - '&7&oKütyü'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fTárgyszalagokat kezel'
-  name: '&6Tárgyszalag Kezelő'
+  name: 'Tárgyszalag Kezelő'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fEgy sugáron belül ellöki a mobokat.'
-  name: '&6Szögesdrót'
+  name: 'Szögesdrót'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Anyagkaptárba helyezve gyorsítja annak termelését.'
-  name: '&6Méh'
+  name: 'Méh'
   type:
   - '&7&oNyersanyag'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fBillon Mineralizált Méhészet'
+  name: 'Billon Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fSárgaréz Mineralizált Méhészet'
+  name: 'Sárgaréz Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fKarbonádó Mineralizált Méhészet'
+  name: 'Karbonádó Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fSzén Mineralizált Méhészet'
+  name: 'Szén Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oGép'
 DYNATECH_COAL_COKE:
-  name: '&fSzénkoksz'
+  name: 'Szénkoksz'
   type:
   - '&7&oNyersanyag'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Egy 3x3x3 téglából álló multiblokk kokszkemencét vezérel.'
   - '&7A bemeneti hordóba helyezett tárgyakat idővel'
   - '&7kemencében főzött kimenetekké alakítja.'
-  name: '&fKokszkemence Vezérlő'
+  name: 'Kokszkemence Vezérlő'
   type:
   - '&7&oMultiblock'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fKobalt Mineralizált Méhészet'
+  name: 'Kobalt Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fRéz Mineralizált Méhészet'
+  name: 'Réz Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fKorinthoszi Bronz Mineralizált Méhészet'
+  name: 'Korinthoszi Bronz Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fDamaszkuszi Acél Mineralizált Méhészet'
+  name: 'Damaszkuszi Acél Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oGép'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cLeromlott Sárkánytojás Malom'
+  name: 'Leromlott Sárkánytojás Malom'
   type:
   - '&7&oAlkatrész'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cLeromlott Sárkánytojás Turbina'
+  name: 'Leromlott Sárkánytojás Turbina'
   type:
   - '&7&oAlkatrész'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cLeromlott Vízimalom'
+  name: 'Leromlott Vízimalom'
   type:
   - '&7&oAlkatrész'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cLeromlott Vízturbina'
+  name: 'Leromlott Vízturbina'
   type:
   - '&7&oAlkatrész'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cLeromlott Szélmalom'
+  name: 'Leromlott Szélmalom'
   type:
   - '&7&oAlkatrész'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cLeromlott Szélturbina'
+  name: 'Leromlott Szélturbina'
   type:
   - '&7&oAlkatrész'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fGyémánt Mineralizált Méhészet'
+  name: 'Gyémánt Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oGép'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fGyémánt Gépmag'
+  name: 'Gyémánt Gépmag'
   type:
   - '&7&oAlkatrész'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fElteleportál egy'
   - '&fkülön dimenziós otthonba és vissza'
   - '&f&oÉdes Otthon'
-  name: '&6Dimenziós Otthon'
+  name: 'Dimenziós Otthon'
   type:
   - '&7&oKütyü'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Tartósságot cserél áramra.'
-  name: '&bKopási Generátor'
+  name: 'Kopási Generátor'
   stats:
   - '&8⇨ &e⚡ &7256 J Puffer'
   - '&8⇨ &e⚡ &78 J tartósságpontonként'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fDuralumínium Mineralizált Méhészet'
+  name: 'Duralumínium Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Idővel leromlik.'
-  name: '&bSárkánytojás Malom'
+  name: 'Sárkánytojás Malom'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Puffer'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Idővel leromlik.'
-  name: '&bSárkánytojás Turbina'
+  name: 'Sárkánytojás Turbina'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Puffer'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fAutomatikusan táplál energiáért'
   - '&f&oÉlénkítsd az érzékeidet.'
-  name: '&6Elektromos Stimulátor'
+  name: 'Elektromos Stimulátor'
   type:
   - '&7&oKütyü'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fSmaragd Mineralizált Méhészet'
+  name: 'Smaragd Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oGép'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bElvarázsolt Gépmag'
+  name: 'Elvarázsolt Gépmag'
   type:
   - '&7&oAlkatrész'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fAutomatikusan növeszt &dkórusvirágokat.'
-  name: '&dEnd Növekedési Kamra'
+  name: 'End Növekedési Kamra'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fAutomatikusan növeszt &dkórusvirágokat.'
   - '&c3x termelés.'
-  name: '&dEnd Növekedési Kamra MK2'
+  name: 'End Növekedési Kamra MK2'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oGép'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cEnergiabemeneti Alkatrész'
+  name: 'Energiabemeneti Alkatrész'
   type:
   - '&7&oAlkatrész'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cEnergiakimeneti Alkatrész'
+  name: 'Energiakimeneti Alkatrész'
   type:
   - '&7&oAlkatrész'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cEnergiatároló Alkatrész'
+  name: 'Energiatároló Alkatrész'
   type:
   - '&7&oAlkatrész'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fKülsőleg fűti a Kemencéket, Olvasztókemencéket'
   - '&fés Füstölőket.'
-  name: '&6Külső Fűtő'
+  name: 'Külső Fűtő'
   stats:
   - '&8⇨ &e⚡ &72048 J Puffer'
   - '&8⇨ &e⚡ &7128 J fűtött blokkonként'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fFerroszilícium Mineralizált Méhészet'
+  name: 'Ferroszilícium Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Különleges vödör, amely folyadékot gyűjt, ahogy megtöltöd vagy kiürítesz'
   - '&7közeli vanilla vödröket, és akár 16,000 mB-t tárol.'
-  name: '&fFolyadéktartály'
+  name: 'Folyadéktartály'
   stats:
   - '&7Kapacitás: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Éhséget cserél áramra'
-  name: '&bKulináris Generátor'
+  name: 'Kulináris Generátor'
   stats:
   - '&8⇨ &e⚡ &7256 J Puffer'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGenerátor'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Kísérteties Eszencia'
+  name: 'Kísérteties Eszencia'
   type:
   - '&7&oNyersanyag'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fAranyozott Vas Mineralizált Méhészet'
+  name: 'Aranyozott Vas Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fArany Mineralizált Méhészet'
+  name: 'Arany Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fAutomatikusan növeszt &enövényeket&f.'
   - '&f&oOlyan, mint egy kicsi üvegház!'
-  name: '&6Növekedési Kamra'
+  name: 'Növekedési Kamra'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fAutomatikusan növeszt &enövényeket&f.'
   - '&f&oOlyan, mint egy kicsi üvegház!'
   - '&c3x termelés.'
-  name: '&6Növekedési Kamra MK2'
+  name: 'Növekedési Kamra MK2'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fKeményített Fém Mineralizált Méhészet'
+  name: 'Keményített Fém Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fPáncélra vagy szerszámra alkalmazva'
   - '&f2 fokozat Sietséget ad'
   - '&f&oErősítés!'
-  name: '&6Sietős Tárgyszalag'
+  name: 'Sietős Tárgyszalag'
   type:
   - '&7&oTalizmán'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fPáncélra vagy szerszámra alkalmazva'
   - '&f2 fokozat Életerő-növelést ad'
   - '&f&oErősítés!'
-  name: '&6Egészséges Tárgyszalag'
+  name: 'Egészséges Tárgyszalag'
   type:
   - '&7&oTalizmán'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Egy vödör Méz folyadék receptekhez és gépekhez.'
-  name: '&fMézes Vödör'
+  name: 'Mézes Vödör'
   stats:
   - '&7Kapacitás: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fKiszűri a földön lévő tárgyakat, amelyek a leltárában vannak'
-  name: '&6Leltárszűrő'
+  name: 'Leltárszűrő'
   type:
   - '&7&oKütyü'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fVas Mineralizált Méhészet'
+  name: 'Vas Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oGép'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fVas Gépmag'
+  name: 'Vas Gépmag'
   type:
   - '&7&oAlkatrész'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fAutomatikusan elkészíti a Konyha receptjeit'
   - '&f&oSütiszaga van'
-  name: '&6Konyhai Automata Barkácsoló'
+  name: 'Konyhai Automata Barkácsoló'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fLazurit Mineralizált Méhészet'
+  name: 'Lazurit Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Palackozott folyadék, Láva forrásként receptekben és gépekben.'
-  name: '&fLávapalack'
+  name: 'Lávapalack'
   stats:
   - '&7Kapacitás: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fÓlom Mineralizált Méhészet'
+  name: 'Ólom Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fEgyszerű folyadékmegragadó.'
-  name: '&6Hordozható Folyadéktartály'
+  name: 'Hordozható Folyadéktartály'
   stats:
   - '&7Kapacitás: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Jobb klikk a folyadék megragadásához
   - Shift klikk a folyadék lehelyezéséhez
 DYNATECH_LIVINGROCK:
-  name: '&6Élőkő'
+  name: 'Élőkő'
   type:
   - '&7&oNyersanyag'
 DYNATECH_LIVINGWOOD:
-  name: '&6Élőfa'
+  name: 'Élőfa'
   type:
   - '&7&oNyersanyag'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Géphulladék'
+  name: 'Géphulladék'
   type:
   - '&7&oNyersanyag'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fMagnézium Mineralizált Méhészet'
+  name: 'Magnézium Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fÁram és méhek használatával lassan anyagokat generál.'
-  name: '&6Anyagkaptár'
+  name: 'Anyagkaptár'
   stats:
   - '&a☢&7 Sugárzási szint: &6MAGAS'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Palackozott folyadék, Tej forrásként receptekben és gépekben.'
-  name: '&fTejpalack'
+  name: 'Tejpalack'
   stats:
   - '&7Kapacitás: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fNetherit Mineralizált Méhészet'
+  name: 'Netherit Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fAutomatikusan növeszt &cnether &fnövényeket.'
-  name: '&cNether Növekedési Kamra'
+  name: 'Nether Növekedési Kamra'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fAutomatikusan növeszt &cnether &fnövényeket.'
   - '&c3x termelés.'
-  name: '&cNether Növekedési Kamra MK2'
+  name: 'Nether Növekedési Kamra MK2'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fNikkel Mineralizált Méhészet'
+  name: 'Nikkel Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fAutomatikusan növeszt &9vízi &fnövényeket.'
   - Életre kelti az elhalt korallt!
-  name: '&bÓceáni Növekedési Kamra'
+  name: 'Óceáni Növekedési Kamra'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fAutomatikusan növeszt &9vízi &fnövényeket.'
   - Életre kelti az elhalt korallt!
   - '&c3x termelés.'
-  name: '&bÓceáni Növekedési Kamra MK2'
+  name: 'Óceáni Növekedési Kamra MK2'
   stats:
   - '&8⇨ &b⚡ &7Sebesség: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fKő vagy Netherrack és áram használatával elkészíti a hozzájuk tartozó érceket.'
-  name: '&6Ércorchidea'
+  name: 'Ércorchidea'
   stats:
   - '&8⇨ &e⚡ &71024 J átalakított blokkonként.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fAdj hozzá természetszikrákat, hogy erős virágokat készíts'
-  name: '&dSzirom Patika'
+  name: 'Szirom Patika'
   type:
   - '&7&oGép'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fLehetővé teszi az étel tárolását'
   - '&fAutomatikusan elfogyasztja őket, ha éhes vagy'
   - '&fA leltáradban kell lennie'
-  name: '&6Piknikkosár'
+  name: 'Piknikkosár'
   stats:
   - '&fMéret: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Egy vödör Főzet folyadék receptekhez és gépekhez.'
-  name: '&fFőzetes Vödör'
+  name: 'Főzetes Vödör'
   stats:
   - '&7Kapacitás: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fTávolsági, több személyre főzethatást alkalmazó eszköz.'
-  name: '&6Főzet Permetező'
+  name: 'Főzet Permetező'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fKvarc Mineralizált Méhészet'
+  name: 'Kvarc Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Kereshető könyvet jelenít meg a DynaTech minden receptjéről.'
-  name: '&6Receptkönyv'
+  name: 'Receptkönyv'
   type:
   - '&7&oKütyü'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fRedstone Mineralizált Méhészet'
+  name: 'Redstone Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fRedstone Ötvözet Mineralizált Méhészet'
+  name: 'Redstone Ötvözet Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fMegerősített Ötvözet Mineralizált Méhészet'
+  name: 'Megerősített Ötvözet Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Anyagkaptárba helyezve gyorsítja annak termelését.'
-  name: '&6Robotméh'
+  name: 'Robotméh'
   type:
   - '&7&oNyersanyag'
 DYNATECH_SCOOP:
   description:
   - '&fMéhek befogásához használatos.'
   - '&f&oVigyázz, hogy meg ne csípjenek'
-  name: '&6Merítő'
+  name: 'Merítő'
   type:
   - '&7&oEszköz'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fVetőmagot nyer ki növényi alapú tárgyakból.'
-  name: '&6Vetőmag Kinyerő'
+  name: 'Vetőmag Kinyerő'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fEzüst Mineralizált Méhészet'
+  name: 'Ezüst Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fForraszanyag Mineralizált Méhészet'
+  name: 'Forraszanyag Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fAutomatikusan elfogyasztja őket, ha éhes vagy'
   - '&fA leltáradban kell lennie'
   - '&dLélekhez kötött'
-  name: '&6Lélekhez kötött Piknikkosár'
+  name: 'Lélekhez kötött Piknikkosár'
   stats:
   - '&fMéret: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eJobb Klikk &7a megnyitáshoz.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fRozsdamentes Acél Rúd'
+  name: 'Rozsdamentes Acél Rúd'
   type:
   - '&7&oNyersanyag'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRozsdamentes Acél Rotor'
+  name: 'Rozsdamentes Acél Rotor'
   type:
   - '&7&oNyersanyag'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Csillagport cserél nagy mennyiségű áramra.'
-  name: '&bCsillagpor Reaktor'
+  name: 'Csillagpor Reaktor'
   stats:
   - '&8⇨ &e⚡ &732768 J Puffer'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGenerátor'
 DYNATECH_STAR_DUST:
-  name: '&6Csillagpor'
+  name: 'Csillagpor'
   type:
   - '&7&oNyersanyag'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fAcél Mineralizált Méhészet'
+  name: 'Acél Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oGép'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fKő Gépmag'
+  name: 'Kő Gépmag'
   type:
   - '&7&oAlkatrész'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fSzintetikus Gyémánt Mineralizált Méhészet'
+  name: 'Szintetikus Gyémánt Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fSzintetikus Smaragd Mineralizált Méhészet'
+  name: 'Szintetikus Smaragd Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fSzintetikus Zafír Mineralizált Méhészet'
+  name: 'Szintetikus Zafír Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fVezeték nélkül továbbít Tárgyakat és Energiát'
   - '&fEzek még 2-irányúak is!'
-  name: '&6Teszerakt'
+  name: 'Teszerakt'
   stats:
   - '&8⇨ &e⚡ &765535 J Puffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oCsillámlik és változik a kezedben'
-  name: '&6Teszeraktáló Tárgy'
+  name: 'Teszeraktáló Tárgy'
   type:
   - '&7&oNyersanyag'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f 2 Teszerakt összekötésére használatos.'
-  name: '&6Teszerakt Kötő'
+  name: 'Teszerakt Kötő'
   type:
   - '&7&oEszköz'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fÓn Mineralizált Méhészet'
+  name: 'Ón Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oGép'
 DYNATECH_VEX_GEM:
-  name: '&6Vex Drágakő'
+  name: 'Vex Drágakő'
   type:
   - '&7&oNyersanyag'
 DYNATECH_WATER_MILL:
   description:
   - '&7Idővel leromlik.'
-  name: '&bVízimalom'
+  name: 'Vízimalom'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Puffer'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Idővel leromlik.'
-  name: '&bVízturbina'
+  name: 'Vízturbina'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Puffer'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fIrányítja az időjárást, ha kulcstárgyat kap.'
-  name: '&6Időjárás Vezérlő'
+  name: 'Időjárás Vezérlő'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Idővel leromlik.'
-  name: '&bSzélmalom'
+  name: 'Szélmalom'
   stats:
   - '&fMinimális Energiagenerálási Arány: &b16j/tick'
   - '&fMaximális Energiagenerálási Arány: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Idővel leromlik.'
-  name: '&bSzélturbina'
+  name: 'Szélturbina'
   stats:
   - '&fMinimális Energiagenerálási Arány: &b64j/tick'
   - '&fMaximális Energiagenerálási Arány: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fVezeték nélkül tölti a leltáradban lévő tárgyakat'
-  name: '&6Vezeték nélküli Töltő'
+  name: 'Vezeték nélküli Töltő'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fÁramot tárol egy'
   - '&fVezeték nélküli Energiapont számára.'
-  name: '&6Vezeték nélküli Energiabank'
+  name: 'Vezeték nélküli Energiabank'
   stats:
   - '&8⇨ &e⚡ &710240 J Puffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fVezeték nélkül továbbítja az Energiát'
   - '&fegy Vezeték nélküli Energiabankból'
-  name: '&6Vezeték nélküli Energiapont'
+  name: 'Vezeték nélküli Energiapont'
   stats:
   - '&8⇨ &e⚡ &75120 J Puffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fVezeték nélkül továbbítja a Tárgyakat'
   - '&f a Vezeték nélküli Tárgykimenetre'
-  name: '&6Vezeték nélküli Tárgybemenet'
+  name: 'Vezeték nélküli Tárgybemenet'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J tárgyhalmonként'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fTárgyak továbbítása vezeték nélkül'
   - '&fa Vezeték nélküli Tárgybemenetről'
-  name: '&6Vezeték nélküli Tárgykimenet'
+  name: 'Vezeték nélküli Tárgykimenet'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J tárgyhalmonként'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Wither Csontvázat idéz meg
-  name: '&6Wither Gólem Multiblokk'
+  name: 'Wither Gólem Multiblokk'
   type:
   - '&7&oMultiblock'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fFa Gépmag'
+  name: 'Fa Gépmag'
   type:
   - '&7&oAlkatrész'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fAnyagot termel'
   - '&fméhek segítségével'
-  name: '&fCink Mineralizált Méhészet'
+  name: 'Cink Mineralizált Méhészet'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Helyezd mob szimulációs kamrába az aktiváláshoz'
-  name: '&bPhantom Adatkártya'
+  name: 'Phantom Adatkártya'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fHegyi vagy Badlands biomokból geobányászva'
-  name: '&6Csillagpor Meteor'
+  name: 'Csillagpor Meteor'
   type:
   - '&7&oNyersanyag'
 VEX_DATA_CARD:
   description:
   - '&7Helyezd mob szimulációs kamrába az aktiváláshoz'
-  name: '&bVex Adatkártya'
+  name: 'Vex Adatkártya'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

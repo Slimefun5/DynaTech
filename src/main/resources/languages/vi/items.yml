@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Phế liệu Máy Nâng cao'
+  name: 'Phế liệu Máy Nâng cao'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Đặt bên trong Tổ Nguyên liệu để tăng tốc sản xuất.'
-  name: '&6Ong Rô-bốt Nâng cao'
+  name: 'Ong Rô-bốt Nâng cao'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Nhôm'
+  name: 'Trại ong Khoáng hóa Nhôm'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Đồng thau Nhôm'
+  name: 'Trại ong Khoáng hóa Đồng thau Nhôm'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Đồng thiếc Nhôm'
+  name: 'Trại ong Khoáng hóa Đồng thiếc Nhôm'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáy Móc'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fLõi Máy Cổ đại'
+  name: 'Lõi Máy Cổ đại'
   type:
   - '&7&oThành Phần'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fBay kiểu Sáng tạo vĩnh viễn.'
   - '&fCó một số tùy chỉnh tốc độ.'
   - '&f&oBay như một con chim~'
-  name: '&6Đá quý Bay'
+  name: 'Đá quý Bay'
   type:
   - '&7&oThiết Bị'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Bay kiểu Sáng tạo trong khu vực 45 khối'
-  name: '&6Bong bóng Phản trọng lực'
+  name: 'Bong bóng Phản trọng lực'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Chuột phải vào mặt máy để tự động hút vật phẩm vào'
   - '&7đó từ túi đồ liền kề. Tiêu hao khi dùng.'
-  name: '&6Nâng cấp Tự động Nạp'
+  name: 'Nâng cấp Tự động Nạp'
   type:
   - '&7&oThiết Bị'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fTự động làm các công thức Nhà bếp'
   - '&f&oThơm mùi bánh quy'
-  name: '&6Nhà bếp Tự động'
+  name: 'Nhà bếp Tự động'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Chuột phải vào mặt máy để tự động đẩy vật phẩm đầu ra'
   - '&7của nó vào túi đồ liền kề. Tiêu hao khi dùng.'
-  name: '&6Nâng cấp Tự động Xuất'
+  name: 'Nâng cấp Tự động Xuất'
   type:
   - '&7&oThiết Bị'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fQuản lý các Vòng Vật phẩm'
-  name: '&6Bộ quản lý Vòng Vật phẩm'
+  name: 'Bộ quản lý Vòng Vật phẩm'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fĐẩy sinh vật ra xa trong một bán kính.'
-  name: '&6Dây thép gai'
+  name: 'Dây thép gai'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Đặt bên trong Tổ Nguyên liệu để tăng tốc sản xuất.'
-  name: '&6Ong'
+  name: 'Ong'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Billon'
+  name: 'Trại ong Khoáng hóa Billon'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Đồng thau'
+  name: 'Trại ong Khoáng hóa Đồng thau'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Carbonado'
+  name: 'Trại ong Khoáng hóa Carbonado'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Than đá'
+  name: 'Trại ong Khoáng hóa Than đá'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáy Móc'
 DYNATECH_COAL_COKE:
-  name: '&fThan cốc'
+  name: 'Than cốc'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Điều khiển lò than cốc đa khối bằng gạch 3x3x3.'
   - '&7Chuyển đổi vật phẩm đặt trong thùng nạp thành'
   - '&7sản phẩm nướng lò theo thời gian.'
-  name: '&fBộ điều khiển Lò Than cốc'
+  name: 'Bộ điều khiển Lò Than cốc'
   type:
   - '&7&oĐa khối'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Coban'
+  name: 'Trại ong Khoáng hóa Coban'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Đồng'
+  name: 'Trại ong Khoáng hóa Đồng'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Đồng thiếc Corinth'
+  name: 'Trại ong Khoáng hóa Đồng thiếc Corinth'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Thép Damascus'
+  name: 'Trại ong Khoáng hóa Thép Damascus'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáy Móc'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cCối xay Trứng Rồng đã xuống cấp'
+  name: 'Cối xay Trứng Rồng đã xuống cấp'
   type:
   - '&7&oThành Phần'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cTuabin Trứng Rồng đã xuống cấp'
+  name: 'Tuabin Trứng Rồng đã xuống cấp'
   type:
   - '&7&oThành Phần'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cCối xay Nước đã xuống cấp'
+  name: 'Cối xay Nước đã xuống cấp'
   type:
   - '&7&oThành Phần'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cTuabin Nước đã xuống cấp'
+  name: 'Tuabin Nước đã xuống cấp'
   type:
   - '&7&oThành Phần'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cCối xay Gió đã xuống cấp'
+  name: 'Cối xay Gió đã xuống cấp'
   type:
   - '&7&oThành Phần'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cTuabin Gió đã xuống cấp'
+  name: 'Tuabin Gió đã xuống cấp'
   type:
   - '&7&oThành Phần'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Kim cương'
+  name: 'Trại ong Khoáng hóa Kim cương'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáy Móc'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fLõi Máy Kim cương'
+  name: 'Lõi Máy Kim cương'
   type:
   - '&7&oThành Phần'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fDịch chuyển bạn tới'
   - '&fmột nhà riêng ở chiều khác rồi trở lại'
   - '&f&oNhà là nơi ấm áp nhất'
-  name: '&6Nhà Chiều không gian'
+  name: 'Nhà Chiều không gian'
   type:
   - '&7&oThiết Bị'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Đổi độ bền thành điện năng.'
-  name: '&bMáy phát điện Mài mòn'
+  name: 'Máy phát điện Mài mòn'
   stats:
   - '&8⇨ &e⚡ &7256 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi điểm độ bền'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Duralumin'
+  name: 'Trại ong Khoáng hóa Duralumin'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Xuống cấp theo thời gian.'
-  name: '&bCối xay Trứng Rồng'
+  name: 'Cối xay Trứng Rồng'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Bộ đệm'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Xuống cấp theo thời gian.'
-  name: '&bTuabin Trứng Rồng'
+  name: 'Tuabin Trứng Rồng'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Bộ đệm'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fTự động cho bạn ăn bằng năng lượng'
   - '&f&oKích thích các giác quan của bạn.'
-  name: '&6Bộ kích thích Điện'
+  name: 'Bộ kích thích Điện'
   type:
   - '&7&oThiết Bị'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Ngọc lục bảo'
+  name: 'Trại ong Khoáng hóa Ngọc lục bảo'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáy Móc'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bLõi Máy Phù phép'
+  name: 'Lõi Máy Phù phép'
   type:
   - '&7&oThành Phần'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fTự động trồng &dhoa chorus.'
-  name: '&dBuồng Tăng trưởng End'
+  name: 'Buồng Tăng trưởng End'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fTự động trồng &dhoa chorus.'
   - '&c3x sản lượng.'
-  name: '&dBuồng Tăng trưởng End MK2'
+  name: 'Buồng Tăng trưởng End MK2'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMáy Móc'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cThành phần Nạp Năng lượng'
+  name: 'Thành phần Nạp Năng lượng'
   type:
   - '&7&oThành Phần'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cThành phần Đầu ra Năng lượng'
+  name: 'Thành phần Đầu ra Năng lượng'
   type:
   - '&7&oThành Phần'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cThành phần Lưu trữ Năng lượng'
+  name: 'Thành phần Lưu trữ Năng lượng'
   type:
   - '&7&oThành Phần'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fSưởi từ bên ngoài cho Lò nung, Lò luyện kim,'
   - '&fvà Lò xông khói.'
-  name: '&6Bộ sưởi Ngoài'
+  name: 'Bộ sưởi Ngoài'
   stats:
   - '&8⇨ &e⚡ &72048 J Bộ đệm'
   - '&8⇨ &e⚡ &7128 J mỗi khối được sưởi'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Ferosilic'
+  name: 'Trại ong Khoáng hóa Ferosilic'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Xô đặc biệt tích tụ chất lỏng khi bạn đổ đầy hoặc làm rỗng'
   - '&7xô nguyên bản gần đó, lưu đến 16,000 mB.'
-  name: '&fBình Chất lỏng'
+  name: 'Bình Chất lỏng'
   stats:
   - '&7Dung lượng: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Đổi độ no thành điện năng'
-  name: '&bMáy phát điện Ẩm thực'
+  name: 'Máy phát điện Ẩm thực'
   stats:
   - '&8⇨ &e⚡ &7256 J Bộ Đệm'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oMáy Phát Điện'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Tinh chất Bóng ma'
+  name: 'Tinh chất Bóng ma'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Sắt mạ vàng'
+  name: 'Trại ong Khoáng hóa Sắt mạ vàng'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Vàng'
+  name: 'Trại ong Khoáng hóa Vàng'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fTự động trồng &ecây&f.'
   - '&f&oGiống như một nhà kính nhỏ!'
-  name: '&6Buồng Tăng trưởng'
+  name: 'Buồng Tăng trưởng'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fTự động trồng &ecây&f.'
   - '&f&oGiống như một nhà kính nhỏ!'
   - '&c3x sản lượng.'
-  name: '&6Buồng Tăng trưởng MK2'
+  name: 'Buồng Tăng trưởng MK2'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Kim loại Cứng hóa'
+  name: 'Trại ong Khoáng hóa Kim loại Cứng hóa'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fKhi áp dụng lên giáp hoặc công cụ'
   - '&fcho bạn 2 cấp Hối hả'
   - '&f&oTăng lực!'
-  name: '&6Vòng Vật phẩm Hối hả'
+  name: 'Vòng Vật phẩm Hối hả'
   type:
   - '&7&oBùa hộ mệnh'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fKhi áp dụng lên giáp hoặc công cụ'
   - '&fcho bạn 2 cấp Tăng Sinh lực'
   - '&f&oTăng lực!'
-  name: '&6Vòng Vật phẩm Sức khỏe'
+  name: 'Vòng Vật phẩm Sức khỏe'
   type:
   - '&7&oBùa hộ mệnh'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Một xô chất lỏng Mật ong dùng trong công thức và máy.'
-  name: '&fXô Mật ong'
+  name: 'Xô Mật ong'
   stats:
   - '&7Dung lượng: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fLọc các vật phẩm trên mặt đất có trong túi đồ của nó'
-  name: '&6Bộ lọc Túi đồ'
+  name: 'Bộ lọc Túi đồ'
   type:
   - '&7&oThiết Bị'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Sắt'
+  name: 'Trại ong Khoáng hóa Sắt'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáy Móc'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fLõi Máy Sắt'
+  name: 'Lõi Máy Sắt'
   type:
   - '&7&oThành Phần'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fTự động làm các công thức Nhà bếp'
   - '&f&oThơm mùi bánh quy'
-  name: '&6Máy chế tạo Nhà bếp Tự động'
+  name: 'Máy chế tạo Nhà bếp Tự động'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Lưu ly'
+  name: 'Trại ong Khoáng hóa Lưu ly'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Chất lỏng đóng bình dùng làm nguồn Dung nham trong công thức và máy.'
-  name: '&fBình Dung nham'
+  name: 'Bình Dung nham'
   stats:
   - '&7Dung lượng: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Chì'
+  name: 'Trại ong Khoáng hóa Chì'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fMáy hút chất lỏng Đơn giản.'
-  name: '&6Bình Chất lỏng Di động'
+  name: 'Bình Chất lỏng Di động'
   stats:
   - '&7Dung lượng: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Chuột phải để lấy chất lỏng
   - Shift chuột để đặt chất lỏng
 DYNATECH_LIVINGROCK:
-  name: '&6Đá sống'
+  name: 'Đá sống'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_LIVINGWOOD:
-  name: '&6Gỗ sống'
+  name: 'Gỗ sống'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Phế liệu Máy'
+  name: 'Phế liệu Máy'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Magie'
+  name: 'Trại ong Khoáng hóa Magie'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fDùng điện năng và ong, chậm rãi tạo ra nguyên liệu.'
-  name: '&6Tổ Nguyên liệu'
+  name: 'Tổ Nguyên liệu'
   stats:
   - '&a☢&7 Mức độ phóng xạ: &6CAO'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Chất lỏng đóng bình dùng làm nguồn Sữa trong công thức và máy.'
-  name: '&fBình Sữa'
+  name: 'Bình Sữa'
   stats:
   - '&7Dung lượng: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Netherite'
+  name: 'Trại ong Khoáng hóa Netherite'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fTự động trồng cây &cNether&f.'
-  name: '&cBuồng Tăng trưởng Nether'
+  name: 'Buồng Tăng trưởng Nether'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fTự động trồng cây &cNether&f.'
   - '&c3x sản lượng.'
-  name: '&cBuồng Tăng trưởng Nether MK2'
+  name: 'Buồng Tăng trưởng Nether MK2'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Niken'
+  name: 'Trại ong Khoáng hóa Niken'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fTự động trồng cây dưới &9nước&f.'
   - Có thể hồi sinh san hô chết!
-  name: '&bBuồng Tăng trưởng Đại dương'
+  name: 'Buồng Tăng trưởng Đại dương'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fTự động trồng cây dưới &9nước&f.'
   - Có thể hồi sinh san hô chết!
   - '&c3x sản lượng.'
-  name: '&bBuồng Tăng trưởng Đại dương MK2'
+  name: 'Buồng Tăng trưởng Đại dương MK2'
   stats:
   - '&8⇨ &b⚡ &7Tốc Độ: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fDùng Đá hoặc Netherrack và điện năng, nó tạo ra quặng tương ứng.'
-  name: '&6Lan Quặng'
+  name: 'Lan Quặng'
   stats:
   - '&8⇨ &e⚡ &71024 J mỗi khối được chuyển đổi.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fThêm tia lửa thiên nhiên để tạo ra những đóa hoa mạnh mẽ'
-  name: '&dBình thuốc Cánh hoa'
+  name: 'Bình thuốc Cánh hoa'
   type:
   - '&7&oMáy Móc'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fCho phép bạn lưu trữ thức ăn'
   - '&fTự động ăn chúng khi bạn đói'
   - '&fCần phải ở trong túi đồ của bạn'
-  name: '&6Giỏ Dã ngoại'
+  name: 'Giỏ Dã ngoại'
   stats:
   - '&fKích thước: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Một xô chất lỏng Thuốc dùng trong công thức và máy.'
-  name: '&fXô Thuốc'
+  name: 'Xô Thuốc'
   stats:
   - '&7Dung lượng: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fBộ áp dụng hiệu ứng thuốc cho nhiều người từ xa.'
-  name: '&6Vòi phun Thuốc'
+  name: 'Vòi phun Thuốc'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Thạch anh'
+  name: 'Trại ong Khoáng hóa Thạch anh'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Hiển thị sách tra cứu mọi công thức do DynaTech thêm vào.'
-  name: '&6Sách Công thức'
+  name: 'Sách Công thức'
   type:
   - '&7&oThiết Bị'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Đá đỏ'
+  name: 'Trại ong Khoáng hóa Đá đỏ'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Hợp kim Đá đỏ'
+  name: 'Trại ong Khoáng hóa Hợp kim Đá đỏ'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Hợp kim Gia cố'
+  name: 'Trại ong Khoáng hóa Hợp kim Gia cố'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Đặt bên trong Tổ Nguyên liệu để tăng tốc sản xuất.'
-  name: '&6Ong Rô-bốt'
+  name: 'Ong Rô-bốt'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_SCOOP:
   description:
   - '&fDùng để bắt ong.'
   - '&f&oCẩn thận đừng để bị đốt'
-  name: '&6Vợt'
+  name: 'Vợt'
   type:
   - '&7&oDụng Cụ'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fRút hạt giống ra khỏi các vật phẩm từ cây.'
-  name: '&6Máy tách Hạt giống'
+  name: 'Máy tách Hạt giống'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Bạc'
+  name: 'Trại ong Khoáng hóa Bạc'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Thiếc hàn'
+  name: 'Trại ong Khoáng hóa Thiếc hàn'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fTự động ăn chúng khi bạn đói'
   - '&fCần phải ở trong túi đồ của bạn'
   - '&dGắn linh hồn'
-  name: '&6Giỏ Dã ngoại Gắn linh hồn'
+  name: 'Giỏ Dã ngoại Gắn linh hồn'
   stats:
   - '&fKích thước: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eChuột phải &7để mở.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fThỏi Thép không gỉ'
+  name: 'Thỏi Thép không gỉ'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fCánh quạt Thép không gỉ'
+  name: 'Cánh quạt Thép không gỉ'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Đổi Bụi Sao thành một lượng lớn điện năng.'
-  name: '&bLò phản ứng Bụi sao'
+  name: 'Lò phản ứng Bụi sao'
   stats:
   - '&8⇨ &e⚡ &732768 J Bộ Đệm'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oMáy Phát Điện'
 DYNATECH_STAR_DUST:
-  name: '&6Bụi Sao'
+  name: 'Bụi Sao'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Thép'
+  name: 'Trại ong Khoáng hóa Thép'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáy Móc'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fLõi Máy Đá'
+  name: 'Lõi Máy Đá'
   type:
   - '&7&oThành Phần'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Kim cương Tổng hợp'
+  name: 'Trại ong Khoáng hóa Kim cương Tổng hợp'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Ngọc lục bảo Tổng hợp'
+  name: 'Trại ong Khoáng hóa Ngọc lục bảo Tổng hợp'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Lam ngọc Tổng hợp'
+  name: 'Trại ong Khoáng hóa Lam ngọc Tổng hợp'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fTruyền Vật phẩm và Năng lượng Không dây'
   - '&fChúng còn là loại 2-chiều nữa!'
-  name: '&6Tesseract'
+  name: 'Tesseract'
   stats:
   - '&8⇨ &e⚡ &765535 J Bộ Đệm'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oNó lung linh và biến đổi trong tay bạn'
-  name: '&6Vật thể Tesseract'
+  name: 'Vật thể Tesseract'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Dùng để liên kết 2 Tesseract với nhau.'
-  name: '&6Bộ liên kết Tesseract'
+  name: 'Bộ liên kết Tesseract'
   type:
   - '&7&oDụng Cụ'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Thiếc'
+  name: 'Trại ong Khoáng hóa Thiếc'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMáy Móc'
 DYNATECH_VEX_GEM:
-  name: '&6Đá quý Vex'
+  name: 'Đá quý Vex'
   type:
   - '&7&oTài Nguyên'
 DYNATECH_WATER_MILL:
   description:
   - '&7Xuống cấp theo thời gian.'
-  name: '&bCối xay Nước'
+  name: 'Cối xay Nước'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Bộ đệm'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Xuống cấp theo thời gian.'
-  name: '&bTuabin Nước'
+  name: 'Tuabin Nước'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Bộ đệm'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fĐiều khiển thời tiết khi được cấp vật phẩm chìa khóa.'
-  name: '&6Bộ điều khiển Thời tiết'
+  name: 'Bộ điều khiển Thời tiết'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Xuống cấp theo thời gian.'
-  name: '&bCối xay Gió'
+  name: 'Cối xay Gió'
   stats:
   - '&fTỉ lệ Sản sinh Năng lượng tối thiểu: &b16j/tick'
   - '&fTỉ lệ Sản sinh Năng lượng tối đa: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Xuống cấp theo thời gian.'
-  name: '&bTuabin Gió'
+  name: 'Tuabin Gió'
   stats:
   - '&fTỉ lệ Sản sinh Năng lượng tối thiểu: &b64j/tick'
   - '&fTỉ lệ Sản sinh Năng lượng tối đa: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fSạc không dây vật phẩm trong túi đồ của bạn'
-  name: '&6Bộ sạc Không dây'
+  name: 'Bộ sạc Không dây'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fLưu trữ điện năng cho một'
   - '&fĐiểm Năng lượng Không dây sử dụng.'
-  name: '&6Trạm Năng lượng Không dây'
+  name: 'Trạm Năng lượng Không dây'
   stats:
   - '&8⇨ &e⚡ &710240 J Bộ Đệm'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fTruyền Năng lượng Không dây'
   - '&ftừ một Trạm Năng lượng Không dây'
-  name: '&6Điểm Năng lượng Không dây'
+  name: 'Điểm Năng lượng Không dây'
   stats:
   - '&8⇨ &e⚡ &75120 J Bộ Đệm'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fTruyền Vật phẩm Không dây'
   - '&f tới Cổng Xuất Vật phẩm Không dây'
-  name: '&6Cổng Nạp Vật phẩm Không dây'
+  name: 'Cổng Nạp Vật phẩm Không dây'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi chồng vật phẩm'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fTruyền Vật phẩm Không dây'
   - '&ftừ Cổng Nạp Vật phẩm Không dây'
-  name: '&6Cổng Xuất Vật phẩm Không dây'
+  name: 'Cổng Xuất Vật phẩm Không dây'
   stats:
   - '&8⇨ &e⚡ &71024 J Bộ đệm'
   - '&8⇨ &e⚡ &78 J mỗi chồng vật phẩm'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Sinh ra một Bộ xương Wither
-  name: '&6Đa khối Golem Wither'
+  name: 'Đa khối Golem Wither'
   type:
   - '&7&oĐa khối'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fLõi Máy Gỗ'
+  name: 'Lõi Máy Gỗ'
   type:
   - '&7&oThành Phần'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fSản xuất một nguyên liệu'
   - '&fvới sự giúp đỡ của ong'
-  name: '&fTrại ong Khoáng hóa Kẽm'
+  name: 'Trại ong Khoáng hóa Kẽm'
   stats:
   - '&8⇨ &e⚡ &716384 J Bộ đệm'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Đặt vào buồng mô phỏng sinh vật để kích hoạt'
-  name: '&bThẻ Dữ liệu Phantom'
+  name: 'Thẻ Dữ liệu Phantom'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fKhai thác từ Quần xã Núi hoặc Đất hoang'
-  name: '&6Thiên thạch Bụi sao'
+  name: 'Thiên thạch Bụi sao'
   type:
   - '&7&oTài Nguyên'
 VEX_DATA_CARD:
   description:
   - '&7Đặt vào buồng mô phỏng sinh vật để kích hoạt'
-  name: '&bThẻ Dữ liệu Vex'
+  name: 'Thẻ Dữ liệu Vex'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Fortgeschrittener Maschinenschrott'
+  name: 'Fortgeschrittener Maschinenschrott'
   type:
   - '&7&oRohstoff'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7In einen Materialstock gelegt, um dessen Produktion zu beschleunigen.'
-  name: '&6Fortgeschrittene Roboterbiene'
+  name: 'Fortgeschrittene Roboterbiene'
   type:
   - '&7&oRohstoff'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Aluminium-Bienenstock'
+  name: 'Mineralisierter Aluminium-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Aluminiummessing-Bienenstock'
+  name: 'Mineralisierter Aluminiummessing-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Aluminiumbronze-Bienenstock'
+  name: 'Mineralisierter Aluminiumbronze-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaschine'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fUralter Maschinenkern'
+  name: 'Uralter Maschinenkern'
   type:
   - '&7&oKomponente'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fDauerhafter Kreativflug.'
   - '&fHat einige Einstellungen zur Geschwindigkeitsanpassung.'
   - '&f&oFlieg einfach wie ein Vogel~'
-  name: '&6Flug-Edelstein'
+  name: 'Flug-Edelstein'
   type:
   - '&7&oGadget'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Kreativflug in einem Bereich von 45 Blöcken'
-  name: '&6Antigravitationsblase'
+  name: 'Antigravitationsblase'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Rechtsklicke die Seite einer Maschine, um Gegenstände automatisch aus'
   - '&7einem angrenzenden Inventar hineinzuziehen. Wird bei Gebrauch verbraucht.'
-  name: '&6Auto-Eingang-Verbesserung'
+  name: 'Auto-Eingang-Verbesserung'
   type:
   - '&7&oGadget'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fStellt automatisch Küchenrezepte her'
   - '&f&oRiecht nach Keksen'
-  name: '&6Auto-Küche'
+  name: 'Auto-Küche'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Rechtsklicke die Seite einer Maschine, um ihre Ausgabegegenstände'
   - '&7automatisch in ein angrenzendes Inventar zu schieben. Wird bei Gebrauch verbraucht.'
-  name: '&6Auto-Ausgang-Verbesserung'
+  name: 'Auto-Ausgang-Verbesserung'
   type:
   - '&7&oGadget'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fVerwaltet Gegenstandsbänder'
-  name: '&6Gegenstandsband-Verwalter'
+  name: 'Gegenstandsband-Verwalter'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fStößt Mobs in einem Radius weg.'
-  name: '&6Stacheldraht'
+  name: 'Stacheldraht'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7In einen Materialstock gelegt, um dessen Produktion zu beschleunigen.'
-  name: '&6Biene'
+  name: 'Biene'
   type:
   - '&7&oRohstoff'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Billon-Bienenstock'
+  name: 'Mineralisierter Billon-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Messing-Bienenstock'
+  name: 'Mineralisierter Messing-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Carbonado-Bienenstock'
+  name: 'Mineralisierter Carbonado-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Kohle-Bienenstock'
+  name: 'Mineralisierter Kohle-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaschine'
 DYNATECH_COAL_COKE:
-  name: '&fKokskohle'
+  name: 'Kokskohle'
   type:
   - '&7&oRohstoff'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Steuert einen 3x3x3 großen Koksofen aus Ziegeln als Multiblock.'
   - '&7Wandelt Gegenstände, die ins Eingabefass gelegt werden,'
   - '&7mit der Zeit in ofengegarte Ausgaben um.'
-  name: '&fKoksofen-Steuerung'
+  name: 'Koksofen-Steuerung'
   type:
   - '&7&oMultiblock'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Kobalt-Bienenstock'
+  name: 'Mineralisierter Kobalt-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Kupfer-Bienenstock'
+  name: 'Mineralisierter Kupfer-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Korinthische-Bronze-Bienenstock'
+  name: 'Mineralisierter Korinthische-Bronze-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Damaszener-Stahl-Bienenstock'
+  name: 'Mineralisierter Damaszener-Stahl-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaschine'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cVerschlissene Drachenei-Mühle'
+  name: 'Verschlissene Drachenei-Mühle'
   type:
   - '&7&oKomponente'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cVerschlissene Drachenei-Turbine'
+  name: 'Verschlissene Drachenei-Turbine'
   type:
   - '&7&oKomponente'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cVerschlissene Wassermühle'
+  name: 'Verschlissene Wassermühle'
   type:
   - '&7&oKomponente'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cVerschlissene Hydroturbine'
+  name: 'Verschlissene Hydroturbine'
   type:
   - '&7&oKomponente'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cVerschlissene Windmühle'
+  name: 'Verschlissene Windmühle'
   type:
   - '&7&oKomponente'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cVerschlissene Windturbine'
+  name: 'Verschlissene Windturbine'
   type:
   - '&7&oKomponente'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Diamant-Bienenstock'
+  name: 'Mineralisierter Diamant-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaschine'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fDiamant-Maschinenkern'
+  name: 'Diamant-Maschinenkern'
   type:
   - '&7&oKomponente'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fTeleportiert dich zu einem'
   - '&fseparaten dimensionalen Zuhause und zurück'
   - '&f&oZuhause ist es am schönsten'
-  name: '&6Dimensionales Zuhause'
+  name: 'Dimensionales Zuhause'
   type:
   - '&7&oGadget'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Tauscht Haltbarkeit gegen Energie.'
-  name: '&bSchnitzel-Generator'
+  name: 'Schnitzel-Generator'
   stats:
   - '&8⇨ &e⚡ &7256 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Haltbarkeitspunkt'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Duraluminium-Bienenstock'
+  name: 'Mineralisierter Duraluminium-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Verschleißt mit der Zeit.'
-  name: '&bDrachenei-Mühle'
+  name: 'Drachenei-Mühle'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Puffer'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Verschleißt mit der Zeit.'
-  name: '&bDrachenei-Turbine'
+  name: 'Drachenei-Turbine'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Puffer'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fErnährt dich automatisch im Tausch gegen Energie'
   - '&f&oStimuliere deine Sinne.'
-  name: '&6Elektrischer Stimulator'
+  name: 'Elektrischer Stimulator'
   type:
   - '&7&oGadget'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Smaragd-Bienenstock'
+  name: 'Mineralisierter Smaragd-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaschine'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bVerzauberter Maschinenkern'
+  name: 'Verzauberter Maschinenkern'
   type:
   - '&7&oKomponente'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fZüchtet automatisch &dChorusblüten.'
-  name: '&dEnd-Wachstumskammer'
+  name: 'End-Wachstumskammer'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fZüchtet automatisch &dChorusblüten.'
   - '&c3-fache Produktion.'
-  name: '&dEnd-Wachstumskammer MK2'
+  name: 'End-Wachstumskammer MK2'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMaschine'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cEnergie-Eingangskomponente'
+  name: 'Energie-Eingangskomponente'
   type:
   - '&7&oKomponente'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cEnergie-Ausgangskomponente'
+  name: 'Energie-Ausgangskomponente'
   type:
   - '&7&oKomponente'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cEnergiespeicher-Komponente'
+  name: 'Energiespeicher-Komponente'
   type:
   - '&7&oKomponente'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fHeizt Öfen, Schmelzöfen'
   - '&fund Räucheröfen von außen.'
-  name: '&6Externer Erhitzer'
+  name: 'Externer Erhitzer'
   stats:
   - '&8⇨ &e⚡ &72048 J Puffer'
   - '&8⇨ &e⚡ &7128 J pro erhitztem Block'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Ferrosilizium-Bienenstock'
+  name: 'Mineralisierter Ferrosilizium-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Ein besonderer Eimer, der Flüssigkeit sammelt, während du in der Nähe'
   - '&7Vanilla-Eimer füllst oder leerst, und bis zu 16,000 mB speichert.'
-  name: '&fFlüssigkeitstank'
+  name: 'Flüssigkeitstank'
   stats:
   - '&7Kapazität: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Tauscht Hunger gegen Energie'
-  name: '&bKulinarischer Generator'
+  name: 'Kulinarischer Generator'
   stats:
   - '&8⇨ &e⚡ &7256 J Puffer'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Geisterhafte Essenz'
+  name: 'Geisterhafte Essenz'
   type:
   - '&7&oRohstoff'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Vergoldetes-Eisen-Bienenstock'
+  name: 'Mineralisierter Vergoldetes-Eisen-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Gold-Bienenstock'
+  name: 'Mineralisierter Gold-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fZüchtet automatisch &ePflanzen&f.'
   - '&f&oEs ist wie ein kleines Gewächshaus!'
-  name: '&6Wachstumskammer'
+  name: 'Wachstumskammer'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fZüchtet automatisch &ePflanzen&f.'
   - '&f&oEs ist wie ein kleines Gewächshaus!'
   - '&c3-fache Produktion.'
-  name: '&6Wachstumskammer MK2'
+  name: 'Wachstumskammer MK2'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Gehärtetes-Metall-Bienenstock'
+  name: 'Mineralisierter Gehärtetes-Metall-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fWenn es auf Rüstung oder Werkzeuge angewendet wird,'
   - '&fgibt es dir 2 Stufen Eile'
   - '&f&oKraftschub!'
-  name: '&6Eile-Gegenstandsband'
+  name: 'Eile-Gegenstandsband'
   type:
   - '&7&oTalisman'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fWenn es auf Rüstung oder Werkzeuge angewendet wird,'
   - '&fgibt es dir 2 Stufen Extraleben'
   - '&f&oKraftschub!'
-  name: '&6Gesundheits-Gegenstandsband'
+  name: 'Gesundheits-Gegenstandsband'
   type:
   - '&7&oTalisman'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Ein Eimer Honigflüssigkeit für Rezepte und Maschinen.'
-  name: '&fHonigeimer'
+  name: 'Honigeimer'
   stats:
   - '&7Kapazität: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fFiltert Gegenstände am Boden heraus, die in seinem Inventar liegen'
-  name: '&6Inventarfilter'
+  name: 'Inventarfilter'
   type:
   - '&7&oGadget'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Eisen-Bienenstock'
+  name: 'Mineralisierter Eisen-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaschine'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fEisen-Maschinenkern'
+  name: 'Eisen-Maschinenkern'
   type:
   - '&7&oKomponente'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fStellt automatisch Küchenrezepte her'
   - '&f&oRiecht nach Keksen'
-  name: '&6Küchen-Auto-Crafter'
+  name: 'Küchen-Auto-Crafter'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Lapislazuli-Bienenstock'
+  name: 'Mineralisierter Lapislazuli-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Eine abgefüllte Flüssigkeit, die in Rezepten und Maschinen als Lavaquelle dient.'
-  name: '&fLavaflasche'
+  name: 'Lavaflasche'
   stats:
   - '&7Kapazität: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Blei-Bienenstock'
+  name: 'Mineralisierter Blei-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fSimpler Flüssigkeitsschnapper.'
-  name: '&6Tragbarer Flüssigkeitstank'
+  name: 'Tragbarer Flüssigkeitstank'
   stats:
   - '&7Kapazität: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Rechtsklick, um eine Flüssigkeit aufzunehmen
   - Shift-Klick, um eine Flüssigkeit abzusetzen
 DYNATECH_LIVINGROCK:
-  name: '&6Lebender Fels'
+  name: 'Lebender Fels'
   type:
   - '&7&oRohstoff'
 DYNATECH_LIVINGWOOD:
-  name: '&6Lebendes Holz'
+  name: 'Lebendes Holz'
   type:
   - '&7&oRohstoff'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Maschinenschrott'
+  name: 'Maschinenschrott'
   type:
   - '&7&oRohstoff'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Magnesium-Bienenstock'
+  name: 'Mineralisierter Magnesium-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fErzeugt mit Energie und Bienen langsam Materialien.'
-  name: '&6Material-Bienenstock'
+  name: 'Material-Bienenstock'
   stats:
   - '&a☢&7 Strahlungslevel: &6HOCH'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Eine abgefüllte Flüssigkeit, die in Rezepten und Maschinen als Milchquelle dient.'
-  name: '&fMilchflasche'
+  name: 'Milchflasche'
   stats:
   - '&7Kapazität: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Netherit-Bienenstock'
+  name: 'Mineralisierter Netherit-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fZüchtet automatisch &cNether&fpflanzen.'
-  name: '&cNether-Wachstumskammer'
+  name: 'Nether-Wachstumskammer'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fZüchtet automatisch &cNether&fpflanzen.'
   - '&c3-fache Produktion.'
-  name: '&cNether-Wachstumskammer MK2'
+  name: 'Nether-Wachstumskammer MK2'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Nickel-Bienenstock'
+  name: 'Mineralisierter Nickel-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fZüchtet automatisch &9Wasser&fpflanzen.'
   - Kann tote Korallen wiederbeleben!
-  name: '&bOzean-Wachstumskammer'
+  name: 'Ozean-Wachstumskammer'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fZüchtet automatisch &9Wasser&fpflanzen.'
   - Kann tote Korallen wiederbeleben!
   - '&c3-fache Produktion.'
-  name: '&bOzean-Wachstumskammer MK2'
+  name: 'Ozean-Wachstumskammer MK2'
   stats:
   - '&8⇨ &b⚡ &7Geschwindigkeit: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fErzeugt aus Stein oder Netherrack und Energie die jeweiligen Erze.'
-  name: '&6Erzorchidee'
+  name: 'Erzorchidee'
   stats:
   - '&8⇨ &e⚡ &71024 J pro umgewandeltem Block.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fFüge Funken der Natur hinzu, um mächtige Blumen zu erschaffen'
-  name: '&dBlütenblatt-Apotheke'
+  name: 'Blütenblatt-Apotheke'
   type:
   - '&7&oMaschine'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fErmöglicht dir, Nahrung zu lagern'
   - '&fVerzehrt sie automatisch, wenn du hungrig bist'
   - '&fMuss in deinem Inventar sein'
-  name: '&6Picknickkorb'
+  name: 'Picknickkorb'
   stats:
   - '&fGröße: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Ein Eimer Trankflüssigkeit für Rezepte und Maschinen.'
-  name: '&fTrankeimer'
+  name: 'Trankeimer'
   stats:
   - '&7Kapazität: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fWendet Trankeffekte aus der Ferne auf mehrere Personen an.'
-  name: '&6Trank-Sprinkler'
+  name: 'Trank-Sprinkler'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Quarz-Bienenstock'
+  name: 'Mineralisierter Quarz-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Zeigt ein durchsuchbares Buch mit jedem von DynaTech ergänzten Rezept.'
-  name: '&6Rezeptbuch'
+  name: 'Rezeptbuch'
   type:
   - '&7&oGadget'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Redstone-Bienenstock'
+  name: 'Mineralisierter Redstone-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Redstone-Legierung-Bienenstock'
+  name: 'Mineralisierter Redstone-Legierung-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Verstärkte-Legierung-Bienenstock'
+  name: 'Mineralisierter Verstärkte-Legierung-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7In einen Materialstock gelegt, um dessen Produktion zu beschleunigen.'
-  name: '&6Roboterbiene'
+  name: 'Roboterbiene'
   type:
   - '&7&oRohstoff'
 DYNATECH_SCOOP:
   description:
   - '&fVerwendet, um Bienen einzufangen.'
   - '&f&oPass auf, dass du nicht gestochen wirst'
-  name: '&6Kescher'
+  name: 'Kescher'
   type:
   - '&7&oWerkzeug'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fZieht Samen aus pflanzlichen Gegenständen heraus.'
-  name: '&6Samenzupfer'
+  name: 'Samenzupfer'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Silber-Bienenstock'
+  name: 'Mineralisierter Silber-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Lötzinn-Bienenstock'
+  name: 'Mineralisierter Lötzinn-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fVerzehrt sie automatisch, wenn du hungrig bist'
   - '&fMuss in deinem Inventar sein'
   - '&dSeelengebunden'
-  name: '&6Seelengebundener Picknickkorb'
+  name: 'Seelengebundener Picknickkorb'
   stats:
   - '&fGröße: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eRechtsklick &7zum Öffnen.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fEdelstahlbarren'
+  name: 'Edelstahlbarren'
   type:
   - '&7&oRohstoff'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fEdelstahlrotor'
+  name: 'Edelstahlrotor'
   type:
   - '&7&oRohstoff'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Tauscht Sternenstaub gegen eine große Menge Energie.'
-  name: '&bSternenstaub-Reaktor'
+  name: 'Sternenstaub-Reaktor'
   stats:
   - '&8⇨ &e⚡ &732768 J Puffer'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_STAR_DUST:
-  name: '&6Sternenstaub'
+  name: 'Sternenstaub'
   type:
   - '&7&oRohstoff'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Stahl-Bienenstock'
+  name: 'Mineralisierter Stahl-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaschine'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fStein-Maschinenkern'
+  name: 'Stein-Maschinenkern'
   type:
   - '&7&oKomponente'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Synthetischer-Diamant-Bienenstock'
+  name: 'Mineralisierter Synthetischer-Diamant-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Synthetischer-Smaragd-Bienenstock'
+  name: 'Mineralisierter Synthetischer-Smaragd-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Synthetischer-Saphir-Bienenstock'
+  name: 'Mineralisierter Synthetischer-Saphir-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fÜberträgt Gegenstände und Energie kabellos'
   - '&fDiese sind sogar 2-wegig!'
-  name: '&6Tesserakt'
+  name: 'Tesserakt'
   stats:
   - '&8⇨ &e⚡ &765535 J Puffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oEs schimmert und wandelt sich in deinen Händen'
-  name: '&6Tesserakt-Objekt'
+  name: 'Tesserakt-Objekt'
   type:
   - '&7&oRohstoff'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Verwendet, um 2 Tesserakte miteinander zu verbinden.'
-  name: '&6Tesserakt-Binder'
+  name: 'Tesserakt-Binder'
   type:
   - '&7&oWerkzeug'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Zinn-Bienenstock'
+  name: 'Mineralisierter Zinn-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMaschine'
 DYNATECH_VEX_GEM:
-  name: '&6Vex-Edelstein'
+  name: 'Vex-Edelstein'
   type:
   - '&7&oRohstoff'
 DYNATECH_WATER_MILL:
   description:
   - '&7Verschleißt mit der Zeit.'
-  name: '&bWassermühle'
+  name: 'Wassermühle'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Puffer'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Verschleißt mit der Zeit.'
-  name: '&bHydroturbine'
+  name: 'Hydroturbine'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Puffer'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fSteuert das Wetter, wenn ihm ein Schlüsselgegenstand gegeben wird.'
-  name: '&6Wetterkontroller'
+  name: 'Wetterkontroller'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Verschleißt mit der Zeit.'
-  name: '&bWindmühle'
+  name: 'Windmühle'
   stats:
   - '&fMinimale Energieerzeugungsrate: &b16j/tick'
   - '&fMaximale Energieerzeugungsrate: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Verschleißt mit der Zeit.'
-  name: '&bWindturbine'
+  name: 'Windturbine'
   stats:
   - '&fMinimale Energieerzeugungsrate: &b64j/tick'
   - '&fMaximale Energieerzeugungsrate: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fLädt Gegenstände in deinem Inventar kabellos auf'
-  name: '&6Drahtloses Ladegerät'
+  name: 'Drahtloses Ladegerät'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fSpeichert Energie für einen'
   - '&fkabellosen Energiepunkt zur Nutzung.'
-  name: '&6Drahtlose Energiebank'
+  name: 'Drahtlose Energiebank'
   stats:
   - '&8⇨ &e⚡ &710240 J Puffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fÜberträgt Energie kabellos'
   - '&fvon einer kabellosen Energiebank'
-  name: '&6Drahtloser Energiepunkt'
+  name: 'Drahtloser Energiepunkt'
   stats:
   - '&8⇨ &e⚡ &75120 J Puffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fÜberträgt Gegenstände kabellos'
   - '&f an den kabellosen Gegenstandsausgang'
-  name: '&6Drahtloser Gegenstandseingang'
+  name: 'Drahtloser Gegenstandseingang'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Stapel Gegenstände'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fÜberträgt Gegenstände kabellos'
   - '&fvom kabellosen Gegenstandseingang'
-  name: '&6Drahtloser Gegenstandsausgang'
+  name: 'Drahtloser Gegenstandsausgang'
   stats:
   - '&8⇨ &e⚡ &71024 J Puffer'
   - '&8⇨ &e⚡ &78 J pro Stapel Gegenstände'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Beschwört ein Witherskelett
-  name: '&6Wither-Golem-MultiBlock'
+  name: 'Wither-Golem-MultiBlock'
   type:
   - '&7&oMultiblock'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fHolz-Maschinenkern'
+  name: 'Holz-Maschinenkern'
   type:
   - '&7&oKomponente'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fProduziert ein Material'
   - '&fmit Hilfe von Bienen'
-  name: '&fMineralisierter Zink-Bienenstock'
+  name: 'Mineralisierter Zink-Bienenstock'
   stats:
   - '&8⇨ &e⚡ &716384 J Puffer'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7In eine Mob-Simulationskammer legen zum Aktivieren'
-  name: '&bPhantom-Datenkarte'
+  name: 'Phantom-Datenkarte'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fGeologisch abgebaut in Berg- oder Tafelberg-Biomen'
-  name: '&6Sternenstaub-Meteor'
+  name: 'Sternenstaub-Meteor'
   type:
   - '&7&oRohstoff'
 VEX_DATA_CARD:
   description:
   - '&7In eine Mob-Simulationskammer legen zum Aktivieren'
-  name: '&bPlagegeist-Datenkarte'
+  name: 'Plagegeist-Datenkarte'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Pokročilý šrot zo strojov'
+  name: 'Pokročilý šrot zo strojov'
   type:
   - '&7&oSurovina'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Vlož ju do materiálového úľa, aby zrýchlila jeho produkciu.'
-  name: '&6Pokročilá robotická včela'
+  name: 'Pokročilá robotická včela'
   type:
   - '&7&oSurovina'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fHliníkový mineralizovaný úľ'
+  name: 'Hliníkový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fHliníkovo-mosadzný mineralizovaný úľ'
+  name: 'Hliníkovo-mosadzný mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fHliníkovo-bronzový mineralizovaný úľ'
+  name: 'Hliníkovo-bronzový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oStroj'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fStaroveké jadro stroja'
+  name: 'Staroveké jadro stroja'
   type:
   - '&7&oKomponent'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fTrvalé kreatívne lietanie.'
   - '&fMá aj nastavenia rýchlosti.'
   - '&f&oLietaj ako vták~'
-  name: '&6Drahokam letu'
+  name: 'Drahokam letu'
   type:
   - '&7&oGadget'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Kreatívne lietanie v oblasti 45 blokov'
-  name: '&6Antigravitačná bublina'
+  name: 'Antigravitačná bublina'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Pravým klikom na čelo stroja ho prinútiš automaticky ťahať'
   - '&7predmety zo susedného inventára. Použitím sa spotrebuje.'
-  name: '&6Vylepšenie automatického vstupu'
+  name: 'Vylepšenie automatického vstupu'
   type:
   - '&7&oGadget'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fAutomaticky vyrába kuchynské recepty'
   - '&f&oVonia to tu ako sušienky'
-  name: '&6Automatická kuchyňa'
+  name: 'Automatická kuchyňa'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Pravým klikom na čelo stroja ho prinútiš automaticky tlačiť'
   - '&7výstupné predmety do susedného inventára. Použitím sa spotrebuje.'
-  name: '&6Vylepšenie automatického výstupu'
+  name: 'Vylepšenie automatického výstupu'
   type:
   - '&7&oGadget'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fSpravuje predmetové pásky'
-  name: '&6Správca predmetových pások'
+  name: 'Správca predmetových pások'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fOdtláča príšery v okolitom polomere.'
-  name: '&6Ostnatý drôt'
+  name: 'Ostnatý drôt'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Vlož ju do materiálového úľa, aby zrýchlila jeho produkciu.'
-  name: '&6Včela'
+  name: 'Včela'
   type:
   - '&7&oSurovina'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fBillonový mineralizovaný úľ'
+  name: 'Billonový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fMosadzný mineralizovaný úľ'
+  name: 'Mosadzný mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fKarbonádový mineralizovaný úľ'
+  name: 'Karbonádový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fUhoľný mineralizovaný úľ'
+  name: 'Uhoľný mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oStroj'
 DYNATECH_COAL_COKE:
-  name: '&fUhoľný koks'
+  name: 'Uhoľný koks'
   type:
   - '&7&oSurovina'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Ovláda 3x3x3 tehlovú multiblokovú koksovaciu pec.'
   - '&7Premieňa predmety vložené do vstupného suda na'
   - '&7výstupy postupne upečené v peci.'
-  name: '&fOvládač koksovacej pece'
+  name: 'Ovládač koksovacej pece'
   type:
   - '&7&oMultiblok'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fKobaltový mineralizovaný úľ'
+  name: 'Kobaltový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fMedený mineralizovaný úľ'
+  name: 'Medený mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fKorintsky bronzový mineralizovaný úľ'
+  name: 'Korintsky bronzový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fDamaškový oceľový mineralizovaný úľ'
+  name: 'Damaškový oceľový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oStroj'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cOpotrebovaný mlyn s dračím vajcom'
+  name: 'Opotrebovaný mlyn s dračím vajcom'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cOpotrebovaná turbína s dračím vajcom'
+  name: 'Opotrebovaná turbína s dračím vajcom'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cOpotrebovaný vodný mlyn'
+  name: 'Opotrebovaný vodný mlyn'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cOpotrebovaná vodná turbína'
+  name: 'Opotrebovaná vodná turbína'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cOpotrebovaný veterný mlyn'
+  name: 'Opotrebovaný veterný mlyn'
   type:
   - '&7&oKomponent'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cOpotrebovaná veterná turbína'
+  name: 'Opotrebovaná veterná turbína'
   type:
   - '&7&oKomponent'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fDiamantový mineralizovaný úľ'
+  name: 'Diamantový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oStroj'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fDiamantové jadro stroja'
+  name: 'Diamantové jadro stroja'
   type:
   - '&7&oKomponent'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fTeleportuje ťa do'
   - '&fsamostatného dimenzionálneho domova a späť'
   - '&f&oDomov sladký domov'
-  name: '&6Dimenzionálny domov'
+  name: 'Dimenzionálny domov'
   type:
   - '&7&oGadget'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Vymieňa odolnosť nástrojov za energiu.'
-  name: '&bOpotrebovací generátor'
+  name: 'Opotrebovací generátor'
   stats:
   - '&8⇨ &e⚡ &7256 J zásobník'
   - '&8⇨ &e⚡ &78 J za bod odolnosti'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fDuralový mineralizovaný úľ'
+  name: 'Duralový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Časom sa opotrebuje.'
-  name: '&bMlyn s dračím vajcom'
+  name: 'Mlyn s dračím vajcom'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J zásobník'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Časom sa opotrebuje.'
-  name: '&bTurbína s dračím vajcom'
+  name: 'Turbína s dračím vajcom'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J zásobník'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fAutomaticky ti dopĺňa hlad výmenou za energiu'
   - '&f&oPodráždi tvoje zmysly.'
-  name: '&6Elektrický stimulátor'
+  name: 'Elektrický stimulátor'
   type:
   - '&7&oGadget'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fSmaragdový mineralizovaný úľ'
+  name: 'Smaragdový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oStroj'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bOčarované jadro stroja'
+  name: 'Očarované jadro stroja'
   type:
   - '&7&oKomponent'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fAutomaticky pestuje &dchorusové kvety.'
-  name: '&dEndová rastová komora'
+  name: 'Endová rastová komora'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fAutomaticky pestuje &dchorusové kvety.'
   - '&c3x produkcia.'
-  name: '&dEndová rastová komora MK2'
+  name: 'Endová rastová komora MK2'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oStroj'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cKomponent vstupu energie'
+  name: 'Komponent vstupu energie'
   type:
   - '&7&oKomponent'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cKomponent výstupu energie'
+  name: 'Komponent výstupu energie'
   type:
   - '&7&oKomponent'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cKomponent na ukladanie energie'
+  name: 'Komponent na ukladanie energie'
   type:
   - '&7&oKomponent'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fZvonku ohrieva pece, taviace pece'
   - '&fa udiarne.'
-  name: '&6Vonkajší ohrievač'
+  name: 'Vonkajší ohrievač'
   stats:
   - '&8⇨ &e⚡ &72048 J zásobník'
   - '&8⇨ &e⚡ &7128 J za ohriaty blok'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fFerosilíciový mineralizovaný úľ'
+  name: 'Ferosilíciový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Špeciálne vedro, ktoré zbiera kvapalinu, keď v okolí plníš'
   - '&7alebo vyprázdňuješ vanilla vedrá, a pojme až 16,000 mB.'
-  name: '&fNádrž na kvapalinu'
+  name: 'Nádrž na kvapalinu'
   stats:
   - '&7Kapacita: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Vymieňa hlad za energiu'
-  name: '&bKulinársky generátor'
+  name: 'Kulinársky generátor'
   stats:
   - '&8⇨ &e⚡ &7256 J zásobník'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGenerátor'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Duchovná esencia'
+  name: 'Duchovná esencia'
   type:
   - '&7&oSurovina'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fPozlátený železný mineralizovaný úľ'
+  name: 'Pozlátený železný mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fZlatý mineralizovaný úľ'
+  name: 'Zlatý mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fAutomaticky pestuje &erastliny&f.'
   - '&f&oJe to ako malý skleník!'
-  name: '&6Rastová komora'
+  name: 'Rastová komora'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fAutomaticky pestuje &erastliny&f.'
   - '&f&oJe to ako malý skleník!'
   - '&c3x produkcia.'
-  name: '&6Rastová komora MK2'
+  name: 'Rastová komora MK2'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fKalený kovový mineralizovaný úľ'
+  name: 'Kalený kovový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fPo nasadení na brnenie alebo nástroje'
   - '&fti dáva 2 úrovne Náhlenia'
   - '&f&oPosila!'
-  name: '&6Urýchľujúca predmetová páska'
+  name: 'Urýchľujúca predmetová páska'
   type:
   - '&7&oTalizman'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fPo nasadení na brnenie alebo nástroje'
   - '&fti dáva 2 úrovne Posilnenia zdravia'
   - '&f&oPosila!'
-  name: '&6Ozdravujúca predmetová páska'
+  name: 'Ozdravujúca predmetová páska'
   type:
   - '&7&oTalizman'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Vedro medovej kvapaliny na použitie v receptoch a strojoch.'
-  name: '&fVedro medu'
+  name: 'Vedro medu'
   stats:
   - '&7Kapacita: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fOdfiltruje predmety na zemi, ktoré má vo svojom inventári'
-  name: '&6Filter inventára'
+  name: 'Filter inventára'
   type:
   - '&7&oGadget'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fŽelezný mineralizovaný úľ'
+  name: 'Železný mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oStroj'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fŽelezné jadro stroja'
+  name: 'Železné jadro stroja'
   type:
   - '&7&oKomponent'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fAutomaticky vyrába kuchynské recepty'
   - '&f&oVonia to tu ako sušienky'
-  name: '&6Kuchynský automatický výrobník'
+  name: 'Kuchynský automatický výrobník'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fLazuritový mineralizovaný úľ'
+  name: 'Lazuritový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Kvapalina vo fľaši, ktorá slúži ako zdroj lávy v receptoch a strojoch.'
-  name: '&fFľaša lávy'
+  name: 'Fľaša lávy'
   stats:
   - '&7Kapacita: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fOlovený mineralizovaný úľ'
+  name: 'Olovený mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fJednoduchý zberač kvapalín.'
-  name: '&6Prenosná nádrž na kvapalinu'
+  name: 'Prenosná nádrž na kvapalinu'
   stats:
   - '&7Kapacita: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Pravým klikom nasaješ kvapalinu
   - Shift + klik vyleje kvapalinu
 DYNATECH_LIVINGROCK:
-  name: '&6Livingrock'
+  name: 'Livingrock'
   type:
   - '&7&oSurovina'
 DYNATECH_LIVINGWOOD:
-  name: '&6Livingwood'
+  name: 'Livingwood'
   type:
   - '&7&oSurovina'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Šrot zo strojov'
+  name: 'Šrot zo strojov'
   type:
   - '&7&oSurovina'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fHorčíkový mineralizovaný úľ'
+  name: 'Horčíkový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fPomocou energie a včiel pomaly vyrába materiály.'
-  name: '&6Materiálový úľ'
+  name: 'Materiálový úľ'
   stats:
   - '&a☢&7 Úroveň radiácie: &6VYSOKÁ'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Kvapalina vo fľaši, ktorá slúži ako zdroj mlieka v receptoch a strojoch.'
-  name: '&fFľaša mlieka'
+  name: 'Fľaša mlieka'
   stats:
   - '&7Kapacita: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fNetheritový mineralizovaný úľ'
+  name: 'Netheritový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fAutomaticky pestuje &cnetherské &frastliny.'
-  name: '&cNetherská rastová komora'
+  name: 'Netherská rastová komora'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fAutomaticky pestuje &cnetherské &frastliny.'
   - '&c3x produkcia.'
-  name: '&cNetherská rastová komora MK2'
+  name: 'Netherská rastová komora MK2'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fNiklový mineralizovaný úľ'
+  name: 'Niklový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fAutomaticky pestuje &9vodné &frastliny.'
   - Môže oživiť mŕtve koraly!
-  name: '&bOceánska rastová komora'
+  name: 'Oceánska rastová komora'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fAutomaticky pestuje &9vodné &frastliny.'
   - Môže oživiť mŕtve koraly!
   - '&c3x produkcia.'
-  name: '&bOceánska rastová komora MK2'
+  name: 'Oceánska rastová komora MK2'
   stats:
   - '&8⇨ &b⚡ &7Rýchlosť: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fPomocou kameňa alebo netherraku a energie vyrába príslušné rudy.'
-  name: '&6Orechid'
+  name: 'Orechid'
   stats:
   - '&8⇨ &e⚡ &71024 J za premenený blok.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fPridaj iskry prírody a vytvor mocné kvety'
-  name: '&dLekáreň lupienkov'
+  name: 'Lekáreň lupienkov'
   type:
   - '&7&oStroj'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fUmožňuje ti ukladať jedlo'
   - '&fAutomaticky ťa nakŕmi, keď si hladný'
   - '&fMusí byť v tvojom inventári'
-  name: '&6Piknikový kôš'
+  name: 'Piknikový kôš'
   stats:
   - '&fVeľkosť: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Vedro elixírovej kvapaliny na použitie v receptoch a strojoch.'
-  name: '&fVedro elixíru'
+  name: 'Vedro elixíru'
   stats:
   - '&7Kapacita: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fNa diaľku udeľuje efekty elixírov viacerým hráčom.'
-  name: '&6Rozprašovač elixírov'
+  name: 'Rozprašovač elixírov'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fKremeňový mineralizovaný úľ'
+  name: 'Kremeňový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Zobrazí prehľadávateľnú knihu všetkých receptov, ktoré pridáva DynaTech.'
-  name: '&6Kniha receptov'
+  name: 'Kniha receptov'
   type:
   - '&7&oGadget'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fRedstonový mineralizovaný úľ'
+  name: 'Redstonový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fRedstonový zliatinový mineralizovaný úľ'
+  name: 'Redstonový zliatinový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fVystužený zliatinový mineralizovaný úľ'
+  name: 'Vystužený zliatinový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Vlož ju do materiálového úľa, aby zrýchlila jeho produkciu.'
-  name: '&6Robotická včela'
+  name: 'Robotická včela'
   type:
   - '&7&oSurovina'
 DYNATECH_SCOOP:
   description:
   - '&fPoužíva sa na chytanie včiel.'
   - '&f&oDaj pozor, aby ťa nepopichali'
-  name: '&6Naberačka'
+  name: 'Naberačka'
   type:
   - '&7&oNástroj'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fVyťahuje semená z rastlinných predmetov.'
-  name: '&6Vyberač semien'
+  name: 'Vyberač semien'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fStrieborný mineralizovaný úľ'
+  name: 'Strieborný mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fSpájkový mineralizovaný úľ'
+  name: 'Spájkový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fAutomaticky ťa nakŕmi, keď si hladný'
   - '&fMusí byť v tvojom inventári'
   - '&dViazaný dušou'
-  name: '&6Piknikový kôš viazaný dušou'
+  name: 'Piknikový kôš viazaný dušou'
   stats:
   - '&fVeľkosť: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&ePravý klik &7na otvorenie.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fIngot z nehrdzavejúcej ocele'
+  name: 'Ingot z nehrdzavejúcej ocele'
   type:
   - '&7&oSurovina'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRotor z nehrdzavejúcej ocele'
+  name: 'Rotor z nehrdzavejúcej ocele'
   type:
   - '&7&oSurovina'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Vymieňa hviezdny prach za veľké množstvo energie.'
-  name: '&bReaktor na hviezdny prach'
+  name: 'Reaktor na hviezdny prach'
   stats:
   - '&8⇨ &e⚡ &732768 J zásobník'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGenerátor'
 DYNATECH_STAR_DUST:
-  name: '&6Hviezdny prach'
+  name: 'Hviezdny prach'
   type:
   - '&7&oSurovina'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fOceľový mineralizovaný úľ'
+  name: 'Oceľový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oStroj'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fKamenné jadro stroja'
+  name: 'Kamenné jadro stroja'
   type:
   - '&7&oKomponent'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fSyntetický diamantový mineralizovaný úľ'
+  name: 'Syntetický diamantový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fSyntetický smaragdový mineralizovaný úľ'
+  name: 'Syntetický smaragdový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fSyntetický zafírový mineralizovaný úľ'
+  name: 'Syntetický zafírový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fPrenáša predmety a energiu bezdrôtovo'
   - '&fFungujú dokonca 2-smerne!'
-  name: '&6Teserakt'
+  name: 'Teserakt'
   stats:
   - '&8⇨ &e⚡ &765535 J zásobník'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oTrbliece sa a mení ti v rukách'
-  name: '&6Teseraktujúci objekt'
+  name: 'Teseraktujúci objekt'
   type:
   - '&7&oSurovina'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Slúži na spojenie 2 teseraktov.'
-  name: '&6Spájač teseraktov'
+  name: 'Spájač teseraktov'
   type:
   - '&7&oNástroj'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fCínový mineralizovaný úľ'
+  name: 'Cínový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oStroj'
 DYNATECH_VEX_GEM:
-  name: '&6Vexov drahokam'
+  name: 'Vexov drahokam'
   type:
   - '&7&oSurovina'
 DYNATECH_WATER_MILL:
   description:
   - '&7Časom sa opotrebuje.'
-  name: '&bVodný mlyn'
+  name: 'Vodný mlyn'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J zásobník'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Časom sa opotrebuje.'
-  name: '&bVodná turbína'
+  name: 'Vodná turbína'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J zásobník'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fOvláda počasie, keď dostane kľúčový predmet.'
-  name: '&6Ovládač počasia'
+  name: 'Ovládač počasia'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Časom sa opotrebuje.'
-  name: '&bVeterný mlyn'
+  name: 'Veterný mlyn'
   stats:
   - '&fMinimálna miera výroby energie: &b16j/tick'
   - '&fMaximálna miera výroby energie: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Časom sa opotrebuje.'
-  name: '&bVeterná turbína'
+  name: 'Veterná turbína'
   stats:
   - '&fMinimálna miera výroby energie: &b64j/tick'
   - '&fMaximálna miera výroby energie: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fBezdrôtovo nabíja predmety v tvojom inventári'
-  name: '&6Bezdrôtová nabíjačka'
+  name: 'Bezdrôtová nabíjačka'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fUkladá energiu pre'
   - '&fbezdrôtový energetický bod.'
-  name: '&6Bezdrôtová energetická banka'
+  name: 'Bezdrôtová energetická banka'
   stats:
   - '&8⇨ &e⚡ &710240 J zásobník'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fPrenáša energiu bezdrôtovo'
   - '&fz bezdrôtovej energetickej banky'
-  name: '&6Bezdrôtový energetický bod'
+  name: 'Bezdrôtový energetický bod'
   stats:
   - '&8⇨ &e⚡ &75120 J zásobník'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fPrenáša predmety bezdrôtovo'
   - '&f do bezdrôtového výstupu predmetov'
-  name: '&6Bezdrôtový vstup predmetov'
+  name: 'Bezdrôtový vstup predmetov'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J za hŕbu predmetov'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fPrenáša predmety bezdrôtovo'
   - '&fz bezdrôtového vstupu predmetov'
-  name: '&6Bezdrôtový výstup predmetov'
+  name: 'Bezdrôtový výstup predmetov'
   stats:
   - '&8⇨ &e⚡ &71024 J zásobník'
   - '&8⇨ &e⚡ &78 J za hŕbu predmetov'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Vyvoláva witherovu kostru
-  name: '&6Multiblokový Witherov golem'
+  name: 'Multiblokový Witherov golem'
   type:
   - '&7&oMultiblok'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fDrevené jadro stroja'
+  name: 'Drevené jadro stroja'
   type:
   - '&7&oKomponent'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fProdukuje materiál'
   - '&fs pomocou včiel'
-  name: '&fZinkový mineralizovaný úľ'
+  name: 'Zinkový mineralizovaný úľ'
   stats:
   - '&8⇨ &e⚡ &716384 J zásobník'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Umiestni do simulačnej komory príšer na aktiváciu'
-  name: '&bFantómová dátová karta'
+  name: 'Fantómová dátová karta'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fVyťažený z horských biómov alebo z biómov badlands'
-  name: '&6Meteor hviezdneho prachu'
+  name: 'Meteor hviezdneho prachu'
   type:
   - '&7&oSurovina'
 VEX_DATA_CARD:
   description:
   - '&7Umiestni do simulačnej komory príšer na aktiváciu'
-  name: '&bVexová dátová karta'
+  name: 'Vexová dátová karta'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:

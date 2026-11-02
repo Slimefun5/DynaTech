@@ -1,18 +1,18 @@
 DYNATECH_ADVANCED_MACHINE_SCRAP:
-  name: '&6Abanseng Latak ng Makina'
+  name: 'Abanseng Latak ng Makina'
   type:
   - '&7&oRekurso'
 DYNATECH_ADVANCED_ROBOTIC_BEE:
   description:
   - '&7Nakalagay sa loob ng Pukyutan ng Materyal para pabilisin ang produksyon nito.'
-  name: '&6Abanseng Robotikong Bubuyog'
+  name: 'Abanseng Robotikong Bubuyog'
   type:
   - '&7&oRekurso'
 DYNATECH_ALUMINUMMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Aluminyo'
+  name: 'Mineralisadong Bubuyugan ng Aluminyo'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -22,7 +22,7 @@ DYNATECH_ALUMINUM_BRASSMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Aluminyong Tumbaga'
+  name: 'Mineralisadong Bubuyugan ng Aluminyong Tumbaga'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -32,14 +32,14 @@ DYNATECH_ALUMINUM_BRONZEMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Aluminyong Bronse'
+  name: 'Mineralisadong Bubuyugan ng Aluminyong Bronse'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakina'
 DYNATECH_ANCIENT_MACHINE_CORE:
-  name: '&fSinaunang Ubod ng Makina'
+  name: 'Sinaunang Ubod ng Makina'
   type:
   - '&7&oBahagi'
 DYNATECH_ANGEL_GEM:
@@ -47,13 +47,13 @@ DYNATECH_ANGEL_GEM:
   - '&fPermanenteng Malikhaing Paglipad.'
   - '&fMay ilang pagpipilian sa pagsasaayos ng bilis.'
   - '&f&oLumipad na parang ibon~'
-  name: '&6Hiyas ng Paglipad'
+  name: 'Hiyas ng Paglipad'
   type:
   - '&7&oGadyet'
 DYNATECH_ANTIGRAVITY_BUBBLE:
   description:
   - '&f Malikhaing Paglipad sa loob ng 45 bloke na lugar'
-  name: '&6Bulang Kontra-grabidad'
+  name: 'Bulang Kontra-grabidad'
   stats:
   - '&8⇨ &e⚡ &7128 J/s'
   type:
@@ -62,7 +62,7 @@ DYNATECH_AUTO_INPUT_UPGRADE:
   description:
   - '&7Kanang-pindot ang harap ng makina para awtomatikong hilahin'
   - '&7ang mga bagay dito mula sa katabing imbentaryo. Nauubos kapag ginamit.'
-  name: '&6Pampahusay ng Awtomatikong Pagpasok'
+  name: 'Pampahusay ng Awtomatikong Pagpasok'
   type:
   - '&7&oGadyet'
   usage:
@@ -71,7 +71,7 @@ DYNATECH_AUTO_KITCHEN:
   description:
   - '&fAwtomatikong gumagawa ng mga resipi ng Kusina'
   - '&f&oAmoy kukis'
-  name: '&6Awtomatikong Kusina'
+  name: 'Awtomatikong Kusina'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -81,7 +81,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
   description:
   - '&7Kanang-pindot ang harap ng makina para awtomatikong itulak ang'
   - '&7mga bagay na lumalabas dito sa katabing imbentaryo. Nauubos kapag ginamit.'
-  name: '&6Pampahusay ng Awtomatikong Paglabas'
+  name: 'Pampahusay ng Awtomatikong Paglabas'
   type:
   - '&7&oGadyet'
   usage:
@@ -89,7 +89,7 @@ DYNATECH_AUTO_OUTPUT_UPGRADE:
 DYNATECH_BANDAID_MANAGER:
   description:
   - '&fPinamamahalaan ang mga Banda ng Bagay'
-  name: '&6Tagapamahala ng Banda ng Bagay'
+  name: 'Tagapamahala ng Banda ng Bagay'
   stats:
   - '&8⇨ &e⚡ &748 J/s'
   type:
@@ -97,7 +97,7 @@ DYNATECH_BANDAID_MANAGER:
 DYNATECH_BARBED_WIRE:
   description:
   - '&fItinutulak ang mga nilalang palayo sa isang radyus.'
-  name: '&6Alambreng Tinik'
+  name: 'Alambreng Tinik'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -105,14 +105,14 @@ DYNATECH_BARBED_WIRE:
 DYNATECH_BEE:
   description:
   - '&7Nakalagay sa loob ng Pukyutan ng Materyal para pabilisin ang produksyon nito.'
-  name: '&6Bubuyog'
+  name: 'Bubuyog'
   type:
   - '&7&oRekurso'
 DYNATECH_BILLONMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Billon'
+  name: 'Mineralisadong Bubuyugan ng Billon'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -122,7 +122,7 @@ DYNATECH_BRASSMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Tumbaga'
+  name: 'Mineralisadong Bubuyugan ng Tumbaga'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -132,7 +132,7 @@ DYNATECH_CARBONADOMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Carbonado'
+  name: 'Mineralisadong Bubuyugan ng Carbonado'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -142,14 +142,14 @@ DYNATECH_COALMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Uling'
+  name: 'Mineralisadong Bubuyugan ng Uling'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakina'
 DYNATECH_COAL_COKE:
-  name: '&fKoke ng Uling'
+  name: 'Koke ng Uling'
   type:
   - '&7&oRekurso'
 DYNATECH_COAL_COKE_OVEN:
@@ -157,7 +157,7 @@ DYNATECH_COAL_COKE_OVEN:
   - '&7Kinokontrol ang 3x3x3 na pugon ng koke na gawa sa laryo.'
   - '&7Ginagawang mga lutong-pugon na produkto ang mga bagay na'
   - '&7nailagay sa bariles ng pagpasok sa paglipas ng oras.'
-  name: '&fKontrolador ng Pugon ng Koke'
+  name: 'Kontrolador ng Pugon ng Koke'
   type:
   - '&7&oMultiblock'
   usage:
@@ -166,7 +166,7 @@ DYNATECH_COBALTMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Kobalto'
+  name: 'Mineralisadong Bubuyugan ng Kobalto'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -176,7 +176,7 @@ DYNATECH_COPPERMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Tanso'
+  name: 'Mineralisadong Bubuyugan ng Tanso'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -186,7 +186,7 @@ DYNATECH_CORINTHIAN_BRONZEMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Bronseng Korinto'
+  name: 'Mineralisadong Bubuyugan ng Bronseng Korinto'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -196,48 +196,48 @@ DYNATECH_DAMASCUS_STEELMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Aserong Damasko'
+  name: 'Mineralisadong Bubuyugan ng Aserong Damasko'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakina'
 DYNATECH_DEGRADED_EGG_MILL:
-  name: '&cPudpod na Molino ng Itlog ng Dragon'
+  name: 'Pudpod na Molino ng Itlog ng Dragon'
   type:
   - '&7&oBahagi'
 DYNATECH_DEGRADED_EGG_MILL_2:
-  name: '&cPudpod na Turbina ng Itlog ng Dragon'
+  name: 'Pudpod na Turbina ng Itlog ng Dragon'
   type:
   - '&7&oBahagi'
 DYNATECH_DEGRADED_WATER_MILL:
-  name: '&cPudpod na Molino ng Tubig'
+  name: 'Pudpod na Molino ng Tubig'
   type:
   - '&7&oBahagi'
 DYNATECH_DEGRADED_WATER_MILL_2:
-  name: '&cPudpod na Turbinang Haydro'
+  name: 'Pudpod na Turbinang Haydro'
   type:
   - '&7&oBahagi'
 DYNATECH_DEGRADED_WIND_MILL:
-  name: '&cPudpod na Molino ng Hangin'
+  name: 'Pudpod na Molino ng Hangin'
   type:
   - '&7&oBahagi'
 DYNATECH_DEGRADED_WIND_MILL_2:
-  name: '&cPudpod na Turbina ng Hangin'
+  name: 'Pudpod na Turbina ng Hangin'
   type:
   - '&7&oBahagi'
 DYNATECH_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Diyamante'
+  name: 'Mineralisadong Bubuyugan ng Diyamante'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakina'
 DYNATECH_DIAMOND_MACHINE_CORE:
-  name: '&fDiyamanteng Ubod ng Makina'
+  name: 'Diyamanteng Ubod ng Makina'
   type:
   - '&7&oBahagi'
 DYNATECH_DIMENSIONAL_HOME:
@@ -245,13 +245,13 @@ DYNATECH_DIMENSIONAL_HOME:
   - '&fInililipat ka sa'
   - '&fhiwalay na tahanang pandimensyon at pabalik'
   - '&f&oTahanan, Matamis na Tahanan'
-  name: '&6Tahanang Pandimensyon'
+  name: 'Tahanang Pandimensyon'
   type:
   - '&7&oGadyet'
 DYNATECH_DURABILITY_GENERATOR:
   description:
   - '&7Ipinapalit ang tibay para sa lakas.'
-  name: '&bGenerador na Pampudpod'
+  name: 'Generador na Pampudpod'
   stats:
   - '&8⇨ &e⚡ &7256 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat puntos ng tibay'
@@ -261,7 +261,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Duralumin'
+  name: 'Mineralisadong Bubuyugan ng Duralumin'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -270,7 +270,7 @@ DYNATECH_DURALUMINMINERALIZED_APIARY:
 DYNATECH_EGG_MILL:
   description:
   - '&7Humihina sa paglipas ng oras.'
-  name: '&bMolino ng Itlog ng Dragon'
+  name: 'Molino ng Itlog ng Dragon'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Imbak'
@@ -279,7 +279,7 @@ DYNATECH_EGG_MILL:
 DYNATECH_EGG_MILL_2:
   description:
   - '&7Humihina sa paglipas ng oras.'
-  name: '&bTurbina ng Itlog ng Dragon'
+  name: 'Turbina ng Itlog ng Dragon'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Imbak'
@@ -289,27 +289,27 @@ DYNATECH_ELECTRICAL_STIMULATOR:
   description:
   - '&fAwtomatikong pinapakain ka gamit ang enerhiya'
   - '&f&oPasiglahin ang iyong mga pandama.'
-  name: '&6Elektrikong Pampasigla'
+  name: 'Elektrikong Pampasigla'
   type:
   - '&7&oGadyet'
 DYNATECH_EMERALDMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Esmeralda'
+  name: 'Mineralisadong Bubuyugan ng Esmeralda'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakina'
 DYNATECH_ENCHANTED_MACHINE_CORE:
-  name: '&bEnkantadong Ubod ng Makina'
+  name: 'Enkantadong Ubod ng Makina'
   type:
   - '&7&oBahagi'
 DYNATECH_END_GROWTH_CHAMBER:
   description:
   - '&fAwtomatikong pinatutubo ang &dmga bulaklak ng chorus.'
-  name: '&dSilid ng Pagtubo sa End'
+  name: 'Silid ng Pagtubo sa End'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -319,29 +319,29 @@ DYNATECH_END_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fAwtomatikong pinatutubo ang &dmga bulaklak ng chorus.'
   - '&c3x na produksyon.'
-  name: '&dSilid ng Pagtubo sa End MK2'
+  name: 'Silid ng Pagtubo sa End MK2'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
   type:
   - '&7&oMakina'
 DYNATECH_ENERGY_INPUT_COMPONENT:
-  name: '&cSangkap ng Pagpasok ng Enerhiya'
+  name: 'Sangkap ng Pagpasok ng Enerhiya'
   type:
   - '&7&oBahagi'
 DYNATECH_ENERGY_OUTPUT_COMPONENT:
-  name: '&cSangkap ng Paglabas ng Enerhiya'
+  name: 'Sangkap ng Paglabas ng Enerhiya'
   type:
   - '&7&oBahagi'
 DYNATECH_ENERGY_STORAGE_COMPONENT:
-  name: '&cSangkap ng Imbakan ng Enerhiya'
+  name: 'Sangkap ng Imbakan ng Enerhiya'
   type:
   - '&7&oBahagi'
 DYNATECH_EXTERNAL_HEATER:
   description:
   - '&fPinapainit mula sa labas ang mga Pugon, Altos na Pugon,'
   - '&fat mga Pausukan.'
-  name: '&6Panlabas na Pampainit'
+  name: 'Panlabas na Pampainit'
   stats:
   - '&8⇨ &e⚡ &72048 J Imbak'
   - '&8⇨ &e⚡ &7128 J bawat pinainit na bloke'
@@ -351,7 +351,7 @@ DYNATECH_FERROSILICONMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Ferrosilicon'
+  name: 'Mineralisadong Bubuyugan ng Ferrosilicon'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -361,7 +361,7 @@ DYNATECH_FLUID_TANK:
   description:
   - '&7Espesyal na timba na nag-iipon ng likido habang pinupuno o'
   - '&7inaalisan mo ang mga orihinal na timba sa malapit, umiimbak hanggang 16,000 mB.'
-  name: '&fTangke ng Likido'
+  name: 'Tangke ng Likido'
   stats:
   - '&7Kapasidad: &e16000mb'
   type:
@@ -371,21 +371,21 @@ DYNATECH_FLUID_TANK:
 DYNATECH_FOOD_GENERATOR:
   description:
   - '&7Ipinapalit ang gutom para sa lakas'
-  name: '&bGenerador na Pangkusina'
+  name: 'Generador na Pangkusina'
   stats:
   - '&8⇨ &e⚡ &7256 J na Buffer'
   - '&8⇨ &e⚡ &78 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_GHOSTLY_ESSENCE:
-  name: '&6Mala-multong Esensya'
+  name: 'Mala-multong Esensya'
   type:
   - '&7&oRekurso'
 DYNATECH_GILDED_IRONMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Ginintuang Bakal'
+  name: 'Mineralisadong Bubuyugan ng Ginintuang Bakal'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -395,7 +395,7 @@ DYNATECH_GOLDMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Ginto'
+  name: 'Mineralisadong Bubuyugan ng Ginto'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -405,7 +405,7 @@ DYNATECH_GROWTH_CHAMBER:
   description:
   - '&fAwtomatikong pinatutubo ang &emga halaman&f.'
   - '&f&oParang maliit na bahay-halaman!'
-  name: '&6Silid ng Pagtubo'
+  name: 'Silid ng Pagtubo'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -416,7 +416,7 @@ DYNATECH_GROWTH_CHAMBER_MARK_2:
   - '&fAwtomatikong pinatutubo ang &emga halaman&f.'
   - '&f&oParang maliit na bahay-halaman!'
   - '&c3x na produksyon.'
-  name: '&6Silid ng Pagtubo MK2'
+  name: 'Silid ng Pagtubo MK2'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -426,7 +426,7 @@ DYNATECH_HARDENED_METALMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Pinatigas na Metal'
+  name: 'Mineralisadong Bubuyugan ng Pinatigas na Metal'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -437,7 +437,7 @@ DYNATECH_HASTE_ITEM_BAND:
   - '&fKapag inilapat sa baluti o mga kasangkapan'
   - '&fbibigyan ka ng 2 antas ng Bilis ng Paghukay'
   - '&f&oPampalakas!'
-  name: '&6Mabilis na Banda ng Bagay'
+  name: 'Mabilis na Banda ng Bagay'
   type:
   - '&7&oAnting-anting'
 DYNATECH_HEALTH_ITEM_BAND:
@@ -445,13 +445,13 @@ DYNATECH_HEALTH_ITEM_BAND:
   - '&fKapag inilapat sa baluti o mga kasangkapan'
   - '&fbibigyan ka ng 2 antas ng Pampalakas ng Kalusugan'
   - '&f&oPampalakas!'
-  name: '&6Malusog na Banda ng Bagay'
+  name: 'Malusog na Banda ng Bagay'
   type:
   - '&7&oAnting-anting'
 DYNATECH_HONEY_BUCKET:
   description:
   - '&7Timba ng likidong Pulot na ginagamit sa mga resipi at makina.'
-  name: '&fTimba ng Pulot'
+  name: 'Timba ng Pulot'
   stats:
   - '&7Kapasidad: &e1000mb'
   type:
@@ -459,7 +459,7 @@ DYNATECH_HONEY_BUCKET:
 DYNATECH_INVENTORY_FILTER:
   description:
   - '&fSinasala ang mga bagay sa sahig na nasa imbentaryo nito'
-  name: '&6Salaan ng Imbentaryo'
+  name: 'Salaan ng Imbentaryo'
   type:
   - '&7&oGadyet'
   usage:
@@ -468,21 +468,21 @@ DYNATECH_IRONMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Bakal'
+  name: 'Mineralisadong Bubuyugan ng Bakal'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakina'
 DYNATECH_IRON_MACHINE_CORE:
-  name: '&fBakal na Ubod ng Makina'
+  name: 'Bakal na Ubod ng Makina'
   type:
   - '&7&oBahagi'
 DYNATECH_KITCHEN_AUTO_CRAFTER:
   description:
   - '&fAwtomatikong gumagawa ng mga resipi ng Kusina'
   - '&f&oAmoy kukis'
-  name: '&6Awtomatikong Tagalikha ng Kusina'
+  name: 'Awtomatikong Tagalikha ng Kusina'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b1x'
   - '&8⇨ &e⚡ &716 J/s'
@@ -492,7 +492,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Lapis Lazuli'
+  name: 'Mineralisadong Bubuyugan ng Lapis Lazuli'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -501,7 +501,7 @@ DYNATECH_LAPIS_LAZULIMINERALIZED_APIARY:
 DYNATECH_LAVA_BOTTLE:
   description:
   - '&7Nakaboteng likido na ginagamit na pinagkukunan ng Lava sa mga resipi at makina.'
-  name: '&fBote ng Lava'
+  name: 'Bote ng Lava'
   stats:
   - '&7Kapasidad: &e250mb'
   type:
@@ -510,7 +510,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Tingga'
+  name: 'Mineralisadong Bubuyugan ng Tingga'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -519,7 +519,7 @@ DYNATECH_LEADMINERALIZED_APIARY:
 DYNATECH_LIQUID_TANK:
   description:
   - '&fPayak na Pang-agaw ng Likido.'
-  name: '&6Portableng Tangke ng Likido'
+  name: 'Portableng Tangke ng Likido'
   stats:
   - '&7Kapasidad: &e16000mb'
   type:
@@ -528,22 +528,22 @@ DYNATECH_LIQUID_TANK:
   - Kanang pindot para kumuha ng likido
   - Shift pindot para maglagay ng likido
 DYNATECH_LIVINGROCK:
-  name: '&6Batong Buhay'
+  name: 'Batong Buhay'
   type:
   - '&7&oRekurso'
 DYNATECH_LIVINGWOOD:
-  name: '&6Kahoy na Buhay'
+  name: 'Kahoy na Buhay'
   type:
   - '&7&oRekurso'
 DYNATECH_MACHINE_SCRAP:
-  name: '&6Latak ng Makina'
+  name: 'Latak ng Makina'
   type:
   - '&7&oRekurso'
 DYNATECH_MAGNESIUMMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Magnesyo'
+  name: 'Mineralisadong Bubuyugan ng Magnesyo'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -552,7 +552,7 @@ DYNATECH_MAGNESIUMMINERALIZED_APIARY:
 DYNATECH_MATERIAL_HIVE:
   description:
   - '&fGamit ang lakas at mga bubuyog, dahan-dahang nagbubuo ng mga materyal.'
-  name: '&6Pukyutan ng Materyal'
+  name: 'Pukyutan ng Materyal'
   stats:
   - '&a☢&7 Antas ng radyasyon: &6MATAAS'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -561,7 +561,7 @@ DYNATECH_MATERIAL_HIVE:
 DYNATECH_MILK_BOTTLE:
   description:
   - '&7Nakaboteng likido na ginagamit na pinagkukunan ng Gatas sa mga resipi at makina.'
-  name: '&fBote ng Gatas'
+  name: 'Bote ng Gatas'
   stats:
   - '&7Kapasidad: &e1000mb'
   type:
@@ -570,7 +570,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Netherite'
+  name: 'Mineralisadong Bubuyugan ng Netherite'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -579,7 +579,7 @@ DYNATECH_NETHERITEMINERALIZED_APIARY:
 DYNATECH_NETHER_GROWTH_CHAMBER:
   description:
   - '&fAwtomatikong pinatutubo ang mga halamang &cnether&f.'
-  name: '&cSilid ng Pagtubo sa Nether'
+  name: 'Silid ng Pagtubo sa Nether'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -589,7 +589,7 @@ DYNATECH_NETHER_GROWTH_CHAMBER_MARK_2:
   description:
   - '&fAwtomatikong pinatutubo ang mga halamang &cnether&f.'
   - '&c3x na produksyon.'
-  name: '&cSilid ng Pagtubo sa Nether MK2'
+  name: 'Silid ng Pagtubo sa Nether MK2'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -599,7 +599,7 @@ DYNATECH_NICKELMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Nikel'
+  name: 'Mineralisadong Bubuyugan ng Nikel'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -609,7 +609,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER:
   description:
   - '&fAwtomatikong pinatutubo ang mga halamang &9tubig&f.'
   - Kayang buhayin ang patay na korales!
-  name: '&bSilid ng Pagtubo sa Karagatan'
+  name: 'Silid ng Pagtubo sa Karagatan'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b1x'
   - '&8⇨ &e⚡ &732 J/s'
@@ -620,7 +620,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
   - '&fAwtomatikong pinatutubo ang mga halamang &9tubig&f.'
   - Kayang buhayin ang patay na korales!
   - '&c3x na produksyon.'
-  name: '&bSilid ng Pagtubo sa Karagatan MK2'
+  name: 'Silid ng Pagtubo sa Karagatan MK2'
   stats:
   - '&8⇨ &b⚡ &7Bilis: &b3x'
   - '&8⇨ &e⚡ &7128 J/s'
@@ -629,7 +629,7 @@ DYNATECH_OCEAN_GROWTH_CHAMBER_MARK_2:
 DYNATECH_ORECHID:
   description:
   - '&fGamit ang Bato o Netherack at lakas, gumagawa ito ng kaukulang mga mineral.'
-  name: '&6Orkidyang Mineral'
+  name: 'Orkidyang Mineral'
   stats:
   - '&8⇨ &e⚡ &71024 J bawat blokeng nabago.'
   type:
@@ -637,7 +637,7 @@ DYNATECH_ORECHID:
 DYNATECH_PETAL_APOTHECARY:
   description:
   - '&fMagdagdag ng mga kislap ng kalikasan para gumawa ng makapangyarihang bulaklak'
-  name: '&dBotika ng Talulot'
+  name: 'Botika ng Talulot'
   type:
   - '&7&oMakina'
 DYNATECH_PICNIC_BASKET:
@@ -645,7 +645,7 @@ DYNATECH_PICNIC_BASKET:
   - '&fNagbibigay-daan sa iyo na mag-imbak ng pagkain'
   - '&fAwtomatikong kinakain ito kapag nagugutom ka'
   - '&fDapat nasa imbentaryo mo'
-  name: '&6Buslo ng Piknik'
+  name: 'Buslo ng Piknik'
   stats:
   - '&fSukat: &e27'
   type:
@@ -655,7 +655,7 @@ DYNATECH_PICNIC_BASKET:
 DYNATECH_POTION_BUCKET:
   description:
   - '&7Timba ng likidong Pakulo na ginagamit sa mga resipi at makina.'
-  name: '&fTimba ng Pakulo'
+  name: 'Timba ng Pakulo'
   stats:
   - '&7Kapasidad: &e1000mb'
   type:
@@ -663,7 +663,7 @@ DYNATECH_POTION_BUCKET:
 DYNATECH_POTION_SPRINKLER:
   description:
   - '&fPanlapat ng epekto ng pakulo sa maraming tao mula sa malayo.'
-  name: '&6Pandilig ng Pakulo'
+  name: 'Pandilig ng Pakulo'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -672,7 +672,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Kuwarts'
+  name: 'Mineralisadong Bubuyugan ng Kuwarts'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -681,7 +681,7 @@ DYNATECH_QUARTZMINERALIZED_APIARY:
 DYNATECH_RECIPE_BOOK:
   description:
   - '&7Nagpapakita ng mahahanap na libro ng bawat resiping idinagdag ng DynaTech.'
-  name: '&6Libro ng mga Resipi'
+  name: 'Libro ng mga Resipi'
   type:
   - '&7&oGadyet'
   usage:
@@ -690,7 +690,7 @@ DYNATECH_REDSTONEMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Redstone'
+  name: 'Mineralisadong Bubuyugan ng Redstone'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -700,7 +700,7 @@ DYNATECH_REDSTONE_ALLOYMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Haluang Metal na Redstone'
+  name: 'Mineralisadong Bubuyugan ng Haluang Metal na Redstone'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -710,7 +710,7 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Pinatibay na Haluang Metal'
+  name: 'Mineralisadong Bubuyugan ng Pinatibay na Haluang Metal'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -719,20 +719,20 @@ DYNATECH_REINFORCED_ALLOYMINERALIZED_APIARY:
 DYNATECH_ROBOTIC_BEE:
   description:
   - '&7Nakalagay sa loob ng Pukyutan ng Materyal para pabilisin ang produksyon nito.'
-  name: '&6Robotikong Bubuyog'
+  name: 'Robotikong Bubuyog'
   type:
   - '&7&oRekurso'
 DYNATECH_SCOOP:
   description:
   - '&fGinagamit sa paghuli ng mga bubuyog.'
   - '&f&oTiyaking hindi ka matusukan'
-  name: '&6Pansalok'
+  name: 'Pansalok'
   type:
   - '&7&oKasangkapan'
 DYNATECH_SEED_PLUCKER:
   description:
   - '&fHilahin ang mga binhi mula sa mga bagay na mula sa halaman.'
-  name: '&6Tagahimay ng Binhi'
+  name: 'Tagahimay ng Binhi'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -741,7 +741,7 @@ DYNATECH_SILVERMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Pilak'
+  name: 'Mineralisadong Bubuyugan ng Pilak'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -751,7 +751,7 @@ DYNATECH_SOLDERMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Panghinang'
+  name: 'Mineralisadong Bubuyugan ng Panghinang'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -763,7 +763,7 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   - '&fAwtomatikong kinakain ito kapag nagugutom ka'
   - '&fDapat nasa imbentaryo mo'
   - '&dNakatali sa Kaluluwa'
-  name: '&6Buslo ng Piknik na Nakatali sa Kaluluwa'
+  name: 'Buslo ng Piknik na Nakatali sa Kaluluwa'
   stats:
   - '&fSukat: &e27'
   type:
@@ -771,45 +771,45 @@ DYNATECH_SOUL_BOUND_PICNIC_BASKET:
   usage:
   - '&eKanang Pindot &7para buksan.'
 DYNATECH_STAINLESS_STEEL_INGOT:
-  name: '&fBareta ng Di-kinakalawang na Asero'
+  name: 'Bareta ng Di-kinakalawang na Asero'
   type:
   - '&7&oRekurso'
 DYNATECH_STAINLESS_STEEL_ROTOR:
-  name: '&fRotor ng Di-kinakalawang na Asero'
+  name: 'Rotor ng Di-kinakalawang na Asero'
   type:
   - '&7&oRekurso'
 DYNATECH_STARDUST_GENERATOR:
   description:
   - '&7Ipinapalit ang Alikabok ng Bituin para sa malaking dami ng lakas.'
-  name: '&bReaktor ng Alikabok ng Bituin'
+  name: 'Reaktor ng Alikabok ng Bituin'
   stats:
   - '&8⇨ &e⚡ &732768 J na Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
   type:
   - '&7&oGenerator'
 DYNATECH_STAR_DUST:
-  name: '&6Alikabok ng Bituin'
+  name: 'Alikabok ng Bituin'
   type:
   - '&7&oRekurso'
 DYNATECH_STEELMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Asero'
+  name: 'Mineralisadong Bubuyugan ng Asero'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakina'
 DYNATECH_STONE_MACHINE_CORE:
-  name: '&fBatong Ubod ng Makina'
+  name: 'Batong Ubod ng Makina'
   type:
   - '&7&oBahagi'
 DYNATECH_SYNTHETIC_DIAMONDMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Sintetikong Diyamante'
+  name: 'Mineralisadong Bubuyugan ng Sintetikong Diyamante'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -819,7 +819,7 @@ DYNATECH_SYNTHETIC_EMERALDMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Sintetikong Esmeralda'
+  name: 'Mineralisadong Bubuyugan ng Sintetikong Esmeralda'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -829,7 +829,7 @@ DYNATECH_SYNTHETIC_SAPPHIREMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Sintetikong Sapiro'
+  name: 'Mineralisadong Bubuyugan ng Sintetikong Sapiro'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -839,7 +839,7 @@ DYNATECH_TESSERACT:
   description:
   - '&fNaglilipat ng mga Bagay at Enerhiya nang Walang Kable'
   - '&fAng mga ito ay 2-direksyon pa!'
-  name: '&6Teserakto'
+  name: 'Teserakto'
   stats:
   - '&8⇨ &e⚡ &765535 J na Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -850,13 +850,13 @@ DYNATECH_TESSERACT:
 DYNATECH_TESSERACTING_OBJECT:
   description:
   - '&f&oKumikinang at nagbabago ito sa iyong mga kamay'
-  name: '&6Bagay na Nagteteserakto'
+  name: 'Bagay na Nagteteserakto'
   type:
   - '&7&oRekurso'
 DYNATECH_TESSERACT_BINDER:
   description:
   - '&f Ginagamit sa pag-ugnay ng 2 Teserakto.'
-  name: '&6Tagapag-ugnay ng Teserakto'
+  name: 'Tagapag-ugnay ng Teserakto'
   type:
   - '&7&oKasangkapan'
   usage:
@@ -866,20 +866,20 @@ DYNATECH_TINMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Estanyo'
+  name: 'Mineralisadong Bubuyugan ng Estanyo'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
   type:
   - '&7&oMakina'
 DYNATECH_VEX_GEM:
-  name: '&6Hiyas ng Vex'
+  name: 'Hiyas ng Vex'
   type:
   - '&7&oRekurso'
 DYNATECH_WATER_MILL:
   description:
   - '&7Humihina sa paglipas ng oras.'
-  name: '&bMolino ng Tubig'
+  name: 'Molino ng Tubig'
   stats:
   - '&8⇨ &e⚡ &716 J/t'
   - '&8⇨ &e⚡ &764 J Imbak'
@@ -888,7 +888,7 @@ DYNATECH_WATER_MILL:
 DYNATECH_WATER_MILL_2:
   description:
   - '&7Humihina sa paglipas ng oras.'
-  name: '&bTurbinang Haydro'
+  name: 'Turbinang Haydro'
   stats:
   - '&8⇨ &e⚡ &764 J/t'
   - '&8⇨ &e⚡ &7256 J Imbak'
@@ -897,7 +897,7 @@ DYNATECH_WATER_MILL_2:
 DYNATECH_WEATHER_CONTROLLER:
   description:
   - '&fKinokontrol ang panahon kapag binigyan ng susing bagay.'
-  name: '&6Kontrolador ng Panahon'
+  name: 'Kontrolador ng Panahon'
   stats:
   - '&8⇨ &e⚡ &732 J/s'
   type:
@@ -905,7 +905,7 @@ DYNATECH_WEATHER_CONTROLLER:
 DYNATECH_WIND_MILL:
   description:
   - '&7Humihina sa paglipas ng oras.'
-  name: '&bMolino ng Hangin'
+  name: 'Molino ng Hangin'
   stats:
   - '&fPinakamababang Antas ng Pagbuo ng Enerhiya: &b16j/tick'
   - '&fPinakamataas na Antas ng Pagbuo ng Enerhiya: &b64j/tick'
@@ -915,7 +915,7 @@ DYNATECH_WIND_MILL:
 DYNATECH_WIND_MILL_2:
   description:
   - '&7Humihina sa paglipas ng oras.'
-  name: '&bTurbina ng Hangin'
+  name: 'Turbina ng Hangin'
   stats:
   - '&fPinakamababang Antas ng Pagbuo ng Enerhiya: &b64j/tick'
   - '&fPinakamataas na Antas ng Pagbuo ng Enerhiya: &b256j/tick'
@@ -925,7 +925,7 @@ DYNATECH_WIND_MILL_2:
 DYNATECH_WIRELESS_CHARGER:
   description:
   - '&fKargahin nang walang kable ang mga bagay sa imbentaryo mo'
-  name: '&6Tsarger na Walang Kable'
+  name: 'Tsarger na Walang Kable'
   stats:
   - '&8⇨ &e⚡ &716 J/s'
   type:
@@ -934,7 +934,7 @@ DYNATECH_WIRELESS_ENERGY_BANK:
   description:
   - '&fNag-iimbak ng lakas para sa'
   - '&fPuntong Enerhiya na Walang Kable na gagamitin.'
-  name: '&6Bangko ng Enerhiya na Walang Kable'
+  name: 'Bangko ng Enerhiya na Walang Kable'
   stats:
   - '&8⇨ &e⚡ &710240 J na Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -944,7 +944,7 @@ DYNATECH_WIRELESS_ENERGY_POINT:
   description:
   - '&fNaglilipat ng Enerhiya nang Walang Kable'
   - '&fmula sa Bangko ng Enerhiya na Walang Kable'
-  name: '&6Puntong Enerhiya na Walang Kable'
+  name: 'Puntong Enerhiya na Walang Kable'
   stats:
   - '&8⇨ &e⚡ &75120 J na Buffer'
   - '&8⇨ &e⚡ &71024 J/s'
@@ -956,7 +956,7 @@ DYNATECH_WIRELESS_ITEM_INPUT:
   description:
   - '&fNaglilipat ng mga Bagay nang Walang Kable'
   - '&f sa Paglabas ng Bagay na Walang Kable'
-  name: '&6Pagpasok ng Bagay na Walang Kable'
+  name: 'Pagpasok ng Bagay na Walang Kable'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat salansan ng mga bagay'
@@ -966,7 +966,7 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
   description:
   - '&fIlipat ang mga Bagay nang Walang Kable'
   - '&fmula sa Pagpasok ng Bagay na Walang Kable'
-  name: '&6Paglabas ng Bagay na Walang Kable'
+  name: 'Paglabas ng Bagay na Walang Kable'
   stats:
   - '&8⇨ &e⚡ &71024 J Imbak'
   - '&8⇨ &e⚡ &78 J bawat salansan ng mga bagay'
@@ -977,18 +977,18 @@ DYNATECH_WIRELESS_ITEM_OUTPUT:
 DYNATECH_WITHER_SKELETON_GOLEM:
   description:
   - Naglalabas ng Kalansay ng Wither
-  name: '&6Multiblokeng Golem ng Wither'
+  name: 'Multiblokeng Golem ng Wither'
   type:
   - '&7&oMultiblock'
 DYNATECH_WOOD_MACHINE_CORE:
-  name: '&fKahoy na Ubod ng Makina'
+  name: 'Kahoy na Ubod ng Makina'
   type:
   - '&7&oBahagi'
 DYNATECH_ZINCMINERALIZED_APIARY:
   description:
   - '&fGumagawa ng materyal'
   - '&fsa tulong ng mga bubuyog'
-  name: '&fMineralisadong Bubuyugan ng Sink'
+  name: 'Mineralisadong Bubuyugan ng Sink'
   stats:
   - '&8⇨ &e⚡ &716384 J Imbak'
   - '&8⇨ &e⚡ &71024 J/t'
@@ -997,7 +997,7 @@ DYNATECH_ZINCMINERALIZED_APIARY:
 PHANTOM_DATA_CARD:
   description:
   - '&7Ilagay sa silid ng simulasyon ng nilalang para aktibahin'
-  name: '&bTarheta ng Datos ng Phantom'
+  name: 'Tarheta ng Datos ng Phantom'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
@@ -1005,13 +1005,13 @@ PHANTOM_DATA_CARD:
 STARDUST_METEOR:
   description:
   - '&fHinuhukay mula sa mga biyomang Bundok o Badlands'
-  name: '&6Meteoro ng Alikabok ng Bituin'
+  name: 'Meteoro ng Alikabok ng Bituin'
   type:
   - '&7&oRekurso'
 VEX_DATA_CARD:
   description:
   - '&7Ilagay sa silid ng simulasyon ng nilalang para aktibahin'
-  name: '&bTarheta ng Datos ng Vex'
+  name: 'Tarheta ng Datos ng Vex'
   stats:
   - '&8⇨ &e⚡ &7300 J/s'
   type:
