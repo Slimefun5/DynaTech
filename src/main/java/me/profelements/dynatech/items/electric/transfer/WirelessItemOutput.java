@@ -209,15 +209,27 @@ public class WirelessItemOutput extends SlimefunItem implements EnergyNetCompone
                     removeCharge(wirelessItemInput, getEnergyConsumption());
                     removeCharge(b.getLocation(), getEnergyConsumption());
                     // Async ticker zeroes a remote input menu and writes the output menu, both player-viewable; run on main thread while watched so a viewer's click can't dupe.
-                    BlockStorage.mutateInventorySafely(() -> {
-                        output.pushItem(itemStack, getOutputSlots());
-                        input.replaceExistingItem(i, null, false);
-                    }, wirelessItemInput, b.getLocation());
+                    BlockStorage.mutateInventorySafely(() -> sendSlot(input, i, output), wirelessItemInput, b.getLocation());
                 }
             }
 
         }
 
+    }
+
+    /**
+     * Re-reads the slot because the send may run on a later tick, after a viewer changed it.
+     */
+    private void sendSlot(BlockMenu input, int slot, BlockMenu output) {
+        ItemStack itemStack = input.getItemInSlot(slot);
+
+        if (itemStack == null || itemStack.getType() == MaterialCompat.safe(XMaterial.AIR)
+                || !InvUtils.fitAll(output.toInventory(), new ItemStack[] { itemStack }, getOutputSlots())) {
+            return;
+        }
+
+        output.pushItem(itemStack.clone(), getOutputSlots());
+        input.replaceExistingItem(slot, null, false);
     }
 
     private void updateKnowledgePane(BlockMenu menu, int currentCharge) {
