@@ -179,6 +179,10 @@ public class WirelessItemOutput extends SlimefunItem implements EnergyNetCompone
         }
     }
 
+    /**
+     * @implNote The input slot is cleared rather than the stack: on 1.8 to 1.10 a live menu stack set to amount 0
+     *           stays in the slot, so every item sent was duplicated (see core's {@code InventoryCompat#consumeSlot}).
+     */
     private void sendItemsFromInput(Block b, String wirelessLocation) {
         Location wirelessItemInput = stringToLocation(wirelessLocation);
 
@@ -207,7 +211,7 @@ public class WirelessItemOutput extends SlimefunItem implements EnergyNetCompone
                     // Async ticker zeroes a remote input menu and writes the output menu, both player-viewable; run on main thread while watched so a viewer's click can't dupe.
                     BlockStorage.mutateInventorySafely(() -> {
                         output.pushItem(itemStack, getOutputSlots());
-                        itemStack.setAmount(0);
+                        input.replaceExistingItem(i, null, false);
                     }, wirelessItemInput, b.getLocation());
                 }
             }
