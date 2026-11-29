@@ -20,7 +20,6 @@ import org.bukkit.util.Vector;
 
 import io.github.thebusybiscuit.slimefun5.libraries.dough.blocks.BlockPosition;
 import io.github.thebusybiscuit.slimefun5.libraries.dough.collections.Pair;
-import io.github.thebusybiscuit.slimefun5.libraries.dough.items.ItemUtils;
 import io.github.thebusybiscuit.slimefun5.api.events.PlayerRightClickEvent;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItem;
 import io.github.thebusybiscuit.slimefun5.api.items.SlimefunItemStack;
@@ -39,6 +38,7 @@ import me.profelements.dynatech.registries.Registries;
 import me.profelements.dynatech.utils.Messages;
 import me.profelements.dynatech.utils.Recipe;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.InventoryCompat;
 import me.profelements.dynatech.utils.MaterialCompat;
 
 public class CokeOvenController extends SlimefunItem {
@@ -172,7 +172,7 @@ public class CokeOvenController extends SlimefunItem {
                         ItemStack invStack = brlInv.getItem(i);
 
                         if (SlimefunUtils.isItemSimilar(invStack, itemsToRemove.get(0), true)) {
-                            ItemUtils.consumeItem(invStack, itemsToRemove.get(0).getAmount(), false);
+                            InventoryCompat.consumeSlot(brlInv, i, itemsToRemove.get(0).getAmount(), false);
                             return;
                         }
                     }
