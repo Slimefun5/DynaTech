@@ -198,18 +198,17 @@ public class WirelessItemOutput extends SlimefunItem implements EnergyNetCompone
             updateKnowledgePane(output, getCharge(b.getLocation()));
 
             for (int i : getOutputSlots()) {
-                if (getCharge(wirelessItemInput) < getEnergyConsumption()
-                        || getCharge(b.getLocation()) < getEnergyConsumption()) {
+                if (!hasEnergyToSend(wirelessItemInput, b.getLocation())) {
                     return;
                 }
                 ItemStack itemStack = input.getItemInSlot(i);
 
                 if (itemStack != null && itemStack.getType() != MaterialCompat.safe(XMaterial.AIR)
                         && InvUtils.fitAll(output.toInventory(), new ItemStack[] { itemStack }, getOutputSlots())) {
-                    removeCharge(wirelessItemInput, getEnergyConsumption());
-                    removeCharge(b.getLocation(), getEnergyConsumption());
                     // Async ticker zeroes a remote input menu and writes the output menu, both player-viewable; run on main thread while watched so a viewer's click can't dupe.
-                    BlockStorage.mutateInventorySafely(() -> sendSlot(input, i, output), wirelessItemInput, b.getLocation());
+                    BlockStorage.mutateInventorySafely(
+                            () -> sendSlotAndCharge(input, i, output, wirelessItemInput, b.getLocation()),
+                            wirelessItemInput, b.getLocation());
                 }
             }
 
@@ -217,19 +216,33 @@ public class WirelessItemOutput extends SlimefunItem implements EnergyNetCompone
 
     }
 
+    private boolean hasEnergyToSend(Location inputLocation, Location outputLocation) {
+        return getCharge(inputLocation) >= getEnergyConsumption() && getCharge(outputLocation) >= getEnergyConsumption();
+    }
+
     /**
-     * Re-reads the slot because the send may run on a later tick, after a viewer changed it.
+     * Charges only when the stack was sent: the send may run on a later tick, after a viewer changed the slot or
+     * the energy, and then bails without moving anything.
      */
-    private void sendSlot(BlockMenu input, int slot, BlockMenu output) {
+    private void sendSlotAndCharge(BlockMenu input, int slot, BlockMenu output, Location inputLocation,
+                                   Location outputLocation) {
+        if (hasEnergyToSend(inputLocation, outputLocation) && sendSlot(input, slot, output)) {
+            removeCharge(inputLocation, getEnergyConsumption());
+            removeCharge(outputLocation, getEnergyConsumption());
+        }
+    }
+
+    private boolean sendSlot(BlockMenu input, int slot, BlockMenu output) {
         ItemStack itemStack = input.getItemInSlot(slot);
 
         if (itemStack == null || itemStack.getType() == MaterialCompat.safe(XMaterial.AIR)
                 || !InvUtils.fitAll(output.toInventory(), new ItemStack[] { itemStack }, getOutputSlots())) {
-            return;
+            return false;
         }
 
         output.pushItem(itemStack.clone(), getOutputSlots());
         input.replaceExistingItem(slot, null, false);
+        return true;
     }
 
     private void updateKnowledgePane(BlockMenu menu, int currentCharge) {
