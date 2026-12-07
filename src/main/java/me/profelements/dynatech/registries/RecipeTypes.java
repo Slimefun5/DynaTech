@@ -26,13 +26,13 @@ public class RecipeTypes {
     }
 
     public static final RecipeType SCOOPING = new RecipeType(Keys.SCOOPING.sfKey(),
-            CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SHOVEL), "Use the Scoop to get this item."));
+            CustomItemStack.create(MaterialCompat.safe(XMaterial.IRON_SHOVEL), "Use the Scoop to get this item.")).markObtainedInWorld();
 
     public static final RecipeType OVENING = new RecipeType(Keys.OVENING.sfKey(),
             CustomItemStack.create(MaterialCompat.safe(XMaterial.SMOKER), "Throw into the Coal Coke Oven multiblock"));
 
     public static final RecipeType BLOCK_DROP = new RecipeType(Keys.BLOCK_DROP.sfKey(),
-            CustomItemStack.create(MaterialCompat.safe(XMaterial.COBWEB), "Drops from a block"));
+            CustomItemStack.create(MaterialCompat.safe(XMaterial.COBWEB), "Drops from a block")).markObtainedInWorld();
 
     public static final RecipeType TREE_GROWTH_CHAMBER = new RecipeType(Keys.TREE_GROWTH_CHAMBER.sfKey(),
             CustomItemStack.create(MaterialCompat.safe(XMaterial.LIME_CONCRETE), "Throw into the Tree Growth Chamber machine"));
