@@ -682,11 +682,12 @@ public class Recipes {
             .setKey(Keys.GROWTH_CHAMBER_END.key())
             .setRecipeType(RecipeType.ENHANCED_CRAFTING_TABLE)
             .setInput(new ItemStack[] {
-                    SlimefunItems.STEEL_PLATE.item(), Items.GROWTH_CHAMBER_END.stack().item(), SlimefunItems.STEEL_PLATE.item(),
-                    new ItemStack(MaterialCompat.safe(XMaterial.PURPUR_PILLAR)), new ItemStack(MaterialCompat.safe(XMaterial.PURPLE_STAINED_GLASS)),
-                    new ItemStack(MaterialCompat.safe(XMaterial.END_STONE_BRICKS)),
-                    SlimefunItems.STEEL_PLATE.item(), Items.GROWTH_CHAMBER_END.stack().item(), SlimefunItems.STEEL_PLATE.item()
-
+                    SlimefunItems.HARDENED_GLASS.item(), new ItemStack(MaterialCompat.safe(XMaterial.MAGENTA_STAINED_GLASS)),
+                    SlimefunItems.HARDENED_GLASS.item(),
+                    new ItemStack(MaterialCompat.safe(XMaterial.PURPUR_BLOCK)), new ItemStack(MaterialCompat.safe(XMaterial.CHORUS_FLOWER)),
+                    new ItemStack(MaterialCompat.safe(XMaterial.END_STONE)),
+                    Items.STAINLESS_STEEL_INGOT.stack().item(), Items.GROWTH_CHAMBER.stack().item(),
+                    Items.STAINLESS_STEEL_INGOT.stack().item()
             })
             .setOutput(Items.GROWTH_CHAMBER_END.stack().item())
             .register();

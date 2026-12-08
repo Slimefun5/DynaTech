@@ -220,15 +220,7 @@ public class DynaTechItemsSetup {
                 .register(plugin);
 
         new GrowthChamberEnd(ItemGroups.MACHINES, Items.GROWTH_CHAMBER_END.stack(),
-                RecipeType.ENHANCED_CRAFTING_TABLE,
-                new ItemStack[] {
-                        SlimefunItems.HARDENED_GLASS.item(), new ItemStack(MaterialCompat.safe(XMaterial.MAGENTA_STAINED_GLASS)),
-                        SlimefunItems.HARDENED_GLASS.item(),
-                        new ItemStack(MaterialCompat.safe(XMaterial.PURPUR_BLOCK)), new ItemStack(MaterialCompat.safe(XMaterial.CHORUS_FLOWER)),
-                        new ItemStack(MaterialCompat.safe(XMaterial.END_STONE)),
-                        Items.STAINLESS_STEEL_INGOT.stack().item(), Items.GROWTH_CHAMBER.stack().item(),
-                        Items.STAINLESS_STEEL_INGOT.stack().item()
-                })
+                Recipes.GROWTH_CHAMBER_END.getRecipeType(), Recipes.GROWTH_CHAMBER_END.getInput())
                 .setCapacity(512)
                 .setConsumption(32)
                 .setProcessingSpeed(1)
