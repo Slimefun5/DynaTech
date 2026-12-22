@@ -59,6 +59,11 @@ public class DynaTech extends JavaPlugin implements SlimefunAddon {
 
     @Override
     public void onEnable() {
+        if (!RequiredSlimefun.isPresent()) {
+            RequiredSlimefun.disable(this);
+            return;
+        }
+
         setInstance(this);
         rRegistry = RecipeRegistry.init();
         lRegistry = LiquidRegistry.init();
