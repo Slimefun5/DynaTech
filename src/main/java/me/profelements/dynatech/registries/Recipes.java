@@ -13,7 +13,8 @@ import org.bukkit.inventory.ItemStack;
 import org.bukkit.Material;
 import io.github.thebusybiscuit.slimefun5.libraries.keys.NamespacedKey;
 import me.profelements.dynatech.utils.TagCompat;
-import org.bukkit.enchantments.Enchantment;
+import io.github.thebusybiscuit.slimefun5.utils.compatibility.VersionedEnchantment;
+import org.bukkit.inventory.meta.EnchantmentStorageMeta;
 import io.github.thebusybiscuit.slimefun5.libraries.xseries.XMaterial;
 import me.profelements.dynatech.utils.MaterialCompat;
 
@@ -30,7 +31,7 @@ public class Recipes {
     private static final ItemStack DIAMOND_BLOCK = new ItemStack(MaterialCompat.safe(XMaterial.DIAMOND_BLOCK));
     private static final ItemStack CRYING_OBSIDIAN = new ItemStack(MaterialCompat.safe(XMaterial.CRYING_OBSIDIAN));
     private static final ItemStack UNBREAKING_3_ENCHANTED_BOOK = CustomItemStack.create(MaterialCompat.safe(XMaterial.ENCHANTED_BOOK), meta -> {
-        meta.addEnchant(Enchantment.DURABILITY, 3, false);
+        ((EnchantmentStorageMeta) meta).addStoredEnchant(VersionedEnchantment.UNBREAKING, 3, false);
     });
 
     private static final ItemStack GLASS = new ItemStack(MaterialCompat.safe(XMaterial.GLASS));
